@@ -10,8 +10,8 @@ Open your terminal and run the following commands:
 
 ```bash
 # 1. Create a new conda environment with the mark_pipeline package, in one command
-#    (creating the environment first and installing into it can make conda pick an old MARK version)
-conda create -n mark_env -c akmartian -c conda-forge -c bioconda mark_pipeline -y
+#    from Bioconda (creating the environment first and installing into it can make conda pick an old MARK version)
+conda create -n mark_env -c conda-forge -c bioconda mark_pipeline -y
 
 # 2. Install freebayes, MARK's variant caller, in its own environment named mark_fb (required).
 #    Its builds need an older htslib than MARK's other tools, so they cannot share one environment.
