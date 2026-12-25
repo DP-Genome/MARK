@@ -1,0 +1,43 @@
+control,type,variant,source
+DNA 007,SNV,73G,published profile
+DNA 007,SNV,152C,published profile
+DNA 007,SNV,199C,published profile
+DNA 007,SNV,204C,published profile
+DNA 007,SNV,207A,published profile
+DNA 007,SNV,250C,published profile
+DNA 007,SNV,263G,published profile
+DNA 007,SNV,460C,published profile
+DNA 007,SNV,16129A,published profile
+DNA 007,SNV,16223T,published profile
+DNA 007,SNV,16391A,published profile
+DNA 007,SNV,16519C,published profile
+DNA 007,indel,315.1C,published profile
+DNA 007,indel,573 C-tract insertion (length heteroplasmy),published profile
+2800M,SNV,152C,published profile
+2800M,SNV,263G,published profile
+2800M,SNV,477C,published profile
+2800M,SNV,16519C,published profile
+2800M,indel,315.1C,published profile
+NIST B,SNV,73G,Illumina calls of the same control
+NIST B,SNV,263G,Illumina calls of the same control
+NIST B,SNV,489C,Illumina calls of the same control
+NIST B,SNV,16153A,Illumina calls of the same control
+NIST B,SNV,16223T,Illumina calls of the same control
+NIST B,SNV,16298C,Illumina calls of the same control
+NIST B,SNV,16325C,Illumina calls of the same control
+NIST B,SNV,16327T,Illumina calls of the same control
+NIST B,indel,249del,Illumina calls of the same control
+NIST B,indel,290-291del,Illumina calls of the same control
+NIST B,indel,309.1C,Illumina calls of the same control
+NIST B,indel,315.1C,Illumina calls of the same control
+NIST C,SNV,73G,Illumina calls of the same control
+NIST C,SNV,146C,Illumina calls of the same control
+NIST C,SNV,263G,Illumina calls of the same control
+NIST C,SNV,16189C,Illumina calls of the same control
+NIST C,SNV,16217C,Illumina calls of the same control
+NIST C,SNV,16247G,Illumina calls of the same control
+NIST C,SNV,16261T,Illumina calls of the same control
+NIST C,SNV,16519C,Illumina calls of the same control
+NIST C,indel,309.1C,Illumina calls of the same control
+NIST C,indel,315.1C-315.3C,Illumina calls of the same control
+NIST C,indel,523-524del,Illumina calls of the same control

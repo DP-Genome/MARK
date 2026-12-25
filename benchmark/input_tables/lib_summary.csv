@@ -1,0 +1,25 @@
+library,platform,sample,mean_depth
+1_2800M_S5,Illumina,2800M,44055.0
+8_NIST_C_S7,Illumina,NIST C,35225.7
+9_NIST_B_S4,Illumina,NIST B,21605.2
+DNA007-R1_S3,Illumina,DNA007,165309.0
+DNA007-R2_S5,Illumina,DNA007,170323.6
+DNA007-R3_S4,Illumina,DNA007,160887.9
+minion2_sup2026_barcode01,nanopore,NIST C,21931.3
+minion2_sup2026_barcode02,nanopore,NIST C,24845.0
+minion2_sup2026_barcode03,nanopore,NIST C,1993.0
+minion2_sup2026_barcode04,nanopore,2800M,15283.6
+minion2_sup2026_barcode05,nanopore,2800M,12567.9
+minion2_sup2026_barcode06,nanopore,2800M,15416.3
+minion2_sup2026_barcode07,nanopore,NIST B,4768.9
+minion2_sup2026_barcode08,nanopore,NIST B,21964.6
+minion2_sup2026_barcode09,nanopore,NIST B,20938.6
+MTC_SUP2026_barcode16,nanopore,2800M,833.1
+MTC_SUP2026_barcode17,nanopore,2800M,926.0
+MTC_SUP2026_barcode18,nanopore,2800M,937.7
+MTC_SUP2026_barcode19,nanopore,DNA007,854.3
+MTC_SUP2026_barcode20,nanopore,DNA007,265.7
+MTC_SUP2026_barcode21,nanopore,DNA007,348.9
+MTC_SUP2026_barcode22,nanopore,NIST C,781.4
+MTC_SUP2026_barcode23,nanopore,NIST C,640.5
+MTC_SUP2026_barcode24,nanopore,NIST C,1049.0

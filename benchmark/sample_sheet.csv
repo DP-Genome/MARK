@@ -1,0 +1,25 @@
+library,control,replicate,platform,run,barcode,used_in
+1_2800M_S5,2800M,1,Illumina,flow cell 1,,all analyses
+9_NIST_B_S4,NIST B,1,Illumina,flow cell 1,,all analyses
+8_NIST_C_S7,NIST C,1,Illumina,flow cell 1,,all analyses
+DNA007-R1_S3,DNA 007,1,Illumina,flow cell 2,,all analyses
+DNA007-R2_S5,DNA 007,2,Illumina,flow cell 2,,all analyses
+DNA007-R3_S4,DNA 007,3,Illumina,flow cell 2,,all analyses
+minion2_sup2026_barcode01,NIST C,1,nanopore,run 1,barcode01,all analyses
+minion2_sup2026_barcode02,NIST C,2,nanopore,run 1,barcode02,all analyses
+minion2_sup2026_barcode03,NIST C,3,nanopore,run 1,barcode03,all analyses
+minion2_sup2026_barcode04,2800M,1,nanopore,run 1,barcode04,all analyses
+minion2_sup2026_barcode05,2800M,2,nanopore,run 1,barcode05,all analyses
+minion2_sup2026_barcode06,2800M,3,nanopore,run 1,barcode06,all analyses
+minion2_sup2026_barcode07,NIST B,1,nanopore,run 1,barcode07,all analyses
+minion2_sup2026_barcode08,NIST B,2,nanopore,run 1,barcode08,all analyses
+minion2_sup2026_barcode09,NIST B,3,nanopore,run 1,barcode09,all analyses
+MTC_SUP2026_barcode16,2800M,1,nanopore,run 2,barcode16,full depth only
+MTC_SUP2026_barcode17,2800M,2,nanopore,run 2,barcode17,full depth only
+MTC_SUP2026_barcode18,2800M,3,nanopore,run 2,barcode18,full depth only
+MTC_SUP2026_barcode19,DNA 007,1,nanopore,run 2,barcode19,all analyses
+MTC_SUP2026_barcode20,DNA 007,2,nanopore,run 2,barcode20,all analyses
+MTC_SUP2026_barcode21,DNA 007,3,nanopore,run 2,barcode21,all analyses
+MTC_SUP2026_barcode22,NIST C,1,nanopore,run 2,barcode22,full depth only
+MTC_SUP2026_barcode23,NIST C,2,nanopore,run 2,barcode23,full depth only
+MTC_SUP2026_barcode24,NIST C,3,nanopore,run 2,barcode24,full depth only

@@ -1,0 +1,345 @@
+caller,cutoff,mean_depth,called,expected,false_outside_homopolymer_and_excluded,share_of_complete_runs,percent_called
+MARK,"main cut-off, DP>=10, QUAL>60",1,0,288,0,0.0,0.0
+MARK,"main cut-off, DP>=10, QUAL>60",3,11,288,0,0.0,3.8
+MARK,"main cut-off, DP>=10, QUAL>60",5,47,288,0,0.0,16.3
+MARK,"main cut-off, DP>=10, QUAL>60",10,172,288,0,0.056,59.7
+MARK,"main cut-off, DP>=10, QUAL>60",15,235,288,0,0.333,81.6
+MARK,"main cut-off, DP>=10, QUAL>60",20,258,288,0,0.5,89.6
+MARK,"main cut-off, DP>=10, QUAL>60",30,278,288,7,0.806,96.5
+MARK,"main cut-off, DP>=10, QUAL>60",60,288,288,0,1.0,100.0
+bcftools,QUAL>60,1,39,288,0,0.0,13.5
+bcftools,QUAL>60,3,160,288,0,0.028,55.6
+bcftools,QUAL>60,5,215,288,0,0.222,74.7
+bcftools,QUAL>60,10,250,288,0,0.25,86.8
+bcftools,QUAL>60,15,256,288,0,0.25,88.9
+bcftools,QUAL>60,20,260,288,0,0.278,90.3
+bcftools,QUAL>60,30,266,288,0,0.417,92.4
+bcftools,QUAL>60,60,269,288,0,0.472,93.4
+bcftools,QUAL>60 and DP>=10,1,0,288,0,0.0,0.0
+bcftools,QUAL>60 and DP>=10,3,13,288,0,0.0,4.5
+bcftools,QUAL>60 and DP>=10,5,53,288,0,0.0,18.4
+bcftools,QUAL>60 and DP>=10,10,173,288,0,0.056,60.1
+bcftools,QUAL>60 and DP>=10,15,225,288,0,0.25,78.1
+bcftools,QUAL>60 and DP>=10,20,243,288,0,0.25,84.4
+bcftools,QUAL>60 and DP>=10,30,259,288,0,0.306,89.9
+bcftools,QUAL>60 and DP>=10,60,269,288,0,0.472,93.4
+bcftools,QUAL>=30,1,81,288,0,0.0,28.1
+bcftools,QUAL>=30,3,201,288,0,0.111,69.8
+bcftools,QUAL>=30,5,238,288,0,0.25,82.6
+bcftools,QUAL>=30,10,251,288,0,0.25,87.2
+bcftools,QUAL>=30,15,264,288,0,0.389,91.7
+bcftools,QUAL>=30,20,266,288,0,0.417,92.4
+bcftools,QUAL>=30,30,269,288,0,0.472,93.4
+bcftools,QUAL>=30,60,273,288,0,0.583,94.8
+bcftools,"main cut-off, QUAL>=20",1,109,288,4,0.0,37.8
+bcftools,"main cut-off, QUAL>=20",3,220,288,1,0.139,76.4
+bcftools,"main cut-off, QUAL>=20",5,246,288,0,0.278,85.4
+bcftools,"main cut-off, QUAL>=20",10,255,288,0,0.278,88.5
+bcftools,"main cut-off, QUAL>=20",15,266,288,0,0.444,92.4
+bcftools,"main cut-off, QUAL>=20",20,272,288,0,0.556,94.4
+bcftools,"main cut-off, QUAL>=20",30,276,288,0,0.667,95.8
+bcftools,"main cut-off, QUAL>=20",60,278,288,0,0.722,96.5
+bcftools,no QUAL limit,1,176,288,13,0.056,61.1
+bcftools,no QUAL limit,3,247,288,6,0.306,85.8
+bcftools,no QUAL limit,5,258,288,0,0.389,89.6
+bcftools,no QUAL limit,10,274,288,0,0.639,95.1
+bcftools,no QUAL limit,15,282,288,0,0.833,97.9
+bcftools,no QUAL limit,20,287,288,0,0.972,99.7
+bcftools,no QUAL limit,30,285,288,1,0.917,99.0
+bcftools,no QUAL limit,60,285,288,0,0.917,99.0
+clair3,"PASS, QUAL>=10",1,46,288,0,0.0,16.0
+clair3,"PASS, QUAL>=10",3,185,288,0,0.056,64.2
+clair3,"PASS, QUAL>=10",5,232,288,0,0.278,80.6
+clair3,"PASS, QUAL>=10",10,270,288,0,0.639,93.8
+clair3,"PASS, QUAL>=10",15,277,288,0,0.722,96.2
+clair3,"PASS, QUAL>=10",20,283,288,0,0.889,98.3
+clair3,"PASS, QUAL>=10",30,288,288,0,1.0,100.0
+clair3,"PASS, QUAL>=10",60,288,288,0,1.0,100.0
+clair3,"PASS, QUAL>=20",1,0,288,0,0.0,0.0
+clair3,"PASS, QUAL>=20",3,18,288,0,0.0,6.2
+clair3,"PASS, QUAL>=20",5,77,288,0,0.0,26.7
+clair3,"PASS, QUAL>=20",10,229,288,0,0.278,79.5
+clair3,"PASS, QUAL>=20",15,251,288,0,0.444,87.2
+clair3,"PASS, QUAL>=20",20,266,288,0,0.583,92.4
+clair3,"PASS, QUAL>=20",30,282,288,0,0.861,97.9
+clair3,"PASS, QUAL>=20",60,286,288,0,0.944,99.3
+clair3,"any filter, variant genotype",1,89,288,4,0.0,30.9
+clair3,"any filter, variant genotype",3,219,288,0,0.194,76.0
+clair3,"any filter, variant genotype",5,259,288,0,0.472,89.9
+clair3,"any filter, variant genotype",10,277,288,1,0.75,96.2
+clair3,"any filter, variant genotype",15,281,288,0,0.806,97.6
+clair3,"any filter, variant genotype",20,287,288,0,0.972,99.7
+clair3,"any filter, variant genotype",30,288,288,0,1.0,100.0
+clair3,"any filter, variant genotype",60,288,288,0,1.0,100.0
+clair3,"main cut-off, PASS",1,89,288,4,0.0,30.9
+clair3,"main cut-off, PASS",3,217,288,0,0.167,75.3
+clair3,"main cut-off, PASS",5,258,288,0,0.444,89.6
+clair3,"main cut-off, PASS",10,277,288,1,0.75,96.2
+clair3,"main cut-off, PASS",15,281,288,0,0.806,97.6
+clair3,"main cut-off, PASS",20,287,288,0,0.972,99.7
+clair3,"main cut-off, PASS",30,288,288,0,1.0,100.0
+clair3,"main cut-off, PASS",60,288,288,0,1.0,100.0
+clair3_v2,"PASS, QUAL>=10",1,56,288,1,0.0,19.4
+clair3_v2,"PASS, QUAL>=10",3,197,288,0,0.139,68.4
+clair3_v2,"PASS, QUAL>=10",5,243,288,0,0.306,84.4
+clair3_v2,"PASS, QUAL>=10",10,271,288,0,0.667,94.1
+clair3_v2,"PASS, QUAL>=10",15,282,288,0,0.833,97.9
+clair3_v2,"PASS, QUAL>=10",20,285,288,0,0.917,99.0
+clair3_v2,"PASS, QUAL>=10",30,288,288,0,1.0,100.0
+clair3_v2,"PASS, QUAL>=10",60,288,288,0,1.0,100.0
+clair3_v2,"PASS, QUAL>=20",1,0,288,0,0.0,0.0
+clair3_v2,"PASS, QUAL>=20",3,24,288,0,0.0,8.3
+clair3_v2,"PASS, QUAL>=20",5,72,288,0,0.0,25.0
+clair3_v2,"PASS, QUAL>=20",10,218,288,0,0.222,75.7
+clair3_v2,"PASS, QUAL>=20",15,250,288,0,0.5,86.8
+clair3_v2,"PASS, QUAL>=20",20,264,288,0,0.583,91.7
+clair3_v2,"PASS, QUAL>=20",30,274,288,0,0.639,95.1
+clair3_v2,"PASS, QUAL>=20",60,281,288,0,0.806,97.6
+clair3_v2,"any filter, variant genotype",1,92,288,4,0.0,31.9
+clair3_v2,"any filter, variant genotype",3,225,288,0,0.25,78.1
+clair3_v2,"any filter, variant genotype",5,264,288,0,0.639,91.7
+clair3_v2,"any filter, variant genotype",10,282,288,0,0.889,97.9
+clair3_v2,"any filter, variant genotype",15,285,288,0,0.917,99.0
+clair3_v2,"any filter, variant genotype",20,286,288,0,0.944,99.3
+clair3_v2,"any filter, variant genotype",30,288,288,0,1.0,100.0
+clair3_v2,"any filter, variant genotype",60,288,288,0,1.0,100.0
+clair3_v2,"main cut-off, PASS",1,92,288,4,0.0,31.9
+clair3_v2,"main cut-off, PASS",3,225,288,0,0.25,78.1
+clair3_v2,"main cut-off, PASS",5,264,288,0,0.639,91.7
+clair3_v2,"main cut-off, PASS",10,282,288,0,0.889,97.9
+clair3_v2,"main cut-off, PASS",15,285,288,0,0.917,99.0
+clair3_v2,"main cut-off, PASS",20,286,288,0,0.944,99.3
+clair3_v2,"main cut-off, PASS",30,288,288,0,1.0,100.0
+clair3_v2,"main cut-off, PASS",60,288,288,0,1.0,100.0
+deepvariant,"PASS, QUAL>=10",1,98,288,0,0.0,34.0
+deepvariant,"PASS, QUAL>=10",3,223,288,0,0.278,77.4
+deepvariant,"PASS, QUAL>=10",5,258,288,0,0.444,89.6
+deepvariant,"PASS, QUAL>=10",10,278,288,0,0.778,96.5
+deepvariant,"PASS, QUAL>=10",15,284,288,0,0.889,98.6
+deepvariant,"PASS, QUAL>=10",20,283,288,0,0.861,98.3
+deepvariant,"PASS, QUAL>=10",30,286,288,0,0.944,99.3
+deepvariant,"PASS, QUAL>=10",60,287,288,0,0.972,99.7
+deepvariant,"PASS, QUAL>=20",1,72,288,0,0.0,25.0
+deepvariant,"PASS, QUAL>=20",3,174,288,0,0.111,60.4
+deepvariant,"PASS, QUAL>=20",5,206,288,0,0.167,71.5
+deepvariant,"PASS, QUAL>=20",10,232,288,0,0.278,80.6
+deepvariant,"PASS, QUAL>=20",15,246,288,0,0.333,85.4
+deepvariant,"PASS, QUAL>=20",20,255,288,0,0.389,88.5
+deepvariant,"PASS, QUAL>=20",30,262,288,0,0.5,91.0
+deepvariant,"PASS, QUAL>=20",60,267,288,0,0.667,92.7
+deepvariant,"any filter, variant genotype",1,100,288,0,0.0,34.7
+deepvariant,"any filter, variant genotype",3,228,288,0,0.306,79.2
+deepvariant,"any filter, variant genotype",5,265,288,0,0.611,92.0
+deepvariant,"any filter, variant genotype",10,279,288,0,0.806,96.9
+deepvariant,"any filter, variant genotype",15,285,288,0,0.917,99.0
+deepvariant,"any filter, variant genotype",20,286,288,0,0.944,99.3
+deepvariant,"any filter, variant genotype",30,288,288,0,1.0,100.0
+deepvariant,"any filter, variant genotype",60,288,288,0,1.0,100.0
+deepvariant,"main cut-off, PASS",1,100,288,0,0.0,34.7
+deepvariant,"main cut-off, PASS",3,228,288,0,0.306,79.2
+deepvariant,"main cut-off, PASS",5,265,288,0,0.611,92.0
+deepvariant,"main cut-off, PASS",10,279,288,0,0.806,96.9
+deepvariant,"main cut-off, PASS",15,285,288,0,0.917,99.0
+deepvariant,"main cut-off, PASS",20,286,288,0,0.944,99.3
+deepvariant,"main cut-off, PASS",30,288,288,0,1.0,100.0
+deepvariant,"main cut-off, PASS",60,288,288,0,1.0,100.0
+freebayes,QUAL>60,1,77,288,0,0.0,26.7
+freebayes,QUAL>60,3,197,288,0,0.111,68.4
+freebayes,QUAL>60,5,246,288,0,0.361,85.4
+freebayes,QUAL>60,10,276,288,0,0.722,95.8
+freebayes,QUAL>60,15,282,288,0,0.833,97.9
+freebayes,QUAL>60,20,286,288,0,0.944,99.3
+freebayes,QUAL>60,30,287,288,7,0.972,99.7
+freebayes,QUAL>60,60,288,288,0,1.0,100.0
+freebayes,QUAL>60 and DP>=10,1,0,288,0,0.0,0.0
+freebayes,QUAL>60 and DP>=10,3,11,288,0,0.0,3.8
+freebayes,QUAL>60 and DP>=10,5,47,288,0,0.0,16.3
+freebayes,QUAL>60 and DP>=10,10,172,288,0,0.056,59.7
+freebayes,QUAL>60 and DP>=10,15,235,288,0,0.333,81.6
+freebayes,QUAL>60 and DP>=10,20,258,288,0,0.5,89.6
+freebayes,QUAL>60 and DP>=10,30,278,288,7,0.806,96.5
+freebayes,QUAL>60 and DP>=10,60,288,288,0,1.0,100.0
+freebayes,QUAL>=30,1,93,288,0,0.0,32.3
+freebayes,QUAL>=30,3,222,288,0,0.25,77.1
+freebayes,QUAL>=30,5,263,288,0,0.528,91.3
+freebayes,QUAL>=30,10,279,288,0,0.806,96.9
+freebayes,QUAL>=30,15,288,288,0,1.0,100.0
+freebayes,QUAL>=30,20,288,288,0,1.0,100.0
+freebayes,QUAL>=30,30,288,288,7,1.0,100.0
+freebayes,QUAL>=30,60,288,288,0,1.0,100.0
+freebayes,"main cut-off, QUAL>=20",1,93,288,0,0.0,32.3
+freebayes,"main cut-off, QUAL>=20",3,222,288,0,0.25,77.1
+freebayes,"main cut-off, QUAL>=20",5,263,288,0,0.528,91.3
+freebayes,"main cut-off, QUAL>=20",10,282,288,0,0.889,97.9
+freebayes,"main cut-off, QUAL>=20",15,288,288,0,1.0,100.0
+freebayes,"main cut-off, QUAL>=20",20,288,288,0,1.0,100.0
+freebayes,"main cut-off, QUAL>=20",30,288,288,7,1.0,100.0
+freebayes,"main cut-off, QUAL>=20",60,288,288,0,1.0,100.0
+freebayes,no QUAL limit,1,93,288,0,0.0,32.3
+freebayes,no QUAL limit,3,222,288,0,0.25,77.1
+freebayes,no QUAL limit,5,263,288,0,0.528,91.3
+freebayes,no QUAL limit,10,282,288,0,0.889,97.9
+freebayes,no QUAL limit,15,288,288,0,1.0,100.0
+freebayes,no QUAL limit,20,288,288,0,1.0,100.0
+freebayes,no QUAL limit,30,288,288,7,1.0,100.0
+freebayes,no QUAL limit,60,288,288,0,1.0,100.0
+gatk_hc,QUAL>60,1,58,288,0,0.0,20.1
+gatk_hc,QUAL>60,3,168,288,0,0.083,58.3
+gatk_hc,QUAL>60,5,220,288,0,0.222,76.4
+gatk_hc,QUAL>60,10,255,288,0,0.361,88.5
+gatk_hc,QUAL>60,15,264,288,0,0.472,91.7
+gatk_hc,QUAL>60,20,267,288,0,0.5,92.7
+gatk_hc,QUAL>60,30,265,288,0,0.5,92.0
+gatk_hc,QUAL>60,60,264,288,0,0.5,91.7
+gatk_hc,QUAL>60 and DP>=10,1,0,288,0,0.0,0.0
+gatk_hc,QUAL>60 and DP>=10,3,6,288,0,0.0,2.1
+gatk_hc,QUAL>60 and DP>=10,5,21,288,0,0.0,7.3
+gatk_hc,QUAL>60 and DP>=10,10,103,288,0,0.028,35.8
+gatk_hc,QUAL>60 and DP>=10,15,183,288,0,0.111,63.5
+gatk_hc,QUAL>60 and DP>=10,20,226,288,0,0.25,78.5
+gatk_hc,QUAL>60 and DP>=10,30,249,288,0,0.333,86.5
+gatk_hc,QUAL>60 and DP>=10,60,264,288,0,0.5,91.7
+gatk_hc,QUAL>=30,1,73,288,0,0.0,25.3
+gatk_hc,QUAL>=30,3,194,288,0,0.139,67.4
+gatk_hc,QUAL>=30,5,238,288,0,0.306,82.6
+gatk_hc,QUAL>=30,10,260,288,0,0.389,90.3
+gatk_hc,QUAL>=30,15,266,288,0,0.5,92.4
+gatk_hc,QUAL>=30,20,267,288,0,0.5,92.7
+gatk_hc,QUAL>=30,30,266,288,0,0.5,92.4
+gatk_hc,QUAL>=30,60,265,288,0,0.5,92.0
+gatk_hc,"main cut-off, QUAL>=20",1,73,288,0,0.0,25.3
+gatk_hc,"main cut-off, QUAL>=20",3,194,288,0,0.139,67.4
+gatk_hc,"main cut-off, QUAL>=20",5,238,288,0,0.306,82.6
+gatk_hc,"main cut-off, QUAL>=20",10,260,288,0,0.389,90.3
+gatk_hc,"main cut-off, QUAL>=20",15,266,288,0,0.5,92.4
+gatk_hc,"main cut-off, QUAL>=20",20,267,288,0,0.5,92.7
+gatk_hc,"main cut-off, QUAL>=20",30,266,288,0,0.5,92.4
+gatk_hc,"main cut-off, QUAL>=20",60,265,288,0,0.5,92.0
+gatk_hc,no QUAL limit,1,73,288,0,0.0,25.3
+gatk_hc,no QUAL limit,3,194,288,0,0.139,67.4
+gatk_hc,no QUAL limit,5,238,288,0,0.306,82.6
+gatk_hc,no QUAL limit,10,260,288,0,0.389,90.3
+gatk_hc,no QUAL limit,15,266,288,0,0.5,92.4
+gatk_hc,no QUAL limit,20,267,288,0,0.5,92.7
+gatk_hc,no QUAL limit,30,266,288,0,0.5,92.4
+gatk_hc,no QUAL limit,60,265,288,0,0.5,92.0
+lofreq,"PASS, AF>=0.3",1,0,288,0,0.0,0.0
+lofreq,"PASS, AF>=0.3",3,15,288,0,0.0,5.2
+lofreq,"PASS, AF>=0.3",5,60,288,0,0.0,20.8
+lofreq,"PASS, AF>=0.3",10,196,288,0,0.056,68.1
+lofreq,"PASS, AF>=0.3",15,250,288,1,0.444,86.8
+lofreq,"PASS, AF>=0.3",20,263,288,0,0.556,91.3
+lofreq,"PASS, AF>=0.3",30,280,288,0,0.861,97.2
+lofreq,"PASS, AF>=0.3",60,287,288,0,0.972,99.7
+lofreq,"PASS, AF>=0.7",1,0,288,0,0.0,0.0
+lofreq,"PASS, AF>=0.7",3,15,288,0,0.0,5.2
+lofreq,"PASS, AF>=0.7",5,60,288,0,0.0,20.8
+lofreq,"PASS, AF>=0.7",10,191,288,0,0.056,66.3
+lofreq,"PASS, AF>=0.7",15,242,288,0,0.361,84.0
+lofreq,"PASS, AF>=0.7",20,257,288,0,0.444,89.2
+lofreq,"PASS, AF>=0.7",30,272,288,0,0.639,94.4
+lofreq,"PASS, AF>=0.7",60,279,288,0,0.75,96.9
+lofreq,"PASS, AF>=0.9",1,0,288,0,0.0,0.0
+lofreq,"PASS, AF>=0.9",3,14,288,0,0.0,4.9
+lofreq,"PASS, AF>=0.9",5,54,288,0,0.0,18.8
+lofreq,"PASS, AF>=0.9",10,177,288,0,0.028,61.5
+lofreq,"PASS, AF>=0.9",15,226,288,0,0.306,78.5
+lofreq,"PASS, AF>=0.9",20,244,288,0,0.361,84.7
+lofreq,"PASS, AF>=0.9",30,255,288,0,0.444,88.5
+lofreq,"PASS, AF>=0.9",60,268,288,0,0.528,93.1
+lofreq,"any filter, AF>=0.5",1,0,288,0,0.0,0.0
+lofreq,"any filter, AF>=0.5",3,15,288,0,0.0,5.2
+lofreq,"any filter, AF>=0.5",5,60,288,0,0.0,20.8
+lofreq,"any filter, AF>=0.5",10,196,288,0,0.056,68.1
+lofreq,"any filter, AF>=0.5",15,249,288,0,0.417,86.5
+lofreq,"any filter, AF>=0.5",20,263,288,0,0.556,91.3
+lofreq,"any filter, AF>=0.5",30,280,288,0,0.861,97.2
+lofreq,"any filter, AF>=0.5",60,286,288,0,0.944,99.3
+lofreq,"main cut-off, PASS, AF>=0.5",1,0,288,0,0.0,0.0
+lofreq,"main cut-off, PASS, AF>=0.5",3,15,288,0,0.0,5.2
+lofreq,"main cut-off, PASS, AF>=0.5",5,60,288,0,0.0,20.8
+lofreq,"main cut-off, PASS, AF>=0.5",10,196,288,0,0.056,68.1
+lofreq,"main cut-off, PASS, AF>=0.5",15,249,288,0,0.417,86.5
+lofreq,"main cut-off, PASS, AF>=0.5",20,263,288,0,0.556,91.3
+lofreq,"main cut-off, PASS, AF>=0.5",30,280,288,0,0.861,97.2
+lofreq,"main cut-off, PASS, AF>=0.5",60,286,288,0,0.944,99.3
+mutect2,"PASS, AF>=0.3",1,148,288,30,0.028,51.4
+mutect2,"PASS, AF>=0.3",3,234,288,60,0.361,81.2
+mutect2,"PASS, AF>=0.3",5,256,288,54,0.444,88.9
+mutect2,"PASS, AF>=0.3",10,270,288,16,0.528,93.8
+mutect2,"PASS, AF>=0.3",15,271,288,9,0.556,94.1
+mutect2,"PASS, AF>=0.3",20,272,288,4,0.611,94.4
+mutect2,"PASS, AF>=0.3",30,273,288,5,0.639,94.8
+mutect2,"PASS, AF>=0.3",60,278,288,3,0.722,96.5
+mutect2,"PASS, AF>=0.7",1,72,288,0,0.0,25.0
+mutect2,"PASS, AF>=0.7",3,181,288,0,0.083,62.8
+mutect2,"PASS, AF>=0.7",5,230,288,0,0.278,79.9
+mutect2,"PASS, AF>=0.7",10,262,288,0,0.472,91.0
+mutect2,"PASS, AF>=0.7",15,270,288,0,0.528,93.8
+mutect2,"PASS, AF>=0.7",20,271,288,0,0.583,94.1
+mutect2,"PASS, AF>=0.7",30,270,288,0,0.583,93.8
+mutect2,"PASS, AF>=0.7",60,277,288,0,0.694,96.2
+mutect2,"PASS, AF>=0.9",1,1,288,0,0.0,0.3
+mutect2,"PASS, AF>=0.9",3,13,288,0,0.0,4.5
+mutect2,"PASS, AF>=0.9",5,44,288,0,0.0,15.3
+mutect2,"PASS, AF>=0.9",10,151,288,0,0.056,52.4
+mutect2,"PASS, AF>=0.9",15,200,288,0,0.222,69.4
+mutect2,"PASS, AF>=0.9",20,227,288,0,0.278,78.8
+mutect2,"PASS, AF>=0.9",30,254,288,0,0.417,88.2
+mutect2,"PASS, AF>=0.9",60,271,288,0,0.556,94.1
+mutect2,"any filter, AF>=0.5",1,164,288,44,0.056,56.9
+mutect2,"any filter, AF>=0.5",3,237,288,45,0.306,82.3
+mutect2,"any filter, AF>=0.5",5,257,288,19,0.417,89.2
+mutect2,"any filter, AF>=0.5",10,272,288,8,0.556,94.4
+mutect2,"any filter, AF>=0.5",15,272,288,7,0.556,94.4
+mutect2,"any filter, AF>=0.5",20,273,288,3,0.611,94.8
+mutect2,"any filter, AF>=0.5",30,273,288,2,0.611,94.8
+mutect2,"any filter, AF>=0.5",60,277,288,2,0.694,96.2
+mutect2,"main cut-off, PASS, AF>=0.5",1,148,288,23,0.028,51.4
+mutect2,"main cut-off, PASS, AF>=0.5",3,232,288,30,0.306,80.6
+mutect2,"main cut-off, PASS, AF>=0.5",5,255,288,14,0.417,88.5
+mutect2,"main cut-off, PASS, AF>=0.5",10,270,288,4,0.528,93.8
+mutect2,"main cut-off, PASS, AF>=0.5",15,271,288,4,0.556,94.1
+mutect2,"main cut-off, PASS, AF>=0.5",20,272,288,0,0.611,94.4
+mutect2,"main cut-off, PASS, AF>=0.5",30,272,288,2,0.611,94.4
+mutect2,"main cut-off, PASS, AF>=0.5",60,277,288,1,0.694,96.2
+mutserve,"PASS, AF>=0.3",1,94,288,2,0.0,32.6
+mutserve,"PASS, AF>=0.3",3,215,288,0,0.278,74.7
+mutserve,"PASS, AF>=0.3",5,265,288,3,0.556,92.0
+mutserve,"PASS, AF>=0.3",10,266,288,0,0.833,92.4
+mutserve,"PASS, AF>=0.3",15,288,288,0,1.0,100.0
+mutserve,"PASS, AF>=0.3",20,288,288,0,1.0,100.0
+mutserve,"PASS, AF>=0.3",30,288,288,0,1.0,100.0
+mutserve,"PASS, AF>=0.3",60,288,288,0,1.0,100.0
+mutserve,"PASS, AF>=0.7",1,94,288,0,0.0,32.6
+mutserve,"PASS, AF>=0.7",3,215,288,0,0.278,74.7
+mutserve,"PASS, AF>=0.7",5,265,288,0,0.556,92.0
+mutserve,"PASS, AF>=0.7",10,265,288,0,0.806,92.0
+mutserve,"PASS, AF>=0.7",15,288,288,0,1.0,100.0
+mutserve,"PASS, AF>=0.7",20,288,288,0,1.0,100.0
+mutserve,"PASS, AF>=0.7",30,288,288,0,1.0,100.0
+mutserve,"PASS, AF>=0.7",60,288,288,0,1.0,100.0
+mutserve,"PASS, AF>=0.9",1,94,288,0,0.0,32.6
+mutserve,"PASS, AF>=0.9",3,213,288,0,0.25,74.0
+mutserve,"PASS, AF>=0.9",5,262,288,0,0.528,91.0
+mutserve,"PASS, AF>=0.9",10,264,288,0,0.778,91.7
+mutserve,"PASS, AF>=0.9",15,284,288,0,0.889,98.6
+mutserve,"PASS, AF>=0.9",20,287,288,0,0.972,99.7
+mutserve,"PASS, AF>=0.9",30,288,288,0,1.0,100.0
+mutserve,"PASS, AF>=0.9",60,288,288,0,1.0,100.0
+mutserve,"any filter, AF>=0.5",1,94,288,2,0.0,32.6
+mutserve,"any filter, AF>=0.5",3,215,288,0,0.278,74.7
+mutserve,"any filter, AF>=0.5",5,265,288,3,0.556,92.0
+mutserve,"any filter, AF>=0.5",10,266,288,0,0.833,92.4
+mutserve,"any filter, AF>=0.5",15,288,288,0,1.0,100.0
+mutserve,"any filter, AF>=0.5",20,288,288,0,1.0,100.0
+mutserve,"any filter, AF>=0.5",30,288,288,0,1.0,100.0
+mutserve,"any filter, AF>=0.5",60,288,288,0,1.0,100.0
+mutserve,"main cut-off, PASS, AF>=0.5",1,94,288,2,0.0,32.6
+mutserve,"main cut-off, PASS, AF>=0.5",3,215,288,0,0.278,74.7
+mutserve,"main cut-off, PASS, AF>=0.5",5,265,288,3,0.556,92.0
+mutserve,"main cut-off, PASS, AF>=0.5",10,266,288,0,0.833,92.4
+mutserve,"main cut-off, PASS, AF>=0.5",15,288,288,0,1.0,100.0
+mutserve,"main cut-off, PASS, AF>=0.5",20,288,288,0,1.0,100.0
+mutserve,"main cut-off, PASS, AF>=0.5",30,288,288,0,1.0,100.0
+mutserve,"main cut-off, PASS, AF>=0.5",60,288,288,0,1.0,100.0

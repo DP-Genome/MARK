@@ -1,0 +1,87 @@
+platform,caller,cutoff,libraries,called,expected,complete_libraries,false_outside_homopolymer_and_excluded,false_all_positions,missed_variants_x_libraries
+Illumina,MARK,"main cut-off, DP>=10, QUAL>60",6,56,56,6,0,0,
+Illumina,bcftools,QUAL>60,6,53,56,3,0,3,460Cx3
+Illumina,bcftools,QUAL>60 and DP>=10,6,53,56,3,0,3,460Cx3
+Illumina,bcftools,QUAL>=30,6,53,56,3,0,4,460Cx3
+Illumina,bcftools,"main cut-off, QUAL>=20",6,53,56,3,0,4,460Cx3
+Illumina,bcftools,no QUAL limit,6,55,56,5,2,10,460Cx1
+Illumina,clair3,"PASS, QUAL>=10",6,31,56,0,1,1,263Gx6 73Gx5 250Cx3 460Cx3 16129Ax3 16189Cx1 16217Cx1 152Cx1 477Cx1 16153Ax1
+Illumina,clair3,"PASS, QUAL>=20",6,28,56,0,0,0,263Gx6 73Gx5 250Cx3 460Cx3 16129Ax3 146Cx1 16189Cx1 16217Cx1 16261Tx1 152Cx1 477Cx1 489Cx1 16153Ax1
+Illumina,clair3,"any filter, variant genotype",6,40,56,0,2,4,263Gx3 460Cx3 16129Ax3 250Cx2 73Gx1 16189Cx1 16217Cx1 477Cx1 16153Ax1
+Illumina,clair3,"main cut-off, PASS",6,38,56,0,2,4,263Gx5 460Cx3 16129Ax3 250Cx2 73Gx1 16189Cx1 16217Cx1 477Cx1 16153Ax1
+Illumina,clair3_v2,"PASS, QUAL>=10",6,31,56,0,1,1,263Gx6 73Gx5 250Cx3 460Cx3 16129Ax3 16189Cx1 16217Cx1 152Cx1 477Cx1 16153Ax1
+Illumina,clair3_v2,"PASS, QUAL>=20",6,28,56,0,0,0,263Gx6 73Gx5 250Cx3 460Cx3 16129Ax3 146Cx1 16189Cx1 16217Cx1 16261Tx1 152Cx1 477Cx1 489Cx1 16153Ax1
+Illumina,clair3_v2,"any filter, variant genotype",6,42,56,0,3,5,263Gx3 460Cx3 16129Ax3 73Gx1 16189Cx1 16217Cx1 477Cx1 16153Ax1
+Illumina,clair3_v2,"main cut-off, PASS",6,41,56,0,2,3,263Gx4 460Cx3 16129Ax3 73Gx1 16189Cx1 16217Cx1 477Cx1 16153Ax1
+Illumina,deepvariant,"PASS, QUAL>=10",6,43,56,1,0,1,199Cx3 204Cx3 460Cx3 250Cx2 16189Cx1 263Gx1
+Illumina,deepvariant,"PASS, QUAL>=20",6,41,56,0,0,1,199Cx3 204Cx3 460Cx3 250Cx2 152Cx2 16189Cx1 263Gx1
+Illumina,deepvariant,"any filter, variant genotype",6,45,56,1,0,1,199Cx3 204Cx3 460Cx3 16189Cx1 263Gx1
+Illumina,deepvariant,"main cut-off, PASS",6,45,56,1,0,1,199Cx3 204Cx3 460Cx3 16189Cx1 263Gx1
+Illumina,freebayes,QUAL>60,6,56,56,6,0,4,
+Illumina,freebayes,QUAL>60 and DP>=10,6,56,56,6,0,4,
+Illumina,freebayes,QUAL>=30,6,56,56,6,0,4,
+Illumina,freebayes,"main cut-off, QUAL>=20",6,56,56,6,0,4,
+Illumina,freebayes,no QUAL limit,6,56,56,6,0,4,
+Illumina,gatk_hc,QUAL>60,6,51,56,2,0,1,16223Tx4 460Cx1
+Illumina,gatk_hc,QUAL>60 and DP>=10,6,51,56,2,0,1,16223Tx4 460Cx1
+Illumina,gatk_hc,QUAL>=30,6,51,56,2,0,1,16223Tx4 460Cx1
+Illumina,gatk_hc,"main cut-off, QUAL>=20",6,51,56,2,0,1,16223Tx4 460Cx1
+Illumina,gatk_hc,no QUAL limit,6,51,56,2,0,1,16223Tx4 460Cx1
+Illumina,lofreq,"PASS, AF>=0.3",6,56,56,6,0,3,
+Illumina,lofreq,"PASS, AF>=0.7",6,53,56,3,0,2,460Cx3
+Illumina,lofreq,"PASS, AF>=0.9",6,53,56,3,0,2,460Cx3
+Illumina,lofreq,"any filter, AF>=0.5",6,55,56,5,0,3,460Cx1
+Illumina,lofreq,"main cut-off, PASS, AF>=0.5",6,55,56,5,0,3,460Cx1
+Illumina,mutect2,"PASS, AF>=0.3",6,53,56,4,1,6,16223Tx2 263Gx1
+Illumina,mutect2,"PASS, AF>=0.7",6,50,56,3,1,1,460Cx3 16223Tx2 263Gx1
+Illumina,mutect2,"PASS, AF>=0.9",6,48,56,2,0,0,16223Tx4 460Cx3 263Gx1
+Illumina,mutect2,"any filter, AF>=0.5",6,51,56,3,1,1,16223Tx2 460Cx2 263Gx1
+Illumina,mutect2,"main cut-off, PASS, AF>=0.5",6,51,56,3,1,1,16223Tx2 460Cx2 263Gx1
+Illumina,mutserve,"PASS, AF>=0.3",6,55,56,5,1,6,460Cx1
+Illumina,mutserve,"PASS, AF>=0.7",6,53,56,3,1,5,460Cx3
+Illumina,mutserve,"PASS, AF>=0.9",6,53,56,3,1,3,460Cx3
+Illumina,mutserve,"any filter, AF>=0.5",6,54,56,4,1,6,460Cx2
+Illumina,mutserve,"main cut-off, PASS, AF>=0.5",6,54,56,4,1,6,460Cx2
+Nanopore,MARK,"main cut-off, DP>=10, QUAL>60",18,132,132,18,0,0,
+Nanopore,bcftools,QUAL>60,18,128,132,14,0,12,16223Tx4
+Nanopore,bcftools,QUAL>60 and DP>=10,18,128,132,14,0,12,16223Tx4
+Nanopore,bcftools,QUAL>=30,18,132,132,18,0,12,
+Nanopore,bcftools,"main cut-off, QUAL>=20",18,132,132,18,0,12,
+Nanopore,bcftools,no QUAL limit,18,132,132,18,0,12,
+Nanopore,clair3,"PASS, QUAL>=10",18,132,132,18,0,6,
+Nanopore,clair3,"PASS, QUAL>=20",18,129,132,15,0,6,460Cx3
+Nanopore,clair3,"any filter, variant genotype",18,132,132,18,0,6,
+Nanopore,clair3,"main cut-off, PASS",18,132,132,18,0,6,
+Nanopore,clair3_v2,"PASS, QUAL>=10",18,132,132,18,0,6,
+Nanopore,clair3_v2,"PASS, QUAL>=20",18,129,132,15,0,4,460Cx3
+Nanopore,clair3_v2,"any filter, variant genotype",18,132,132,18,0,6,
+Nanopore,clair3_v2,"main cut-off, PASS",18,132,132,18,0,6,
+Nanopore,deepvariant,"PASS, QUAL>=10",18,131,132,17,0,6,460Cx1
+Nanopore,deepvariant,"PASS, QUAL>=20",18,122,132,11,0,0,460Cx3 16189Cx2 199Cx1 204Cx1 152Cx1 207Ax1 16327Tx1
+Nanopore,deepvariant,"any filter, variant genotype",18,132,132,18,0,11,
+Nanopore,deepvariant,"main cut-off, PASS",18,132,132,18,0,11,
+Nanopore,freebayes,QUAL>60,18,132,132,18,0,21,
+Nanopore,freebayes,QUAL>60 and DP>=10,18,132,132,18,0,21,
+Nanopore,freebayes,QUAL>=30,18,132,132,18,0,21,
+Nanopore,freebayes,"main cut-off, QUAL>=20",18,132,132,18,0,21,
+Nanopore,freebayes,no QUAL limit,18,132,132,18,0,21,
+Nanopore,gatk_hc,QUAL>60,18,122,132,10,0,6,16223Tx6 16247Gx1 16261Tx1 460Cx1 16217Cx1
+Nanopore,gatk_hc,QUAL>60 and DP>=10,18,122,132,10,0,6,16223Tx6 16247Gx1 16261Tx1 460Cx1 16217Cx1
+Nanopore,gatk_hc,QUAL>=30,18,123,132,10,0,6,16223Tx6 16247Gx1 16261Tx1 16217Cx1
+Nanopore,gatk_hc,"main cut-off, QUAL>=20",18,123,132,10,0,6,16223Tx6 16247Gx1 16261Tx1 16217Cx1
+Nanopore,gatk_hc,no QUAL limit,18,123,132,10,0,6,16223Tx6 16247Gx1 16261Tx1 16217Cx1
+Nanopore,lofreq,"PASS, AF>=0.3",18,132,132,18,0,6,
+Nanopore,lofreq,"PASS, AF>=0.7",18,129,132,15,0,6,460Cx3
+Nanopore,lofreq,"PASS, AF>=0.9",18,125,132,11,0,0,146Cx4 460Cx3
+Nanopore,lofreq,"any filter, AF>=0.5",18,132,132,18,0,6,
+Nanopore,lofreq,"main cut-off, PASS, AF>=0.5",18,132,132,18,0,6,
+Nanopore,mutect2,"PASS, AF>=0.3",18,128,132,15,2,12,16223Tx3 263Gx1
+Nanopore,mutect2,"PASS, AF>=0.7",18,128,132,15,1,4,16223Tx3 263Gx1
+Nanopore,mutect2,"PASS, AF>=0.9",18,123,132,11,1,3,16223Tx6 263Gx1 460Cx1 16247Gx1
+Nanopore,mutect2,"any filter, AF>=0.5",18,128,132,15,1,6,16223Tx3 263Gx1
+Nanopore,mutect2,"main cut-off, PASS, AF>=0.5",18,128,132,15,1,6,16223Tx3 263Gx1
+Nanopore,mutserve,"PASS, AF>=0.3",18,132,132,18,2,14,
+Nanopore,mutserve,"PASS, AF>=0.7",18,132,132,18,0,6,
+Nanopore,mutserve,"PASS, AF>=0.9",18,132,132,18,0,0,
+Nanopore,mutserve,"any filter, AF>=0.5",18,132,132,18,2,14,
+Nanopore,mutserve,"main cut-off, PASS, AF>=0.5",18,132,132,18,2,14,
