@@ -1,0 +1,11 @@
+amplicon	lin_pos	rcrs	ref	alt	level	molecules_covering	molecules_changed
+Amp1	7777	16061	T	C	0.15	621	93
+Amp2	7889	16173	C	T	0.2	327	65
+Amp3	8021	16305	A	G	0.3	460	138
+Amp4	8156	16440	T	C	0.5	260	130
+Amp5	8240	16524	A	G	0.01	444	4
+Amp6	8367	82	A	G	0.02	590	12
+Amp7	8480	195	T	C	0.03	586	18
+Amp8	8564	279	T	C	0.05	1317	66
+Amp9	8681	396	A	G	0.07	348	24
+Amp10	8809	524	C	T	0.1	647	65

@@ -12,6 +12,8 @@ The sample sheet, expected profiles, scripts and results behind the variant call
 | `caller_results_downsampled.csv` | The same on 12 nanopore libraries downsampled at random to mean depths of 1 to 60 reads |
 | `input_tables/` | Small tables read by the scripts |
 
+The heteroplasmy and mixture tests are in [`heteroplasmy_and_mixtures/`](heteroplasmy_and_mixtures), with their own README.
+
 ## Scripts
 
 | Script | Purpose |
