@@ -27,7 +27,7 @@ mark_resolve() {
   else printf '%s\n' "$1"; fi
 }
 
-VERSION="1.7.3"
+VERSION="1.7.4"
 
 mark_help() {
   cat <<EOF
@@ -59,7 +59,6 @@ TRIMMING AND CLIPPING
   TRIM_MODE="exact"           exact: keep only whole single-amplicon products, cut at their own primers;
                               standard: cut adapter sequences from the adapter list wherever found
   PRIMER_ERR="0.10"           Error rate allowed in a primer match (exact mode)
-  PRIMER_MIN_OVERLAP="3"      Minimum primer match length (exact mode)
   EXTRA_TRIM="0"              Extra bases trimmed from both read ends (standard mode)
   CUTADAPT_ERR="0.10"         Adapter match error rate (standard mode)
   CUTADAPT_OVL="5"            Minimum adapter overlap (standard mode)
@@ -68,7 +67,8 @@ READ FILTERS AND MERGING
   READQ="20"                  A base is good quality at this Phred score or above (fastp)
   UNQUAL_PCT="40"             A pair is dropped if more than this % of a read's bases are below READQ
   N_BASE_LIMIT="5"            A pair is dropped if a read has more N bases than this
-  MIN_LEN="90"                Shortest merged fragment kept
+  MIN_LEN="90"                Shortest read kept, applied to read 1 and read 2 before merging and to the merged fragment;
+                              the final length window is MIN_LEN_POST to MAX_LEN_POST
   MERGE2_CUT_Q="20"           Second merge pass: 3' quality trimming threshold for pairs that did not merge
   MERGE2_CUT_WINDOW="4"       Second merge pass: window size for that trimming
   MERGE2_MIN_LEN="30"         Second merge pass: shortest read kept after that trimming
@@ -117,7 +117,6 @@ input_path="$1"
 threads="${threads:-8}"
 pipeline_name="MARK-I"
 
-DISCARD_WARN_PCT="${DISCARD_WARN_PCT:-5}"
 
 # fastp settings
 READQ="${READQ:-20}"
@@ -209,13 +208,16 @@ HET_MIN_AF="${HET_MIN_AF:-0.05}"
 # MIX_MIN_AF of the reads covering them, is flagged in WARNINGS.txt and in the sample report (MARK_mixture_check.py,
 # <lib>_mixture_check.tsv). 0 = off. Needs pysam (in the MARK environment).
 MIX_MIN_AF="${MIX_MIN_AF:-0.02}"
-EDGE_PROTECT="${EDGE_PROTECT:-1}"
 
 # --- Checks ---
 if [[ ! -f "$regions_bed" ]]; then
   echo "Error: '$regions_bed' not found."
   exit 1
 fi
+# v1.7.4: the excluded sites are read from the regions BED (Excluded_Site rows), so a custom BED changes them too.
+# "POS<0" is never true: a BED without Excluded_Site rows excludes nothing.
+excluded_expr="$(awk '$4 == "Excluded_Site" || $4 == "Blacklist_Site" { for (p = $2 + 1; p <= $3; p++) printf "%sPOS=%d", (n++ ? " || " : ""), p }
+  END { if (!n) printf "POS<0" }' "$regions_bed")"
 if [[ ! -f "$ref" ]]; then
   echo "Error: Reference FASTA '$ref' not found."
   exit 1
@@ -261,7 +263,6 @@ INSERTS_BED="$(mark_resolve "$INSERTS_BED")"
 # v1.2.9: the primer-clipping step reads both BEDs, in either mode
 [[ -f "$PRIMERS_BED" && -f "$INSERTS_BED" ]] || { echo "Error: primer BED '$PRIMERS_BED' or inserts BED '$INSERTS_BED' not found."; exit 1; }
 PRIMER_ERR="${PRIMER_ERR:-0.10}"
-PRIMER_MIN_OVERLAP="${PRIMER_MIN_OVERLAP:-3}"
 # A low primer-pair share never stops the run (v1.2.5). Reads without a primer pair are always
 # removed; a library below PRIMER_WARN_PCT is flagged in WARNINGS.txt, its log and the run summary,
 # so a kit or primer mismatch cannot pass unnoticed.
@@ -917,7 +918,7 @@ for r1 in "${files[@]}"; do
     vcf_annotated_base="$sample_out/${base}_baseline_annotated_all.vcf"
     run_log bcftools annotate -a "$sample_bed" -c CHROM,FROM,TO,RegionType -h "$sample_out/hdr.txt" -Ov -o "$vcf_annotated_base" "$vcf_qual_base"
 
-    run_log bash -c "bcftools view -i 'TYPE=\"snp\" && QUAL>$STRICT_QUAL' '$vcf_annotated_base' | bcftools filter -e 'POS=7898 || POS=7899 || POS=8595' -Ov -o '$sample_out/${base}_baseline_snps.vcf'"
+    run_log bash -c "bcftools view -i 'TYPE=\"snp\" && QUAL>$STRICT_QUAL' '$vcf_annotated_base' | bcftools filter -e '$excluded_expr' -Ov -o '$sample_out/${base}_baseline_snps.vcf'"
     run_log bash -c "bcftools view -i 'TYPE=\"snp\" && QUAL>$STRICT_QUAL' '$vcf_annotated_base' | bcftools filter -e 'RegionType=\"HP_Region\" || RegionType=\"Excluded_Site\"' -Ov -o '$sample_out/${base}_baseline_clean.vcf'"
     run_log bcftools filter -i 'RegionType="HP_Region"' -Ov -o "$sample_out/${base}_baseline_homopolymers.vcf" "$vcf_annotated_base"
   fi
@@ -1199,7 +1200,7 @@ if AMPS:
     vcf_annotated_trimmed="$sample_out/${base}_trimmed_annotated_all.vcf"
     run_log bcftools annotate -a "$sample_bed" -c CHROM,FROM,TO,RegionType -h "$sample_out/hdr.txt" -Ov -o "$vcf_annotated_trimmed" "$vcf_qual_trimmed"
 
-    run_log bash -c "bcftools view -i 'TYPE=\"snp\" && QUAL>$STRICT_QUAL' '$vcf_annotated_trimmed' | bcftools filter -e 'POS=7898 || POS=7899 || POS=8595' -Ov -o '$sample_out/${base}_trimmed_snps.vcf'"
+    run_log bash -c "bcftools view -i 'TYPE=\"snp\" && QUAL>$STRICT_QUAL' '$vcf_annotated_trimmed' | bcftools filter -e '$excluded_expr' -Ov -o '$sample_out/${base}_trimmed_snps.vcf'"
     run_log bash -c "bcftools view -i 'TYPE=\"snp\" && QUAL>$STRICT_QUAL' '$vcf_annotated_trimmed' | bcftools filter -e 'RegionType=\"HP_Region\" || RegionType=\"Excluded_Site\"' -Ov -o '$sample_out/${base}_trimmed_clean.vcf'"
     run_log bcftools filter -i 'RegionType="HP_Region"' -Ov -o "$sample_out/${base}_trimmed_homopolymers.vcf" "$vcf_annotated_trimmed"
     
@@ -1250,10 +1251,10 @@ with open(dst, "w") as out:
     fi
 
     # v1.7: MIXTURE CHECK - a second haplotype (minor bases linked on the same reads)
-    mix_tsv="$sample_out/${base}_mixture_check.tsv"; rm -f "$mix_tsv"
+    mix_tsv="$sample_out/${base}_mixture_check.tsv"; rm -f "$mix_tsv"; mix_failed=0
     if awk -v f="$MIX_MIN_AF" 'BEGIN{exit !(f > 0)}'; then
       echo "[Checking] Mixture: are minor bases linked on the same reads (a second haplotype, >= $MIX_MIN_AF of reads)?" | tee -a "$log_file"
-      mix_line=$(python3 "$SCRIPT_DIR/MARK_mixture_check.py" "$bam_trimmed" "$regions_bed" "$mix_tsv" "$MIX_MIN_AF" "$BASEQ_MIN" "$MAPQ_MIN" 2>>"$log_file" | grep '^MIXTURE')
+      mix_line=$(python3 "$SCRIPT_DIR/MARK_mixture_check.py" "$bam_trimmed" "$regions_bed" "$mix_tsv" "$MIX_MIN_AF" "$BASEQ_MIN" "$MAPQ_MIN" 2>>"$log_file" | grep '^MIXTURE' || true)   # v1.7.4: a failed check must not stop the run
       IFS=$'\t' read -r _ mix_yes mix_share mix_n mix_pos mix_amps <<< "$mix_line"
       if [[ "$mix_yes" == "yes" ]]; then
         mix_pct=$(awk -v s="$mix_share" 'BEGIN{printf "%.1f", 100 * s}')
@@ -1275,7 +1276,15 @@ with open(dst, "w") as out:
       elif [[ "$mix_yes" == "no" ]]; then
         echo "[Checking] Mixture: no evidence of a second haplotype." | tee -a "$log_file"
       else
-        echo "[Checking] Mixture check could not run (needs python3 with pysam); see the log." | tee -a "$log_file"
+        mix_failed=1; rm -f "$mix_tsv"
+        mark_warn "$base" "mixture check could not run" "all" "not checked" "-" "-" "-" \
+          "the calls are not affected, but a mixture or contamination would not be flagged; needs python3 with pysam; see ${base}.log"
+        {
+          echo "################################################################################"
+          echo "## WARNING: $base - the MIXTURE CHECK could not run (it needs python3 with pysam); see ${base}.log"
+          echo "##          The calls are not affected, but a mixture or contamination would not be flagged."
+          echo "################################################################################"
+        } | tee -a "$log_file" >&2
       fi
     fi
 
@@ -1287,7 +1296,7 @@ echo "[Processing] Extracting heteroplasmy summary for $base..." | tee -a "$log_
 # Define the output path strictly inside the sample's timestamped folder
 het_output="$sample_out/${base}_final_sample_report.tsv"
 
-MARK_HET_MIN_AF="$HET_MIN_AF" MARK_CALLER="$VARIANT_CALLER" python3 -c '
+MARK_MIX_FAILED="${mix_failed:-0}" MARK_HET_MIN_AF="$HET_MIN_AF" MARK_CALLER="$VARIANT_CALLER" python3 -c '
 import sys, os
 
 # v1.2.8: the sample report is built from the VCFs of the final (primer-clipped) BAM only. The review
@@ -1448,6 +1457,10 @@ with open(het_output, "w") as out:
         out.write(f"\n### HETEROPLASMY: ALLELES AT {_h:.0%} OR MORE (for review, not calls) ###\n")
         out.write(HEADER)
         write_variants(het)
+    if os.environ.get("MARK_MIX_FAILED") == "1":
+        out.write("\n### MIXTURE CHECK: NOT DONE ###\n")
+        out.write("# The mixture check could not run (it needs python3 with pysam; see the log), so this library was not checked for a "
+                  "second haplotype.\n")
     _mix = os.path.join(sample_dir, base_name + "_mixture_check.tsv")
     if os.path.exists(_mix):
         _ml = open(_mix).read().splitlines()
@@ -1467,7 +1480,7 @@ with open(het_output, "w") as out:
       call_variants bcftools "$bam_trimmed" "${bp}_raw.vcf"
       run_log bcftools filter -i "QUAL>$SAFETY_QUAL && INFO/DP>=$MIN_DEPTH" -Ov -o "${bp}_qual_filtered.vcf" "${bp}_raw.vcf"
       run_log bcftools annotate -a "$sample_bed" -c CHROM,FROM,TO,RegionType -h "$sample_out/hdr.txt" -Ov -o "${bp}_annotated_all.vcf" "${bp}_qual_filtered.vcf"
-      run_log bash -c "bcftools view -i 'TYPE=\"snp\" && QUAL>$STRICT_QUAL' '${bp}_annotated_all.vcf' | bcftools filter -e 'POS=7898 || POS=7899 || POS=8595' -Ov -o '${bp}_snps.vcf'"
+      run_log bash -c "bcftools view -i 'TYPE=\"snp\" && QUAL>$STRICT_QUAL' '${bp}_annotated_all.vcf' | bcftools filter -e '$excluded_expr' -Ov -o '${bp}_snps.vcf'"
       run_log bash -c "bcftools view -i 'TYPE=\"snp\" && QUAL>$STRICT_QUAL' '${bp}_annotated_all.vcf' | bcftools filter -e 'RegionType=\"HP_Region\" || RegionType=\"Excluded_Site\"' -Ov -o '${bp}_clean.vcf'"
       python3 -c '
 import sys

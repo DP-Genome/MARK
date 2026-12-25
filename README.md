@@ -52,7 +52,7 @@ Both pipelines map reads to a **linearized mitochondrial reference** and split t
   Performs independent variant calling, annotation, and depth tracking for both the baseline and trimmed tracks. This allows direct comparison of how amplicon-boundary enforcement affects variant detection.
 
 - **Amplicon-Aware Processing**  
-  Uses a maximum-overlap rule to assign reads to their most appropriate amplicon and applies boundary-aware trimming to reduce overlap-related artifacts.
+  Assigns each read to its amplicon by its own ends, which must lie within 10 bp of the expected product ends, and removes the primers of that amplicon. The maximum-overlap rule is only the fallback for a read with neither end at an expected product end.
 
 - **Automated Post-Processing**  
   Includes tools to convert linearized VCF coordinates back to standard circular rCRS positions and clean BAM headers for downstream review.
@@ -236,7 +236,7 @@ variables on the command line. Default values are shown.
 |---|---|---|
 | `TRIM_MODE` | `exact` | `exact`: keep a read only if it is one whole amplicon product (forward and reverse primer of the same amplicon), cut at its own primers. `standard`: cut adapter-list sequences wherever found. |
 | `PRIMER_ERR` | ONT `0.15`, Illumina `0.10` | Error rate allowed in a primer match (exact mode). |
-| `PRIMER_MIN_OVERLAP` | ONT `18`, Illumina `3` | Minimum primer match length (exact mode). |
+| `PRIMER_MIN_OVERLAP` | ONT `18` | Nanopore only: minimum primer match length (exact mode). Illumina primers are anchored to the read start and must match in full. |
 | `EXTRA_TRIM` | `0` | Extra bases trimmed from both read ends (nanopore; Illumina in standard mode). |
 | `FASTPLONG_ADAPTER_TRIM` | `0` | Nanopore, exact mode: `1` lets fastplong auto-trim adapters (off, because it also cut primer bases). |
 | `CUTADAPT_ERR`, `CUTADAPT_OVL` | `0.10`, `5` | Adapter match error rate and minimum overlap (standard mode). |
@@ -246,12 +246,12 @@ variables on the command line. Default values are shown.
 | Setting | Default | Pipeline | What it does |
 |---|---|---|---|
 | `MAX_LEN` | `1500` | nanopore | Reads longer than this are removed first (length safeguard). |
-| `QS_MIN` | `10` | nanopore | Minimum mean read quality (the `qs` tag in the FASTQ header). |
+| `QS_MIN` | `10` | nanopore | Minimum mean read quality (the `qs:f:` tag in the FASTQ header). Reads without the tag cannot be checked: they are kept, and the library is listed in `WARNINGS.txt`. |
 | `READQ` | `20` | Illumina | A base counts as good quality at this Phred score or above (fastp). |
 | `UNQUAL_PCT` | `40` | Illumina | A pair is dropped if more than this % of a read's bases are below `READQ`. |
 | `N_BASE_LIMIT` | `5` | Illumina | A pair is dropped if a read has more N bases than this. |
 | `MERGE2_CUT_Q`, `MERGE2_CUT_WINDOW`, `MERGE2_MIN_LEN` | `20`, `4`, `30` | Illumina | Second merge pass for pairs that did not merge: 3′ quality trimming threshold, window and shortest read kept. |
-| `MIN_LEN` | `90` | both | Nanopore: shortest read after adapter trimming (standard mode). Illumina: shortest merged fragment. |
+| `MIN_LEN` | `90` | both | Nanopore: shortest read after adapter trimming (standard mode). Illumina: shortest read kept, applied to read 1 and read 2 before merging and to the merged fragment (the final length window is `MIN_LEN_POST` to `MAX_LEN_POST`). |
 | `MIN_LEN_POST`, `MAX_LEN_POST` | `90`, `300` | both | Length window for products after trimming (amplicons are 144–237 bp). |
 | `MIN_ALIGNED_POST` | `30` | both | Template bases a read must align after primer clipping, or it is removed with its mate. |
 

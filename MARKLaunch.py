@@ -95,11 +95,10 @@ PARAM_HELP = {
         "Length safeguard, the first step: nanopore reads longer than this many bases are removed. The amplicons "
         "are 144-237 bp, so this only removes very long artefacts. Illumina does not use it: its reads are at most "
         "151 bases, so a maximum can never apply."),
-    'DISCARD_WARN_PCT': ("Nanopore and Illumina (not used)",
-        "Defined in both pipeline scripts, but no step currently reads it, so changing it has no effect."),
     'QS_MIN': ("Nanopore",
         "Reads whose mean basecaller quality (the qs score in the FASTQ header) is below this are removed. "
-        "Q10 corresponds to about 90% base accuracy."),
+        "Q10 corresponds to about 90% base accuracy.\n\nReads without the score in their header (the qs:f: tag) cannot be "
+        "checked: they are kept and the library is listed in WARNINGS.txt."),
     'SAFETY_QUAL': ("Nanopore and Illumina",
         "First variant filter: calls with a quality (QUAL) at or below this value are dropped. Together with "
         "MIN_DEPTH this produces the *_qual_filtered.vcf files that all later call sets start from.\n\n"
@@ -140,8 +139,8 @@ PARAM_HELP = {
         "first variant filter (see SAFETY_QUAL). An amplicon with any position below this depth in the final "
         "BAM is also listed in WARNINGS.txt, because variants there cannot be called."),
     'MIN_LEN': ("Nanopore and Illumina",
-        "Illumina: the shortest merged fragment kept when read pairs are merged. Shorter fragments are "
-        "mostly primer dimers and amplicon-overlap products.\n\nNanopore, standard mode: the shortest read "
+        "Illumina: the shortest read kept. It applies to read 1 and read 2 before merging, so a pair is dropped when "
+        "either read is shorter, and to the merged fragment. The final length window is MIN_LEN_POST to MAX_LEN_POST.\n\nNanopore, standard mode: the shortest read "
         "kept after adapter trimming."),
     'MIN_LEN_POST': ("Nanopore and Illumina",
         "The shortest product kept after trimming: the lower end of the final length window, the same on both "
@@ -171,7 +170,7 @@ PARAM_HELP = {
 class MitoPipelineDashboard:
     def __init__(self, root):
         self.root = root
-        self.root.title("MARK v1.7.3 — Mitochondrial Amplicon Resolving Kit")
+        self.root.title("MARK v1.7.4 — Mitochondrial Amplicon Resolving Kit")
         self.root.geometry("1180x880")
         self.root.minsize(900, 620)
         self.root.configure(bg=Theme.BG)
@@ -190,19 +189,18 @@ class MitoPipelineDashboard:
             'TRIM_MODE': 'exact',           # exact (exact amplicon trimming, default) | standard (adapter-list trimming); drop-down below
             'MAX_LEN': '1500',
             'FASTPLONG_ADAPTER_TRIM': '0',   # nanopore, TRIM_MODE=exact only: 1 = fastplong auto adapter trimming
-            'DISCARD_WARN_PCT': '5',
             'QS_MIN': '10',
             'SAFETY_QUAL': '20',
             'STRICT_QUAL': '60',
             'HET_MIN_AF': '0.05',           # v1.6: heteroplasmy report; 0 = off
             'MIX_MIN_AF': '0.02',           # v1.7: mixture check (second haplotype); 0 = off
             'PILEUP_MAX_DEPTH': '0',                # v1.2.10: 0 = no limit
-            'MIN_DEPTH': '15',
+            'MIN_DEPTH': '10',
             'MIN_LEN': '90',
             'MIN_LEN_POST': '90',
             'MAX_LEN_POST': '300',
             'MIN_ALIGNED_POST': '30',
-            'EXTRA_TRIM': '22',
+            'EXTRA_TRIM': '0',
             'READQ': '20',
             'UNQUAL_PCT': '40',
         }
@@ -603,7 +601,7 @@ class MitoPipelineDashboard:
                  bg=Theme.NAVY, fg="#FFFFFF",
                  font=(Theme.UI, 14, "bold")).pack(anchor='w')
         tk.Label(text_block,
-                 text="ONT / Illumina mitochondrial sequencing pipeline   ·   v1.7.3",
+                 text="ONT / Illumina mitochondrial sequencing pipeline   ·   v1.7.4",
                  bg=Theme.NAVY, fg="#9DB0CC",
                  font=(Theme.UI, 9)).pack(anchor='w', pady=(2, 0))
 
@@ -2123,7 +2121,7 @@ class HeadlessPostProcessor:
         return 0
 
 
-CLI_HELP = """MARK v1.7.3 launcher
+CLI_HELP = """MARK v1.7.4 launcher
 
   python3 MARKLaunch.py                          open the dashboard (GUI)
   python3 MARKLaunch.py --postprocess RUN_FOLDER run the four Post-Processing steps on a finished run folder

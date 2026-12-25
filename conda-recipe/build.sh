@@ -23,8 +23,8 @@ cp MARK_Adapter_List_ONT.txt $PREFIX/bin/ || echo "Warning: ONT adapter list mis
 cp rCRS.fasta $PREFIX/bin/ || echo "Warning: rCRS missing"
 
 # Measured CRM Nested coordinates: amplicon inserts, full PCR products, and the
-# primer footprints between them. Reference/annotation data - the pipelines carry
-# their own copy of the product coordinates internally.
+# primer footprints between them. The pipelines read the primer and insert BEDs at run
+# time (since v1.2.9), so they must be installed next to the scripts.
 cp CRM_Nested_inserts.bed $PREFIX/bin/ || echo "Warning: inserts BED missing"
 cp CRM_Nested_products.bed $PREFIX/bin/ || echo "Warning: products BED missing"
 cp CRM_Nested_primers_empirical.bed $PREFIX/bin/ || echo "Warning: primers BED missing"

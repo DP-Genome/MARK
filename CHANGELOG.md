@@ -3,6 +3,7 @@
 What changed in each version of MARK, newest first. The notes for each version are also on the
 [GitHub Releases page](https://github.com/DP-Genome/MARK/releases).
 
+- [v1.7.4](#v174) (2026-12-25)
 - [v1.7.3](#v173) (2026-11-20)
 - [v1.7.2](#v172) (2026-11-19)
 - [v1.7.1](#v171) (2026-11-19)
@@ -23,6 +24,36 @@ What changed in each version of MARK, newest first. The notes for each version a
 - [v1.2.4](#v124)
 - [v1.2.3](#v123)
 - [v1.2.1](#v121) (2026-09-15)
+
+---
+
+<a id="v174"></a>
+
+## MARK v1.7.4: no silent skips
+
+v1.7.4 fixes two problems in how a run reports itself, and tidies settings and documentation. Variant calling, the
+filters and the defaults are the same as in v1.7.
+All 60 datasets of the validation study (24 libraries) were run again: every call set, table and sample report is
+identical to v1.7. The new warning is raised for the 27 datasets whose FASTQ files have no `qs:f:` tag.
+
+- **The Q10 read filter no longer skips silently (nanopore).** The filter reads each read's mean quality from the
+  `qs:f:` tag in the FASTQ header. A file whose first read had no tag was passed on unfiltered, without a message. Now
+  every read's header is checked. Reads without the tag are still kept, because they cannot be judged, but the library
+  is listed in `WARNINGS.txt`, a warning is shown on screen and in the log, and the step is named
+  `1_QS_GE10_SKIPPED_see_WARNINGS` (or `_PARTLY_SKIPPED_`) in `run_summary.txt`. Tags separated by spaces are now read
+  too. Before, every read of such a file was removed.
+- **A failed mixture check no longer stops the run.** When `MARK_mixture_check.py` could not run, for example because
+  pysam was missing, the whole run stopped without a sample report. Now the run continues, the library is listed in
+  `WARNINGS.txt`, and the sample report says that the check was not done.
+- **Excluded sites come from the regions BED.** They were written into the scripts as fixed positions. A custom
+  `regions_bed` now changes them as well.
+- **fastplong's read filters are written out.** Reads shorter than 20 bases, with more than 40% of bases below Q15, or
+  with more than 10% N are removed, as before. The values no longer depend on fastplong's defaults.
+- **Settings.** `PRIMER_MIN_OVERLAP` is now nanopore only. It never had an effect on Illumina, where the primers are
+  anchored and must match in full. `DISCARD_WARN_PCT` and `EDGE_PROTECT`, which no step used, are removed. The launcher's
+  parameter table now starts from the script defaults for `MIN_DEPTH` (10) and `EXTRA_TRIM` (0).
+- **Documentation.** `MIN_LEN` on Illumina applies to read 1 and read 2 before merging, and to the merged fragment. The
+  README now also describes how reads are assigned to amplicons in exact mode.
 
 ---
 

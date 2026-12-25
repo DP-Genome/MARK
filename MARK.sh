@@ -27,7 +27,7 @@ mark_resolve() {
   else printf '%s\n' "$1"; fi
 }
 
-VERSION="1.7.3"
+VERSION="1.7.4"
 
 mark_help() {
   cat <<EOF
@@ -115,7 +115,6 @@ threads="${threads:-8}"
 pipeline_name="MARK"
 
 MAX_LEN="${MAX_LEN:-1500}"
-DISCARD_WARN_PCT="${DISCARD_WARN_PCT:-5}"
 QS_MIN="${QS_MIN:-10}"
 MIN_LEN="${MIN_LEN:-90}"
 MIN_LEN_POST="${MIN_LEN_POST:-90}"
@@ -201,13 +200,16 @@ HET_MIN_AF="${HET_MIN_AF:-0.05}"
 # MIX_MIN_AF of the reads covering them, is flagged in WARNINGS.txt and in the sample report (MARK_mixture_check.py,
 # <lib>_mixture_check.tsv). 0 = off. Needs pysam (in the MARK environment).
 MIX_MIN_AF="${MIX_MIN_AF:-0.02}"
-EDGE_PROTECT="${EDGE_PROTECT:-1}"
 
 # --- Checks ---
 if [[ ! -f "$regions_bed" ]]; then
   echo "Error: '$regions_bed' not found."
   exit 1
 fi
+# v1.7.4: the excluded sites are read from the regions BED (Excluded_Site rows), so a custom BED changes them too.
+# "POS<0" is never true: a BED without Excluded_Site rows excludes nothing.
+excluded_expr="$(awk '$4 == "Excluded_Site" || $4 == "Blacklist_Site" { for (p = $2 + 1; p <= $3; p++) printf "%sPOS=%d", (n++ ? " || " : ""), p }
+  END { if (!n) printf "POS<0" }' "$regions_bed")"
 if [[ ! -f "$ref" ]]; then
   echo "Error: Reference FASTA '$ref' not found."
   exit 1
@@ -784,7 +786,10 @@ for fq in "${files[@]}"; do
   fp_html="$sample_out/${base}_fastplong.html"
   fp_json="$sample_out/${base}_fastplong.json"
   
-  run_log fastplong -i "$fq" -o "$maxlen_fq" --failed_out "$maxlen_failed" "$FASTPLONG_MAXLEN_FLAG" "$MAX_LEN" ${fastplong_extra[@]+"${fastplong_extra[@]}"} -h "$fp_html" -j "$fp_json"
+  # v1.7.4: the read filters fastplong applies by default are written out, so a new fastplong default cannot change them:
+  # shorter than 20 bases, more than 40% of bases below Q15, or more than 10% N.
+  run_log fastplong -i "$fq" -o "$maxlen_fq" --failed_out "$maxlen_failed" "$FASTPLONG_MAXLEN_FLAG" "$MAX_LEN" \
+    --length_required 20 --qualified_quality_phred 15 --unqualified_percent_limit 40 --n_percent_limit 10 ${fastplong_extra[@]+"${fastplong_extra[@]}"} -h "$fp_html" -j "$fp_json"
   len_reads=$(count_fastq_reads "$maxlen_fq")
   len_drop=$((input_reads - len_reads))
   len_pct=$(awk -v d="$len_drop" -v i="$input_reads" 'BEGIN { if(i>0) printf "%.2f", (d/i)*100; else print "0.00" }')
@@ -792,23 +797,42 @@ for fq in "${files[@]}"; do
 
   # --- STEP 1: QS Filtering ---
   qs_fq="$sample_out/${base}_qsGE${QS_MIN}.fastq"
-  if head -n 1 "$maxlen_fq" | grep -q "qs:f:"; then
-      awk -v qs_min="$QS_MIN" '
-        function get_qs(h, n,i,a,v) {
-          n = split(h, a, "\t");
-          for (i=1; i<=n; i++) { if (index(a[i], "qs:f:") == 1) return substr(a[i], 6) + 0; }
-          return -1;
-        }
-        NR%4==1 { h=$0; keep = (get_qs(h) >= qs_min); if(keep) print h; next }
-        { if(keep) print $0 }
-      ' "$maxlen_fq" > "$qs_fq"
-  else
-      cp "$maxlen_fq" "$qs_fq"
+  # v1.7.4: every header is checked, not only the first. A read without a qs:f: tag cannot be judged: it is kept, counted,
+  # and reported (WARNINGS.txt, the log and the run summary). Before, a file without tags skipped this filter silently.
+  qs_counts="$sample_out/${base}_qs_counts.tmp"
+  QS_COUNTS="$qs_counts" awk -v qs_min="$QS_MIN" '
+    function get_qs(h, n,i,a) {
+      n = split(h, a, /[ \t]+/);
+      for (i=1; i<=n; i++) { if (index(a[i], "qs:f:") == 1) return substr(a[i], 6) + 0; }
+      return -1;
+    }
+    NR%4==1 { q = get_qs($0); if (q < 0) { untagged++; keep = 1 } else keep = (q >= qs_min) }
+    keep
+    END { f = ENVIRON["QS_COUNTS"]; print untagged + 0 > f }
+  ' "$maxlen_fq" > "$qs_fq"
+  qs_untagged=$(cat "$qs_counts"); rm -f "$qs_counts"
+  qs_step="1_QS_GE${QS_MIN}"
+  if [[ "$qs_untagged" -gt 0 ]] && awk -v q="$QS_MIN" 'BEGIN{ exit !(q > 0) }'; then
+    if [[ "$qs_untagged" -eq "$len_reads" ]]; then
+      qs_step+="_SKIPPED_see_WARNINGS"; qs_what="Q${QS_MIN} read filter skipped"
+    else
+      qs_step+="_PARTLY_SKIPPED_see_WARNINGS"; qs_what="Q${QS_MIN} read filter skipped for some reads"
+    fi
+    qs_un_pct=$(awk -v u="$qs_untagged" -v i="$len_reads" 'BEGIN{ printf "%.1f", (i > 0) ? 100 * u / i : 0 }')
+    mark_warn "$base" "$qs_what" "all" "${qs_un_pct}% without a score" "0%" "$qs_untagged" "$len_reads" \
+      "these reads have no qs:f: tag in the FASTQ header, so their mean quality could not be checked and they were kept"
+    {
+      echo "################################################################################"
+      echo "## WARNING: $base - $qs_what: $qs_untagged of $len_reads reads have no qs:f: tag in the FASTQ header"
+      echo "##          Their mean quality could not be checked and they were KEPT. Make sure the basecaller already removed"
+      echo "##          reads below Q${QS_MIN}, or basecall again with the qs tag written to the FASTQ header."
+      echo "################################################################################"
+    } | tee -a "$log_file" >&2
   fi
   qs_reads=$(count_fastq_reads "$qs_fq")
   qs_drop=$((len_reads - qs_reads))
   qs_pct=$(awk -v d="$qs_drop" -v i="$len_reads" 'BEGIN { if(i>0) printf "%.2f", (d/i)*100; else print "0.00" }')
-  printf "%s\t1_QS_GE%s\t%s\t%s\t%s\t%s%%\n" "$base" "$QS_MIN" "$len_reads" "$qs_reads" "$qs_drop" "$qs_pct" >> "$run_summary_file"
+  printf "%s\t%s\t%s\t%s\t%s\t%s%%\n" "$base" "$qs_step" "$len_reads" "$qs_reads" "$qs_drop" "$qs_pct" >> "$run_summary_file"
 
   # --- STEP 2: Preprocessing ---
   run_log fastqc "$qs_fq" --outdir "$sample_out"
@@ -930,7 +954,7 @@ for fq in "${files[@]}"; do
     vcf_annotated_base="$sample_out/${base}_baseline_annotated_all.vcf"
     run_log bcftools annotate -a "$sample_bed" -c CHROM,FROM,TO,RegionType -h "$sample_out/hdr.txt" -Ov -o "$vcf_annotated_base" "$vcf_qual_base"
 
-    run_log bash -c "bcftools view -i 'TYPE=\"snp\" && QUAL>$STRICT_QUAL' '$vcf_annotated_base' | bcftools filter -e 'POS=7898 || POS=7899 || POS=8595' -Ov -o '$sample_out/${base}_baseline_snps.vcf'"
+    run_log bash -c "bcftools view -i 'TYPE=\"snp\" && QUAL>$STRICT_QUAL' '$vcf_annotated_base' | bcftools filter -e '$excluded_expr' -Ov -o '$sample_out/${base}_baseline_snps.vcf'"
     run_log bash -c "bcftools view -i 'TYPE=\"snp\" && QUAL>$STRICT_QUAL' '$vcf_annotated_base' | bcftools filter -e 'RegionType=\"HP_Region\" || RegionType=\"Excluded_Site\"' -Ov -o '$sample_out/${base}_baseline_clean.vcf'"
     run_log bcftools filter -i 'RegionType="HP_Region"' -Ov -o "$sample_out/${base}_baseline_homopolymers.vcf" "$vcf_annotated_base"
   fi
@@ -1212,7 +1236,7 @@ if AMPS:
     vcf_annotated_trimmed="$sample_out/${base}_trimmed_annotated_all.vcf"
     run_log bcftools annotate -a "$sample_bed" -c CHROM,FROM,TO,RegionType -h "$sample_out/hdr.txt" -Ov -o "$vcf_annotated_trimmed" "$vcf_qual_trimmed"
 
-    run_log bash -c "bcftools view -i 'TYPE=\"snp\" && QUAL>$STRICT_QUAL' '$vcf_annotated_trimmed' | bcftools filter -e 'POS=7898 || POS=7899 || POS=8595' -Ov -o '$sample_out/${base}_trimmed_snps.vcf'"
+    run_log bash -c "bcftools view -i 'TYPE=\"snp\" && QUAL>$STRICT_QUAL' '$vcf_annotated_trimmed' | bcftools filter -e '$excluded_expr' -Ov -o '$sample_out/${base}_trimmed_snps.vcf'"
     run_log bash -c "bcftools view -i 'TYPE=\"snp\" && QUAL>$STRICT_QUAL' '$vcf_annotated_trimmed' | bcftools filter -e 'RegionType=\"HP_Region\" || RegionType=\"Excluded_Site\"' -Ov -o '$sample_out/${base}_trimmed_clean.vcf'"
     run_log bcftools filter -i 'RegionType="HP_Region"' -Ov -o "$sample_out/${base}_trimmed_homopolymers.vcf" "$vcf_annotated_trimmed"
     
@@ -1263,10 +1287,10 @@ with open(dst, "w") as out:
     fi
 
     # v1.7: MIXTURE CHECK - a second haplotype (minor bases linked on the same reads)
-    mix_tsv="$sample_out/${base}_mixture_check.tsv"; rm -f "$mix_tsv"
+    mix_tsv="$sample_out/${base}_mixture_check.tsv"; rm -f "$mix_tsv"; mix_failed=0
     if awk -v f="$MIX_MIN_AF" 'BEGIN{exit !(f > 0)}'; then
       echo "[Checking] Mixture: are minor bases linked on the same reads (a second haplotype, >= $MIX_MIN_AF of reads)?" | tee -a "$log_file"
-      mix_line=$(python3 "$SCRIPT_DIR/MARK_mixture_check.py" "$bam_trimmed" "$regions_bed" "$mix_tsv" "$MIX_MIN_AF" "$BASEQ_MIN" "$MAPQ_MIN" 2>>"$log_file" | grep '^MIXTURE')
+      mix_line=$(python3 "$SCRIPT_DIR/MARK_mixture_check.py" "$bam_trimmed" "$regions_bed" "$mix_tsv" "$MIX_MIN_AF" "$BASEQ_MIN" "$MAPQ_MIN" 2>>"$log_file" | grep '^MIXTURE' || true)   # v1.7.4: a failed check must not stop the run
       IFS=$'\t' read -r _ mix_yes mix_share mix_n mix_pos mix_amps <<< "$mix_line"
       if [[ "$mix_yes" == "yes" ]]; then
         mix_pct=$(awk -v s="$mix_share" 'BEGIN{printf "%.1f", 100 * s}')
@@ -1288,7 +1312,15 @@ with open(dst, "w") as out:
       elif [[ "$mix_yes" == "no" ]]; then
         echo "[Checking] Mixture: no evidence of a second haplotype." | tee -a "$log_file"
       else
-        echo "[Checking] Mixture check could not run (needs python3 with pysam); see the log." | tee -a "$log_file"
+        mix_failed=1; rm -f "$mix_tsv"
+        mark_warn "$base" "mixture check could not run" "all" "not checked" "-" "-" "-" \
+          "the calls are not affected, but a mixture or contamination would not be flagged; needs python3 with pysam; see ${base}.log"
+        {
+          echo "################################################################################"
+          echo "## WARNING: $base - the MIXTURE CHECK could not run (it needs python3 with pysam); see ${base}.log"
+          echo "##          The calls are not affected, but a mixture or contamination would not be flagged."
+          echo "################################################################################"
+        } | tee -a "$log_file" >&2
       fi
     fi
 
@@ -1300,7 +1332,7 @@ echo "[Processing] Extracting heteroplasmy summary for $base..." | tee -a "$log_
 # Define the output path strictly inside the sample's timestamped folder
 het_output="$sample_out/${base}_final_sample_report.tsv"
 
-MARK_HET_MIN_AF="$HET_MIN_AF" MARK_CALLER="$VARIANT_CALLER" python3 -c '
+MARK_MIX_FAILED="${mix_failed:-0}" MARK_HET_MIN_AF="$HET_MIN_AF" MARK_CALLER="$VARIANT_CALLER" python3 -c '
 import sys, os
 
 # v1.2.8: the sample report is built from the VCFs of the final (primer-clipped) BAM only. The review
@@ -1461,6 +1493,10 @@ with open(het_output, "w") as out:
         out.write(f"\n### HETEROPLASMY: ALLELES AT {_h:.0%} OR MORE (for review, not calls) ###\n")
         out.write(HEADER)
         write_variants(het)
+    if os.environ.get("MARK_MIX_FAILED") == "1":
+        out.write("\n### MIXTURE CHECK: NOT DONE ###\n")
+        out.write("# The mixture check could not run (it needs python3 with pysam; see the log), so this library was not checked for a "
+                  "second haplotype.\n")
     _mix = os.path.join(sample_dir, base_name + "_mixture_check.tsv")
     if os.path.exists(_mix):
         _ml = open(_mix).read().splitlines()
@@ -1480,7 +1516,7 @@ with open(het_output, "w") as out:
       call_variants bcftools "$bam_trimmed" "${bp}_raw.vcf"
       run_log bcftools filter -i "QUAL>$SAFETY_QUAL && INFO/DP>=$MIN_DEPTH" -Ov -o "${bp}_qual_filtered.vcf" "${bp}_raw.vcf"
       run_log bcftools annotate -a "$sample_bed" -c CHROM,FROM,TO,RegionType -h "$sample_out/hdr.txt" -Ov -o "${bp}_annotated_all.vcf" "${bp}_qual_filtered.vcf"
-      run_log bash -c "bcftools view -i 'TYPE=\"snp\" && QUAL>$STRICT_QUAL' '${bp}_annotated_all.vcf' | bcftools filter -e 'POS=7898 || POS=7899 || POS=8595' -Ov -o '${bp}_snps.vcf'"
+      run_log bash -c "bcftools view -i 'TYPE=\"snp\" && QUAL>$STRICT_QUAL' '${bp}_annotated_all.vcf' | bcftools filter -e '$excluded_expr' -Ov -o '${bp}_snps.vcf'"
       run_log bash -c "bcftools view -i 'TYPE=\"snp\" && QUAL>$STRICT_QUAL' '${bp}_annotated_all.vcf' | bcftools filter -e 'RegionType=\"HP_Region\" || RegionType=\"Excluded_Site\"' -Ov -o '${bp}_clean.vcf'"
       python3 -c '
 import sys
