@@ -27,7 +27,7 @@ mark_resolve() {
   else printf '%s\n' "$1"; fi
 }
 
-VERSION="1.7.4"
+VERSION="1.7.5"
 
 mark_help() {
   cat <<EOF
@@ -373,8 +373,14 @@ PYEOF
 # One line per warning in WARNINGS.txt at the top of the run folder (created on the first warning).
 mark_warn() {   # $1 library, $2 check, $3 amplicon, $4 value %, $5 flag level %, $6 count, $7 of, $8 detail
   local w="$run_out/WARNINGS.txt"
-  [[ -f "$w" ]] || printf "# MARK v%s warnings for this run. Libraries listed here were processed, but check them.\nlibrary\tcheck\tamplicon\tvalue\tflag_level\tcount\tof\tdetail\n" "$VERSION" > "$w"
+  [[ -f "$w" ]] || printf "# MARK v%s warnings for this run. Check the libraries listed here.\nlibrary\tcheck\tamplicon\tvalue\tflag_level\tcount\tof\tdetail\n" "$VERSION" > "$w"
   printf "%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n" "$@" >> "$w"
+}
+
+skip_unpaired() {   # $1 = the file that is there, $2 = the read that is missing
+  local lib; lib="$(basename "$1")"; lib="${lib%.gz}"; lib="${lib%.fastq}"; lib="${lib%_R[12]*}"; lib="${lib%.R[12]*}"
+  mark_warn "$lib" "NOT PROCESSED: the $2 file is missing" "all" "no results" "-" "-" "-" "found only $(basename "$1"); MARK-I needs both files of a pair, named _R1 and _R2"
+  echo "Warning: $lib was NOT PROCESSED, its $2 file is missing (found only $1)" >&2
 }
 
 flag_low_primer_share() {    # $1 = library, $2 = pct, $3 = kept, $4 = total, $5 = review file(s)
@@ -684,6 +690,14 @@ if [[ "$TRIM_MODE" == "exact" ]]; then
   echo "[Primers] built cutadapt primer files from $(basename "$PRIMERS_BED") in $primer_dir"
 fi
 
+# v1.7.5: read 2 files without a read 1 are reported too
+if [[ -d "$input_path" ]]; then
+  for r2 in "$input_path"/*_R2*.fastq "$input_path"/*_R2*.fastq.gz "$input_path"/*.R2*.fastq "$input_path"/*.R2*.fastq.gz; do
+    r1="$(basename "$r2")"; r1="${r1/_R2/_R1}"; r1="${r1/.R2/.R1}"
+    [[ -f "$input_path/$r1" ]] || skip_unpaired "$r2" "read 1"
+  done
+fi
+
 for r1 in "${files[@]}"; do
   [[ -f "$r1" ]] || continue
 
@@ -691,8 +705,8 @@ for r1 in "${files[@]}"; do
   r2="${r2/_R1/_R2}"
   r2="${r2/.R1/.R2}"
 
-  if [[ ! -f "$r2" ]]; then
-    echo "Warning: Missing R2 pair for R1: $r1"
+  if [[ "$r2" == "$r1" || ! -f "$r2" ]]; then
+    skip_unpaired "$r1" "read 2"   # v1.7.5: listed in WARNINGS.txt, not only printed
     continue
   fi
 
@@ -1582,8 +1596,9 @@ print(f"[Calling] Callers compared: {n_both} both, {n_fb} freebayes only, {n_bc}
 done
 
 if ! $found_any; then
-  echo "No paired FASTQs found for '$input_path'."
-  exit 0
+  # v1.7.5: a run that processed no library is an error, not a success
+  echo "Error: no library was processed. No pair of FASTQ files (_R1 and _R2, .fastq or .fastq.gz) was found in '$input_path'."
+  exit 1
 fi
 
 if [[ -f "$run_out/WARNINGS.txt" ]]; then

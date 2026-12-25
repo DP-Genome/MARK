@@ -3,6 +3,7 @@
 What changed in each version of MARK, newest first. The notes for each version are also on the
 [GitHub Releases page](https://github.com/DP-Genome/MARK/releases).
 
+- [v1.7.5](#v175) (2026-12-26)
 - [v1.7.4](#v174) (2026-12-25)
 - [v1.7.3](#v173) (2026-11-20)
 - [v1.7.2](#v172) (2026-11-19)
@@ -24,6 +25,24 @@ What changed in each version of MARK, newest first. The notes for each version a
 - [v1.2.4](#v124)
 - [v1.2.3](#v123)
 - [v1.2.1](#v121) (2026-09-15)
+
+---
+
+<a id="v175"></a>
+
+## MARK v1.7.5: no false success
+
+v1.7.5 fixes how a run without results is reported. Variant calling, the filters and the defaults are the same as in
+v1.7.4.
+
+- **A run that processed no library is now an error.** When the input folder held no FASTQ files, or no complete
+  Illumina pair, both scripts ended normally and the launcher reported "Finished Successfully". The scripts now stop
+  with a message and exit code 1, and the launcher shows that message. `--postprocess` on a folder without results also
+  ends with an error.
+- **Illumina files without their pair are listed in `WARNINGS.txt`.** A library whose R1 or R2 file is missing is
+  skipped, as before, but it is now marked "NOT PROCESSED" in `WARNINGS.txt`, in the log and in the launcher's final
+  message. The other libraries are processed.
+- When a run fails, the launcher shows the pipeline's own error message.
 
 ---
 

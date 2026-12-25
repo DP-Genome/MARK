@@ -27,7 +27,7 @@ mark_resolve() {
   else printf '%s\n' "$1"; fi
 }
 
-VERSION="1.7.4"
+VERSION="1.7.5"
 
 mark_help() {
   cat <<EOF
@@ -374,7 +374,7 @@ PYEOF
 # One line per warning in WARNINGS.txt at the top of the run folder (created on the first warning).
 mark_warn() {   # $1 library, $2 check, $3 amplicon, $4 value %, $5 flag level %, $6 count, $7 of, $8 detail
   local w="$run_out/WARNINGS.txt"
-  [[ -f "$w" ]] || printf "# MARK v%s warnings for this run. Libraries listed here were processed, but check them.\nlibrary\tcheck\tamplicon\tvalue\tflag_level\tcount\tof\tdetail\n" "$VERSION" > "$w"
+  [[ -f "$w" ]] || printf "# MARK v%s warnings for this run. Check the libraries listed here.\nlibrary\tcheck\tamplicon\tvalue\tflag_level\tcount\tof\tdetail\n" "$VERSION" > "$w"
   printf "%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n" "$@" >> "$w"
 }
 
@@ -1616,6 +1616,12 @@ print(f"[Calling] Callers compared: {n_both} both, {n_fb} freebayes only, {n_bc}
   run_log fastqc "$bam_trimmed" --outdir "$sample_out"
   echo "Completed Diagnostic Split: $base" | tee -a "$log_file"
 done
+
+# v1.7.5: a run that processed no library is an error, not a success.
+if ! $found_any; then
+  echo "Error: no library was processed. No .fastq or .fastq.gz file was found directly in '$input_path' (subfolders and .fq files are not read)."
+  exit 1
+fi
 
 if [[ -f "$run_out/WARNINGS.txt" ]]; then
   {

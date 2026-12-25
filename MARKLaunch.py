@@ -170,7 +170,7 @@ PARAM_HELP = {
 class MitoPipelineDashboard:
     def __init__(self, root):
         self.root = root
-        self.root.title("MARK v1.7.4 — Mitochondrial Amplicon Resolving Kit")
+        self.root.title("MARK v1.7.5 — Mitochondrial Amplicon Resolving Kit")
         self.root.geometry("1180x880")
         self.root.minsize(900, 620)
         self.root.configure(bg=Theme.BG)
@@ -601,7 +601,7 @@ class MitoPipelineDashboard:
                  bg=Theme.NAVY, fg="#FFFFFF",
                  font=(Theme.UI, 14, "bold")).pack(anchor='w')
         tk.Label(text_block,
-                 text="ONT / Illumina mitochondrial sequencing pipeline   ·   v1.7.4",
+                 text="ONT / Illumina mitochondrial sequencing pipeline   ·   v1.7.5",
                  bg=Theme.NAVY, fg="#9DB0CC",
                  font=(Theme.UI, 9)).pack(anchor='w', pady=(2, 0))
 
@@ -684,8 +684,9 @@ class MitoPipelineDashboard:
         self.update_progress_ui(1, 1, custom_text=f"Finished with {len(warns)} warning(s) - see WARNINGS.txt")
         where = done_text.split("\n", 1)[1] if "\n" in done_text else f"Folder: {folder}"
         self.safe_show_warning(f"{title} - finished with {len(warns)} warning(s)",
-                               f"The run finished, with {len(warns)} warning(s). Every library was processed, "
-                               f"but check these before using the results:\n\n" + "\n".join(shown) +
+                               f"The run finished, with {len(warns)} warning(s). "
+                               + ("Some libraries were NOT PROCESSED and have no results." if any("NOT PROCESSED" in w for w in warns)
+                                  else "Every library was processed, but check these before using the results.") + "\n\n" + "\n".join(shown) +
                                f"\n\nDetails: {os.path.join(folder, 'WARNINGS.txt')}\n{where}")
 
     def safe_show_error(self, title, message):
@@ -1515,10 +1516,10 @@ class MitoPipelineDashboard:
             self.final_main_dir.set(wd)
         elif wd and os.path.exists(wd):
             self.update_progress_ui(1, 1, custom_text="Pipeline Partially Failed.")
-            self.safe_show_info("Partial Failure", f"Pipeline failed, but output folder exists:\n{wd}")
+            self._show_failure("Pipeline Failed", wd)
         else:
             self.update_progress_ui(1, 1, custom_text="Pipeline Failed.")
-            self.safe_show_error("Error", "Pipeline Failed and no output folder detected.")
+            self._show_failure("Pipeline Failed", None)
 
     @staticmethod
     def _find_run_output(exec_dir, launched_at, run_name=""):
@@ -1549,12 +1550,19 @@ class MitoPipelineDashboard:
             pass
         return None
 
+    def _show_failure(self, title, folder):
+        """v1.7.5: say why a run failed, in the pipeline's own words, instead of only that it did."""
+        reason = self.last_error or "The pipeline stopped before it finished. See the activity log."
+        self.safe_show_error(title, reason + (f"\n\nRun folder: {folder}" if folder and os.path.exists(folder) else ""))
+
     def _execute_pipeline(self):
+        self.last_error = ""
         script = self.script_path.get()
         inp = self.input_folder.get()
         out_base = self.output_folder.get().strip()
 
         if not os.path.exists(script) or not os.path.exists(inp):
+            self.last_error = "The pipeline script or the input folder was not found."
             self.log("Error: Script or Input Folder missing.")
             return False, None
 
@@ -1628,6 +1636,9 @@ class MitoPipelineDashboard:
             for line in self.current_process.stdout:
                 line_clean = line.strip()
                 self.log(line_clean)
+                if line_clean.startswith("Error:"):
+                    self.last_error = line_clean[len("Error:"):].strip()
+                    self.last_error = self.last_error[:1].upper() + self.last_error[1:]
 
                 if line_clean.startswith("Processing "):
                     sample_name = line_clean.replace("Processing sample: ", "").replace("Processing ", "").strip()
@@ -1657,8 +1668,14 @@ class MitoPipelineDashboard:
                 if captured_dir:
                     self.log(f"Output folder located by scan: {captured_dir}")
 
-            self.update_progress_ui(total_files, total_files, "Finished")
-            return (self.current_process.returncode == 0), captured_dir
+            # v1.7.5: a run that completed no library is never reported as a success
+            ok = self.current_process.returncode == 0 and files_done_count > 0
+            if ok:
+                self.last_error = ""
+                self.update_progress_ui(total_files, total_files, "Finished")
+            elif not self.last_error and files_done_count == 0:
+                self.last_error = "No library was processed. See the activity log."
+            return ok, captured_dir
 
         except Exception as e:
             if not self.stop_requested:
@@ -1962,10 +1979,10 @@ The alignment intermediates (initial, pe, se BAMs) and the intermediate FASTQs s
                                  f"Results: {os.path.join(folder, 'Final_Pipeline_Results')}")
         elif folder:
             self.update_progress_ui(1, 1, custom_text="Auto Cycle Partially Failed.")
-            self.safe_show_info("Auto Cycle Failed",
-                                "Pipeline crashed, but an output folder was generated. Post-processing aborted.")
+            self._show_failure("Auto Cycle Failed", folder)
         else:
             self.update_progress_ui(1, 1, custom_text="Auto Cycle Failed.")
+            self._show_failure("Auto Cycle Failed", None)
 
     # =========================================================================
     # HELPERS
@@ -2107,6 +2124,10 @@ class HeadlessPostProcessor:
         print(message, flush=True)
 
     def run(self, folder):
+        # v1.7.5: a folder without library results is an error, not a success
+        if not any(name.endswith(".vcf") for sub in os.scandir(folder) if sub.is_dir() for name in os.listdir(sub.path)):
+            print(f"Error: no library results (VCF files) were found in '{folder}'.", file=sys.stderr)
+            return 1
         steps = [("Organizing raw files", lambda: self._run_raw_collection(folder)),
                  ("Correcting VCFs to rCRS", lambda: self._run_vcf_correction(os.path.join(folder, "vcfs"),
                                                                              self.vcf_orig_ref.get())),
@@ -2121,7 +2142,7 @@ class HeadlessPostProcessor:
         return 0
 
 
-CLI_HELP = """MARK v1.7.4 launcher
+CLI_HELP = """MARK v1.7.5 launcher
 
   python3 MARKLaunch.py                          open the dashboard (GUI)
   python3 MARKLaunch.py --postprocess RUN_FOLDER run the four Post-Processing steps on a finished run folder
