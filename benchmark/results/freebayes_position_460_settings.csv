@@ -1,0 +1,25 @@
+library,settings,qual_460C
+DNA007-R1_S3,"base quality 10, -E -1",499.543
+DNA007-R1_S3,base quality 20,231.6
+DNA007-R1_S3,"base quality 20, -E -1",587.812
+DNA007-R1_S3,"base quality 20, mapping quality 20",231.6
+DNA007-R1_S3,-E -1,499.543
+DNA007-R1_S3,"MARK settings (base quality 20, mapping quality 20, -E -1)",587.812
+DNA007-R1_S3,mapping quality 20,0
+DNA007-R1_S3,default,0
+DNA007-R2_S5,"base quality 10, -E -1",1477.41
+DNA007-R2_S5,base quality 20,139.839
+DNA007-R2_S5,"base quality 20, -E -1",1378.55
+DNA007-R2_S5,"base quality 20, mapping quality 20",139.839
+DNA007-R2_S5,-E -1,1477.41
+DNA007-R2_S5,"MARK settings (base quality 20, mapping quality 20, -E -1)",1378.55
+DNA007-R2_S5,mapping quality 20,264.184
+DNA007-R2_S5,default,264.184
+DNA007-R3_S4,"base quality 10, -E -1",665.629
+DNA007-R3_S4,base quality 20,no call
+DNA007-R3_S4,"base quality 20, -E -1",604.676
+DNA007-R3_S4,"base quality 20, mapping quality 20",no call
+DNA007-R3_S4,-E -1,665.629
+DNA007-R3_S4,"MARK settings (base quality 20, mapping quality 20, -E -1)",604.676
+DNA007-R3_S4,mapping quality 20,no call
+DNA007-R3_S4,default,no call

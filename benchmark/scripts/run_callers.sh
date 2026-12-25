@@ -69,7 +69,9 @@ for bam in "$BAMS"/*.bam; do
         PATH=$M/bin:$PATH mutserve call --reference $REF --contig-name $CTG --no-freq --threads 4 \
           --output "$o/$lib.raw.vcf" "$bam" > "$log" 2>&1 \
           && bcftools view "$o/$lib.raw.vcf" -Ou 2>>"$log" | bcftools norm -m -any -f $REF -Oz -o "$v" >> "$log" 2>&1 ;;
-      lofreq)      # LoFreq 2.1.5 (Illumina quality-aware low-frequency caller), at most 20,000 reads per position (its model is very
+      lofreq)      # Used for the downsampled libraries. For full depth use lofreq_per_position.sh, because in a single run the read limit
+                   # makes LoFreq lose the reads of later amplicons in deep libraries.
+                   # LoFreq 2.1.5 (Illumina quality-aware low-frequency caller), at most 20,000 reads per position (its model is very
                    # slow at 100,000+). LoFreq's default filter (Bonferroni SNV quality threshold, indel quality 20, coverage >= 10)
                    # WITHOUT its strand-bias test: cutadapt turns every MARK read to the primer orientation, so all reads in the
                    # final BAM are on one strand and the test fails every site with no reference reads (SB = maximum)

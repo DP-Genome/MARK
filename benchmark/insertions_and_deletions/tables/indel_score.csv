@@ -1,0 +1,309 @@
+caller,library,sample,platform,indel,found
+MARK,MTC_SUP2026_barcode20,DNA 007,Nanopore,315.1C,True
+MARK,MTC_SUP2026_barcode20,DNA 007,Nanopore,573 C-tract,True
+MARK,MTC_SUP2026_barcode21,DNA 007,Nanopore,315.1C,True
+MARK,MTC_SUP2026_barcode21,DNA 007,Nanopore,573 C-tract,True
+MARK,minion2_sup2026_barcode01,NIST C,Nanopore,309.1C,True
+MARK,minion2_sup2026_barcode01,NIST C,Nanopore,315.1C–315.3C,True
+MARK,minion2_sup2026_barcode01,NIST C,Nanopore,523–524del,True
+MARK,minion2_sup2026_barcode02,NIST C,Nanopore,309.1C,True
+MARK,minion2_sup2026_barcode02,NIST C,Nanopore,315.1C–315.3C,True
+MARK,minion2_sup2026_barcode02,NIST C,Nanopore,523–524del,True
+MARK,minion2_sup2026_barcode03,NIST C,Nanopore,309.1C,True
+MARK,minion2_sup2026_barcode03,NIST C,Nanopore,315.1C–315.3C,True
+MARK,minion2_sup2026_barcode03,NIST C,Nanopore,523–524del,True
+MARK,minion2_sup2026_barcode04,2800M,Nanopore,315.1C,True
+MARK,minion2_sup2026_barcode05,2800M,Nanopore,315.1C,True
+MARK,minion2_sup2026_barcode06,2800M,Nanopore,315.1C,True
+MARK,minion2_sup2026_barcode07,NIST B,Nanopore,249del,True
+MARK,minion2_sup2026_barcode07,NIST B,Nanopore,290–291del,True
+MARK,minion2_sup2026_barcode07,NIST B,Nanopore,309.1C,True
+MARK,minion2_sup2026_barcode07,NIST B,Nanopore,315.1C,True
+MARK,minion2_sup2026_barcode08,NIST B,Nanopore,249del,True
+MARK,minion2_sup2026_barcode08,NIST B,Nanopore,290–291del,True
+MARK,minion2_sup2026_barcode08,NIST B,Nanopore,309.1C,True
+MARK,minion2_sup2026_barcode08,NIST B,Nanopore,315.1C,True
+MARK,minion2_sup2026_barcode09,NIST B,Nanopore,249del,True
+MARK,minion2_sup2026_barcode09,NIST B,Nanopore,290–291del,True
+MARK,minion2_sup2026_barcode09,NIST B,Nanopore,309.1C,True
+MARK,minion2_sup2026_barcode09,NIST B,Nanopore,315.1C,True
+MARK,1_2800M_S5,2800M,Illumina,315.1C,True
+MARK,8_NIST_C_S7,NIST C,Illumina,309.1C,True
+MARK,8_NIST_C_S7,NIST C,Illumina,315.1C–315.3C,True
+MARK,8_NIST_C_S7,NIST C,Illumina,523–524del,True
+MARK,9_NIST_B_S4,NIST B,Illumina,249del,True
+MARK,9_NIST_B_S4,NIST B,Illumina,290–291del,True
+MARK,9_NIST_B_S4,NIST B,Illumina,309.1C,True
+MARK,9_NIST_B_S4,NIST B,Illumina,315.1C,True
+MARK,DNA007-R1_S3,DNA 007,Illumina,315.1C,True
+MARK,DNA007-R1_S3,DNA 007,Illumina,573 C-tract,True
+MARK,DNA007-R2_S5,DNA 007,Illumina,315.1C,True
+MARK,DNA007-R2_S5,DNA 007,Illumina,573 C-tract,True
+MARK,DNA007-R3_S4,DNA 007,Illumina,315.1C,True
+MARK,DNA007-R3_S4,DNA 007,Illumina,573 C-tract,True
+MARK,MTC_SUP2026_barcode19,DNA 007,Nanopore,315.1C,True
+MARK,MTC_SUP2026_barcode19,DNA 007,Nanopore,573 C-tract,True
+bcftools,MTC_SUP2026_barcode20,DNA 007,Nanopore,315.1C,True
+bcftools,MTC_SUP2026_barcode20,DNA 007,Nanopore,573 C-tract,True
+bcftools,MTC_SUP2026_barcode21,DNA 007,Nanopore,315.1C,True
+bcftools,MTC_SUP2026_barcode21,DNA 007,Nanopore,573 C-tract,True
+bcftools,minion2_sup2026_barcode01,NIST C,Nanopore,309.1C,False
+bcftools,minion2_sup2026_barcode01,NIST C,Nanopore,315.1C–315.3C,True
+bcftools,minion2_sup2026_barcode01,NIST C,Nanopore,523–524del,True
+bcftools,minion2_sup2026_barcode02,NIST C,Nanopore,309.1C,False
+bcftools,minion2_sup2026_barcode02,NIST C,Nanopore,315.1C–315.3C,True
+bcftools,minion2_sup2026_barcode02,NIST C,Nanopore,523–524del,True
+bcftools,minion2_sup2026_barcode03,NIST C,Nanopore,309.1C,False
+bcftools,minion2_sup2026_barcode03,NIST C,Nanopore,315.1C–315.3C,True
+bcftools,minion2_sup2026_barcode03,NIST C,Nanopore,523–524del,True
+bcftools,minion2_sup2026_barcode04,2800M,Nanopore,315.1C,True
+bcftools,minion2_sup2026_barcode05,2800M,Nanopore,315.1C,True
+bcftools,minion2_sup2026_barcode06,2800M,Nanopore,315.1C,True
+bcftools,minion2_sup2026_barcode07,NIST B,Nanopore,249del,True
+bcftools,minion2_sup2026_barcode07,NIST B,Nanopore,290–291del,True
+bcftools,minion2_sup2026_barcode07,NIST B,Nanopore,309.1C,False
+bcftools,minion2_sup2026_barcode07,NIST B,Nanopore,315.1C,False
+bcftools,minion2_sup2026_barcode08,NIST B,Nanopore,249del,True
+bcftools,minion2_sup2026_barcode08,NIST B,Nanopore,290–291del,True
+bcftools,minion2_sup2026_barcode08,NIST B,Nanopore,309.1C,False
+bcftools,minion2_sup2026_barcode08,NIST B,Nanopore,315.1C,False
+bcftools,minion2_sup2026_barcode09,NIST B,Nanopore,249del,True
+bcftools,minion2_sup2026_barcode09,NIST B,Nanopore,290–291del,True
+bcftools,minion2_sup2026_barcode09,NIST B,Nanopore,309.1C,False
+bcftools,minion2_sup2026_barcode09,NIST B,Nanopore,315.1C,False
+bcftools,1_2800M_S5,2800M,Illumina,315.1C,True
+bcftools,8_NIST_C_S7,NIST C,Illumina,309.1C,False
+bcftools,8_NIST_C_S7,NIST C,Illumina,315.1C–315.3C,False
+bcftools,8_NIST_C_S7,NIST C,Illumina,523–524del,True
+bcftools,9_NIST_B_S4,NIST B,Illumina,249del,True
+bcftools,9_NIST_B_S4,NIST B,Illumina,290–291del,True
+bcftools,9_NIST_B_S4,NIST B,Illumina,309.1C,False
+bcftools,9_NIST_B_S4,NIST B,Illumina,315.1C,False
+bcftools,DNA007-R1_S3,DNA 007,Illumina,315.1C,True
+bcftools,DNA007-R1_S3,DNA 007,Illumina,573 C-tract,True
+bcftools,DNA007-R2_S5,DNA 007,Illumina,315.1C,True
+bcftools,DNA007-R2_S5,DNA 007,Illumina,573 C-tract,True
+bcftools,DNA007-R3_S4,DNA 007,Illumina,315.1C,True
+bcftools,DNA007-R3_S4,DNA 007,Illumina,573 C-tract,True
+bcftools,MTC_SUP2026_barcode19,DNA 007,Nanopore,315.1C,True
+bcftools,MTC_SUP2026_barcode19,DNA 007,Nanopore,573 C-tract,True
+HaplotypeCaller,MTC_SUP2026_barcode20,DNA 007,Nanopore,315.1C,True
+HaplotypeCaller,MTC_SUP2026_barcode20,DNA 007,Nanopore,573 C-tract,True
+HaplotypeCaller,MTC_SUP2026_barcode21,DNA 007,Nanopore,315.1C,True
+HaplotypeCaller,MTC_SUP2026_barcode21,DNA 007,Nanopore,573 C-tract,True
+HaplotypeCaller,minion2_sup2026_barcode01,NIST C,Nanopore,309.1C,True
+HaplotypeCaller,minion2_sup2026_barcode01,NIST C,Nanopore,315.1C–315.3C,True
+HaplotypeCaller,minion2_sup2026_barcode01,NIST C,Nanopore,523–524del,True
+HaplotypeCaller,minion2_sup2026_barcode02,NIST C,Nanopore,309.1C,True
+HaplotypeCaller,minion2_sup2026_barcode02,NIST C,Nanopore,315.1C–315.3C,True
+HaplotypeCaller,minion2_sup2026_barcode02,NIST C,Nanopore,523–524del,True
+HaplotypeCaller,minion2_sup2026_barcode03,NIST C,Nanopore,309.1C,True
+HaplotypeCaller,minion2_sup2026_barcode03,NIST C,Nanopore,315.1C–315.3C,True
+HaplotypeCaller,minion2_sup2026_barcode03,NIST C,Nanopore,523–524del,True
+HaplotypeCaller,minion2_sup2026_barcode04,2800M,Nanopore,315.1C,True
+HaplotypeCaller,minion2_sup2026_barcode05,2800M,Nanopore,315.1C,True
+HaplotypeCaller,minion2_sup2026_barcode06,2800M,Nanopore,315.1C,True
+HaplotypeCaller,minion2_sup2026_barcode07,NIST B,Nanopore,249del,True
+HaplotypeCaller,minion2_sup2026_barcode07,NIST B,Nanopore,290–291del,True
+HaplotypeCaller,minion2_sup2026_barcode07,NIST B,Nanopore,309.1C,True
+HaplotypeCaller,minion2_sup2026_barcode07,NIST B,Nanopore,315.1C,True
+HaplotypeCaller,minion2_sup2026_barcode08,NIST B,Nanopore,249del,True
+HaplotypeCaller,minion2_sup2026_barcode08,NIST B,Nanopore,290–291del,True
+HaplotypeCaller,minion2_sup2026_barcode08,NIST B,Nanopore,309.1C,True
+HaplotypeCaller,minion2_sup2026_barcode08,NIST B,Nanopore,315.1C,True
+HaplotypeCaller,minion2_sup2026_barcode09,NIST B,Nanopore,249del,True
+HaplotypeCaller,minion2_sup2026_barcode09,NIST B,Nanopore,290–291del,True
+HaplotypeCaller,minion2_sup2026_barcode09,NIST B,Nanopore,309.1C,True
+HaplotypeCaller,minion2_sup2026_barcode09,NIST B,Nanopore,315.1C,True
+HaplotypeCaller,1_2800M_S5,2800M,Illumina,315.1C,True
+HaplotypeCaller,8_NIST_C_S7,NIST C,Illumina,309.1C,True
+HaplotypeCaller,8_NIST_C_S7,NIST C,Illumina,315.1C–315.3C,True
+HaplotypeCaller,8_NIST_C_S7,NIST C,Illumina,523–524del,True
+HaplotypeCaller,9_NIST_B_S4,NIST B,Illumina,249del,True
+HaplotypeCaller,9_NIST_B_S4,NIST B,Illumina,290–291del,True
+HaplotypeCaller,9_NIST_B_S4,NIST B,Illumina,309.1C,True
+HaplotypeCaller,9_NIST_B_S4,NIST B,Illumina,315.1C,True
+HaplotypeCaller,DNA007-R1_S3,DNA 007,Illumina,315.1C,True
+HaplotypeCaller,DNA007-R1_S3,DNA 007,Illumina,573 C-tract,True
+HaplotypeCaller,DNA007-R2_S5,DNA 007,Illumina,315.1C,True
+HaplotypeCaller,DNA007-R2_S5,DNA 007,Illumina,573 C-tract,True
+HaplotypeCaller,DNA007-R3_S4,DNA 007,Illumina,315.1C,True
+HaplotypeCaller,DNA007-R3_S4,DNA 007,Illumina,573 C-tract,True
+HaplotypeCaller,MTC_SUP2026_barcode19,DNA 007,Nanopore,315.1C,True
+HaplotypeCaller,MTC_SUP2026_barcode19,DNA 007,Nanopore,573 C-tract,True
+Mutect2,MTC_SUP2026_barcode20,DNA 007,Nanopore,315.1C,True
+Mutect2,MTC_SUP2026_barcode20,DNA 007,Nanopore,573 C-tract,True
+Mutect2,MTC_SUP2026_barcode21,DNA 007,Nanopore,315.1C,True
+Mutect2,MTC_SUP2026_barcode21,DNA 007,Nanopore,573 C-tract,True
+Mutect2,minion2_sup2026_barcode01,NIST C,Nanopore,309.1C,True
+Mutect2,minion2_sup2026_barcode01,NIST C,Nanopore,315.1C–315.3C,True
+Mutect2,minion2_sup2026_barcode01,NIST C,Nanopore,523–524del,True
+Mutect2,minion2_sup2026_barcode02,NIST C,Nanopore,309.1C,True
+Mutect2,minion2_sup2026_barcode02,NIST C,Nanopore,315.1C–315.3C,True
+Mutect2,minion2_sup2026_barcode02,NIST C,Nanopore,523–524del,True
+Mutect2,minion2_sup2026_barcode03,NIST C,Nanopore,309.1C,True
+Mutect2,minion2_sup2026_barcode03,NIST C,Nanopore,315.1C–315.3C,False
+Mutect2,minion2_sup2026_barcode03,NIST C,Nanopore,523–524del,True
+Mutect2,minion2_sup2026_barcode04,2800M,Nanopore,315.1C,True
+Mutect2,minion2_sup2026_barcode05,2800M,Nanopore,315.1C,True
+Mutect2,minion2_sup2026_barcode06,2800M,Nanopore,315.1C,True
+Mutect2,minion2_sup2026_barcode07,NIST B,Nanopore,249del,True
+Mutect2,minion2_sup2026_barcode07,NIST B,Nanopore,290–291del,True
+Mutect2,minion2_sup2026_barcode07,NIST B,Nanopore,309.1C,True
+Mutect2,minion2_sup2026_barcode07,NIST B,Nanopore,315.1C,True
+Mutect2,minion2_sup2026_barcode08,NIST B,Nanopore,249del,True
+Mutect2,minion2_sup2026_barcode08,NIST B,Nanopore,290–291del,True
+Mutect2,minion2_sup2026_barcode08,NIST B,Nanopore,309.1C,True
+Mutect2,minion2_sup2026_barcode08,NIST B,Nanopore,315.1C,True
+Mutect2,minion2_sup2026_barcode09,NIST B,Nanopore,249del,True
+Mutect2,minion2_sup2026_barcode09,NIST B,Nanopore,290–291del,True
+Mutect2,minion2_sup2026_barcode09,NIST B,Nanopore,309.1C,True
+Mutect2,minion2_sup2026_barcode09,NIST B,Nanopore,315.1C,True
+Mutect2,1_2800M_S5,2800M,Illumina,315.1C,True
+Mutect2,8_NIST_C_S7,NIST C,Illumina,309.1C,True
+Mutect2,8_NIST_C_S7,NIST C,Illumina,315.1C–315.3C,True
+Mutect2,8_NIST_C_S7,NIST C,Illumina,523–524del,True
+Mutect2,9_NIST_B_S4,NIST B,Illumina,249del,True
+Mutect2,9_NIST_B_S4,NIST B,Illumina,290–291del,True
+Mutect2,9_NIST_B_S4,NIST B,Illumina,309.1C,True
+Mutect2,9_NIST_B_S4,NIST B,Illumina,315.1C,True
+Mutect2,DNA007-R1_S3,DNA 007,Illumina,315.1C,True
+Mutect2,DNA007-R1_S3,DNA 007,Illumina,573 C-tract,True
+Mutect2,DNA007-R2_S5,DNA 007,Illumina,315.1C,False
+Mutect2,DNA007-R2_S5,DNA 007,Illumina,573 C-tract,True
+Mutect2,DNA007-R3_S4,DNA 007,Illumina,315.1C,True
+Mutect2,DNA007-R3_S4,DNA 007,Illumina,573 C-tract,True
+Mutect2,MTC_SUP2026_barcode19,DNA 007,Nanopore,315.1C,True
+Mutect2,MTC_SUP2026_barcode19,DNA 007,Nanopore,573 C-tract,True
+DeepVariant,MTC_SUP2026_barcode20,DNA 007,Nanopore,315.1C,True
+DeepVariant,MTC_SUP2026_barcode20,DNA 007,Nanopore,573 C-tract,True
+DeepVariant,MTC_SUP2026_barcode21,DNA 007,Nanopore,315.1C,True
+DeepVariant,MTC_SUP2026_barcode21,DNA 007,Nanopore,573 C-tract,True
+DeepVariant,minion2_sup2026_barcode01,NIST C,Nanopore,309.1C,True
+DeepVariant,minion2_sup2026_barcode01,NIST C,Nanopore,315.1C–315.3C,False
+DeepVariant,minion2_sup2026_barcode01,NIST C,Nanopore,523–524del,True
+DeepVariant,minion2_sup2026_barcode02,NIST C,Nanopore,309.1C,True
+DeepVariant,minion2_sup2026_barcode02,NIST C,Nanopore,315.1C–315.3C,False
+DeepVariant,minion2_sup2026_barcode02,NIST C,Nanopore,523–524del,True
+DeepVariant,minion2_sup2026_barcode03,NIST C,Nanopore,309.1C,True
+DeepVariant,minion2_sup2026_barcode03,NIST C,Nanopore,315.1C–315.3C,False
+DeepVariant,minion2_sup2026_barcode03,NIST C,Nanopore,523–524del,True
+DeepVariant,minion2_sup2026_barcode04,2800M,Nanopore,315.1C,True
+DeepVariant,minion2_sup2026_barcode05,2800M,Nanopore,315.1C,True
+DeepVariant,minion2_sup2026_barcode06,2800M,Nanopore,315.1C,True
+DeepVariant,minion2_sup2026_barcode07,NIST B,Nanopore,249del,True
+DeepVariant,minion2_sup2026_barcode07,NIST B,Nanopore,290–291del,True
+DeepVariant,minion2_sup2026_barcode07,NIST B,Nanopore,309.1C,True
+DeepVariant,minion2_sup2026_barcode07,NIST B,Nanopore,315.1C,True
+DeepVariant,minion2_sup2026_barcode08,NIST B,Nanopore,249del,False
+DeepVariant,minion2_sup2026_barcode08,NIST B,Nanopore,290–291del,True
+DeepVariant,minion2_sup2026_barcode08,NIST B,Nanopore,309.1C,True
+DeepVariant,minion2_sup2026_barcode08,NIST B,Nanopore,315.1C,True
+DeepVariant,minion2_sup2026_barcode09,NIST B,Nanopore,249del,True
+DeepVariant,minion2_sup2026_barcode09,NIST B,Nanopore,290–291del,True
+DeepVariant,minion2_sup2026_barcode09,NIST B,Nanopore,309.1C,True
+DeepVariant,minion2_sup2026_barcode09,NIST B,Nanopore,315.1C,False
+DeepVariant,1_2800M_S5,2800M,Illumina,315.1C,True
+DeepVariant,8_NIST_C_S7,NIST C,Illumina,309.1C,False
+DeepVariant,8_NIST_C_S7,NIST C,Illumina,315.1C–315.3C,False
+DeepVariant,8_NIST_C_S7,NIST C,Illumina,523–524del,True
+DeepVariant,9_NIST_B_S4,NIST B,Illumina,249del,True
+DeepVariant,9_NIST_B_S4,NIST B,Illumina,290–291del,True
+DeepVariant,9_NIST_B_S4,NIST B,Illumina,309.1C,False
+DeepVariant,9_NIST_B_S4,NIST B,Illumina,315.1C,False
+DeepVariant,DNA007-R1_S3,DNA 007,Illumina,315.1C,True
+DeepVariant,DNA007-R1_S3,DNA 007,Illumina,573 C-tract,False
+DeepVariant,DNA007-R2_S5,DNA 007,Illumina,315.1C,True
+DeepVariant,DNA007-R2_S5,DNA 007,Illumina,573 C-tract,False
+DeepVariant,DNA007-R3_S4,DNA 007,Illumina,315.1C,True
+DeepVariant,DNA007-R3_S4,DNA 007,Illumina,573 C-tract,False
+DeepVariant,MTC_SUP2026_barcode19,DNA 007,Nanopore,315.1C,False
+DeepVariant,MTC_SUP2026_barcode19,DNA 007,Nanopore,573 C-tract,True
+Clair3,MTC_SUP2026_barcode20,DNA 007,Nanopore,315.1C,True
+Clair3,MTC_SUP2026_barcode20,DNA 007,Nanopore,573 C-tract,False
+Clair3,MTC_SUP2026_barcode21,DNA 007,Nanopore,315.1C,True
+Clair3,MTC_SUP2026_barcode21,DNA 007,Nanopore,573 C-tract,False
+Clair3,minion2_sup2026_barcode01,NIST C,Nanopore,309.1C,True
+Clair3,minion2_sup2026_barcode01,NIST C,Nanopore,315.1C–315.3C,True
+Clair3,minion2_sup2026_barcode01,NIST C,Nanopore,523–524del,True
+Clair3,minion2_sup2026_barcode02,NIST C,Nanopore,309.1C,True
+Clair3,minion2_sup2026_barcode02,NIST C,Nanopore,315.1C–315.3C,True
+Clair3,minion2_sup2026_barcode02,NIST C,Nanopore,523–524del,True
+Clair3,minion2_sup2026_barcode03,NIST C,Nanopore,309.1C,True
+Clair3,minion2_sup2026_barcode03,NIST C,Nanopore,315.1C–315.3C,True
+Clair3,minion2_sup2026_barcode03,NIST C,Nanopore,523–524del,True
+Clair3,minion2_sup2026_barcode04,2800M,Nanopore,315.1C,True
+Clair3,minion2_sup2026_barcode05,2800M,Nanopore,315.1C,True
+Clair3,minion2_sup2026_barcode06,2800M,Nanopore,315.1C,True
+Clair3,minion2_sup2026_barcode07,NIST B,Nanopore,249del,True
+Clair3,minion2_sup2026_barcode07,NIST B,Nanopore,290–291del,True
+Clair3,minion2_sup2026_barcode07,NIST B,Nanopore,309.1C,True
+Clair3,minion2_sup2026_barcode07,NIST B,Nanopore,315.1C,True
+Clair3,minion2_sup2026_barcode08,NIST B,Nanopore,249del,True
+Clair3,minion2_sup2026_barcode08,NIST B,Nanopore,290–291del,True
+Clair3,minion2_sup2026_barcode08,NIST B,Nanopore,309.1C,True
+Clair3,minion2_sup2026_barcode08,NIST B,Nanopore,315.1C,True
+Clair3,minion2_sup2026_barcode09,NIST B,Nanopore,249del,True
+Clair3,minion2_sup2026_barcode09,NIST B,Nanopore,290–291del,True
+Clair3,minion2_sup2026_barcode09,NIST B,Nanopore,309.1C,True
+Clair3,minion2_sup2026_barcode09,NIST B,Nanopore,315.1C,True
+Clair3,1_2800M_S5,2800M,Illumina,315.1C,False
+Clair3,8_NIST_C_S7,NIST C,Illumina,309.1C,False
+Clair3,8_NIST_C_S7,NIST C,Illumina,315.1C–315.3C,False
+Clair3,8_NIST_C_S7,NIST C,Illumina,523–524del,False
+Clair3,9_NIST_B_S4,NIST B,Illumina,249del,False
+Clair3,9_NIST_B_S4,NIST B,Illumina,290–291del,False
+Clair3,9_NIST_B_S4,NIST B,Illumina,309.1C,False
+Clair3,9_NIST_B_S4,NIST B,Illumina,315.1C,False
+Clair3,DNA007-R1_S3,DNA 007,Illumina,315.1C,False
+Clair3,DNA007-R1_S3,DNA 007,Illumina,573 C-tract,False
+Clair3,DNA007-R2_S5,DNA 007,Illumina,315.1C,False
+Clair3,DNA007-R2_S5,DNA 007,Illumina,573 C-tract,False
+Clair3,DNA007-R3_S4,DNA 007,Illumina,315.1C,False
+Clair3,DNA007-R3_S4,DNA 007,Illumina,573 C-tract,False
+Clair3,MTC_SUP2026_barcode19,DNA 007,Nanopore,315.1C,False
+Clair3,MTC_SUP2026_barcode19,DNA 007,Nanopore,573 C-tract,False
+LoFreq,MTC_SUP2026_barcode20,DNA 007,Nanopore,315.1C,True
+LoFreq,MTC_SUP2026_barcode20,DNA 007,Nanopore,573 C-tract,True
+LoFreq,MTC_SUP2026_barcode21,DNA 007,Nanopore,315.1C,True
+LoFreq,MTC_SUP2026_barcode21,DNA 007,Nanopore,573 C-tract,True
+LoFreq,minion2_sup2026_barcode01,NIST C,Nanopore,309.1C,True
+LoFreq,minion2_sup2026_barcode01,NIST C,Nanopore,315.1C–315.3C,True
+LoFreq,minion2_sup2026_barcode01,NIST C,Nanopore,523–524del,True
+LoFreq,minion2_sup2026_barcode02,NIST C,Nanopore,309.1C,True
+LoFreq,minion2_sup2026_barcode02,NIST C,Nanopore,315.1C–315.3C,True
+LoFreq,minion2_sup2026_barcode02,NIST C,Nanopore,523–524del,True
+LoFreq,minion2_sup2026_barcode03,NIST C,Nanopore,309.1C,True
+LoFreq,minion2_sup2026_barcode03,NIST C,Nanopore,315.1C–315.3C,True
+LoFreq,minion2_sup2026_barcode03,NIST C,Nanopore,523–524del,True
+LoFreq,minion2_sup2026_barcode04,2800M,Nanopore,315.1C,True
+LoFreq,minion2_sup2026_barcode05,2800M,Nanopore,315.1C,True
+LoFreq,minion2_sup2026_barcode06,2800M,Nanopore,315.1C,True
+LoFreq,minion2_sup2026_barcode07,NIST B,Nanopore,249del,True
+LoFreq,minion2_sup2026_barcode07,NIST B,Nanopore,290–291del,True
+LoFreq,minion2_sup2026_barcode07,NIST B,Nanopore,309.1C,True
+LoFreq,minion2_sup2026_barcode07,NIST B,Nanopore,315.1C,True
+LoFreq,minion2_sup2026_barcode08,NIST B,Nanopore,249del,True
+LoFreq,minion2_sup2026_barcode08,NIST B,Nanopore,290–291del,True
+LoFreq,minion2_sup2026_barcode08,NIST B,Nanopore,309.1C,True
+LoFreq,minion2_sup2026_barcode08,NIST B,Nanopore,315.1C,True
+LoFreq,minion2_sup2026_barcode09,NIST B,Nanopore,249del,True
+LoFreq,minion2_sup2026_barcode09,NIST B,Nanopore,290–291del,True
+LoFreq,minion2_sup2026_barcode09,NIST B,Nanopore,309.1C,True
+LoFreq,minion2_sup2026_barcode09,NIST B,Nanopore,315.1C,True
+LoFreq,1_2800M_S5,2800M,Illumina,315.1C,True
+LoFreq,8_NIST_C_S7,NIST C,Illumina,309.1C,True
+LoFreq,8_NIST_C_S7,NIST C,Illumina,315.1C–315.3C,True
+LoFreq,8_NIST_C_S7,NIST C,Illumina,523–524del,True
+LoFreq,9_NIST_B_S4,NIST B,Illumina,249del,True
+LoFreq,9_NIST_B_S4,NIST B,Illumina,290–291del,True
+LoFreq,9_NIST_B_S4,NIST B,Illumina,309.1C,True
+LoFreq,9_NIST_B_S4,NIST B,Illumina,315.1C,True
+LoFreq,DNA007-R1_S3,DNA 007,Illumina,315.1C,True
+LoFreq,DNA007-R1_S3,DNA 007,Illumina,573 C-tract,True
+LoFreq,DNA007-R2_S5,DNA 007,Illumina,315.1C,True
+LoFreq,DNA007-R2_S5,DNA 007,Illumina,573 C-tract,True
+LoFreq,DNA007-R3_S4,DNA 007,Illumina,315.1C,True
+LoFreq,DNA007-R3_S4,DNA 007,Illumina,573 C-tract,True
+LoFreq,MTC_SUP2026_barcode19,DNA 007,Nanopore,315.1C,True
+LoFreq,MTC_SUP2026_barcode19,DNA 007,Nanopore,573 C-tract,True

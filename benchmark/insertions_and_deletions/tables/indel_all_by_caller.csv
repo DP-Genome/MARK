@@ -1,0 +1,193 @@
+sample,platform,indel,rcrs,expected,homopolymer_region,libraries,MARK,bcftools,HaplotypeCaller,Mutect2,DeepVariant,Clair3,LoFreq
+2800M,Illumina,315.1C,315,True,True,1,1,1,1,1,1,,1
+DNA 007,Illumina,315.1C,315,True,True,3,3,3,3,2,3,,3
+DNA 007,Illumina,573.1C–573.2C,573,True,True,3,0,0,0,2,0,,0
+DNA 007,Illumina,573.1C–573.3C,573,True,True,3,0,0,1,3,0,,3
+DNA 007,Illumina,573.1C–573.4C,573,True,True,3,3,3,2,3,0,,3
+DNA 007,Illumina,573.1C–573.5C,573,True,True,3,0,0,0,3,0,,3
+DNA 007,Illumina,573.1C–573.6C,573,True,True,3,0,0,0,3,0,,3
+DNA 007,Illumina,573.1C–573.7C,573,True,True,3,0,0,0,2,0,,3
+DNA 007,Illumina,573.1C–573.8C,573,True,True,3,0,0,0,1,0,,0
+DNA 007,Illumina,303–315 C14,315,False,True,3,0,0,0,1,0,,0
+DNA 007,Illumina,456–459del,456,False,True,3,0,0,0,1,0,,0
+DNA 007,Illumina,457–459del,457,False,True,3,0,0,0,1,0,,0
+DNA 007,Illumina,459.1A,459,False,True,3,0,0,0,1,0,,0
+DNA 007,Illumina,459.1C,459,False,True,3,0,0,0,1,0,,0
+DNA 007,Illumina,460.1A–460.2A,460,False,True,3,0,0,0,1,0,,0
+DNA 007,Illumina,463.1C,463,False,False,3,0,0,1,3,0,,2
+DNA 007,Illumina,568–573 C6TC6,573,False,True,3,0,0,0,1,0,,0
+NIST B,Illumina,249del,249,True,False,1,1,1,1,1,1,,1
+NIST B,Illumina,290–291del,290,True,True,1,1,1,1,1,1,,1
+NIST B,Illumina,309.1C,315,True,True,1,0,0,1,1,0,,1
+NIST B,Illumina,309.1C 315.1C,315,True,True,1,1,0,0,0,0,,0
+NIST B,Illumina,315.1C,315,True,True,1,0,0,1,1,0,,1
+NIST B,Illumina,247del,247,False,False,1,0,0,0,1,0,,0
+NIST B,Illumina,303–315 C8T2C5,315,False,True,1,0,1,0,0,0,,1
+NIST C,Illumina,309.1C,315,True,True,1,0,0,1,1,0,,0
+NIST C,Illumina,309.1C 315.1C–315.3C,315,True,True,1,1,0,0,0,0,,1
+NIST C,Illumina,315.1C–315.3C,315,True,True,1,0,0,1,1,0,,0
+NIST C,Illumina,523–524del,523,True,False,1,1,1,1,1,1,,1
+NIST C,Illumina,303–315 C8TC2TC5,315,False,True,1,0,1,0,0,0,,0
+NIST C,Illumina,16180–16193 A2C4A2C5TC4,16193,False,True,1,0,1,0,0,0,,0
+NIST C,Illumina,16180–16193 A2C5TC4,16193,False,True,1,0,1,0,1,0,,1
+NIST C,Illumina,16180–16193 A3C5TC4,16193,False,True,1,0,0,0,1,0,,1
+NIST C,Illumina,16180–16193 A3C9TC4,16193,False,True,1,0,0,0,1,0,,0
+NIST C,Illumina,16180–16193 A4C10TC4,16193,False,True,1,0,0,0,1,0,,0
+NIST C,Illumina,16180–16193 A4C9TC4,16193,False,True,1,0,0,0,1,0,,0
+NIST C,Illumina,16180–16193 AC11,16193,False,True,1,0,0,1,0,0,,0
+2800M,Nanopore,315.1C,315,True,True,3,3,3,3,3,3,3,3
+2800M,Nanopore,36del,36,False,False,3,0,0,0,0,0,0,3
+2800M,Nanopore,65del,65,False,True,3,0,0,0,1,0,0,0
+2800M,Nanopore,139–140del,139,False,False,3,0,0,0,0,0,0,1
+2800M,Nanopore,309.1C,315,False,True,3,0,0,0,1,0,0,0
+2800M,Nanopore,309del,315,False,True,3,0,0,0,1,0,0,0
+2800M,Nanopore,314–315del,315,False,True,3,0,0,0,1,0,0,0
+2800M,Nanopore,315.1C–315.2C,315,False,True,3,0,0,0,1,0,0,0
+2800M,Nanopore,315.1C–315.3C,315,False,True,3,0,0,0,1,0,0,0
+2800M,Nanopore,315del,315,False,True,3,0,0,0,3,0,0,3
+2800M,Nanopore,360–361del,360,False,True,3,0,0,0,1,0,0,0
+2800M,Nanopore,361.1A,361,False,True,3,0,0,0,1,0,0,0
+2800M,Nanopore,361del,361,False,True,3,0,0,0,1,0,0,1
+2800M,Nanopore,403del,403,False,False,3,0,0,0,1,0,0,0
+2800M,Nanopore,408del,408,False,False,3,0,0,0,1,0,0,0
+2800M,Nanopore,422–424del,422,False,False,3,0,0,0,1,0,0,0
+2800M,Nanopore,424del,424,False,False,3,0,0,0,1,0,0,0
+2800M,Nanopore,438del,438,False,True,3,0,0,0,0,0,0,3
+2800M,Nanopore,459.1C,459,False,True,3,0,0,0,1,0,0,0
+2800M,Nanopore,459del,459,False,True,3,0,0,0,2,0,0,3
+2800M,Nanopore,463del,463,False,False,3,0,0,0,1,0,0,0
+2800M,Nanopore,502.1C,502,False,False,3,0,0,0,1,0,0,0
+2800M,Nanopore,523–524del,523,False,False,3,0,0,0,1,0,0,0
+2800M,Nanopore,544.1C,544,False,True,3,0,0,0,1,0,0,0
+2800M,Nanopore,544del,544,False,True,3,0,0,0,3,0,0,0
+2800M,Nanopore,563del,563,False,False,3,0,0,0,0,0,0,3
+2800M,Nanopore,573del,573,False,True,3,0,0,0,1,0,0,0
+2800M,Nanopore,16036del,16036,False,True,3,0,0,0,0,0,0,3
+2800M,Nanopore,16100.1ATA,16100,False,False,3,0,0,0,1,0,0,0
+2800M,Nanopore,16180–16193 A4C5TC2,16193,False,True,3,0,0,0,1,0,0,0
+2800M,Nanopore,16180–16193 A4C5TC3,16193,False,True,3,0,0,0,1,0,0,0
+2800M,Nanopore,16180–16193 A4C5TC5,16193,False,True,3,0,0,0,1,0,0,0
+2800M,Nanopore,16292del,16292,False,False,3,0,0,0,1,0,0,0
+2800M,Nanopore,16303del,16303,False,False,3,0,0,0,1,0,0,0
+2800M,Nanopore,16310del,16310,False,False,3,0,0,0,1,0,0,0
+2800M,Nanopore,16380del,16380,False,True,3,0,0,0,1,0,0,0
+2800M,Nanopore,16433del,16433,False,False,3,0,0,0,3,0,0,3
+2800M,Nanopore,16469.1C,16469,False,True,3,0,0,0,1,0,0,0
+2800M,Nanopore,16474del,16474,False,True,3,0,0,0,2,0,0,0
+2800M,Nanopore,16538del,16538,False,False,3,0,0,0,1,0,0,0
+DNA 007,Nanopore,315.1C,315,True,True,3,3,3,3,3,2,2,3
+DNA 007,Nanopore,573.1C,573,True,True,3,0,0,0,1,0,0,0
+DNA 007,Nanopore,573.1C–573.2C,573,True,True,3,0,0,0,1,0,0,3
+DNA 007,Nanopore,573.1C–573.3C,573,True,True,3,0,0,1,3,0,0,3
+DNA 007,Nanopore,573.1C–573.4C,573,True,True,3,3,3,2,3,3,0,3
+DNA 007,Nanopore,573.1C–573.5C,573,True,True,3,0,0,0,3,0,0,3
+DNA 007,Nanopore,573.1C–573.6C,573,True,True,3,0,0,0,3,0,0,2
+DNA 007,Nanopore,573.1C–573.7C,573,True,True,3,0,0,0,2,0,0,0
+DNA 007,Nanopore,7.1A,7,False,False,3,0,0,0,1,0,0,0
+DNA 007,Nanopore,36del,36,False,False,3,0,0,0,0,0,0,3
+DNA 007,Nanopore,73–74del,73,False,False,3,0,0,0,1,0,0,1
+DNA 007,Nanopore,139–140del,139,False,False,3,0,0,0,1,0,0,0
+DNA 007,Nanopore,254.1C,254,False,False,3,0,0,0,1,0,0,0
+DNA 007,Nanopore,315.1C–315.2C,315,False,True,3,0,0,0,1,0,0,0
+DNA 007,Nanopore,315del,315,False,True,3,0,0,0,1,0,0,3
+DNA 007,Nanopore,438del,438,False,True,3,0,0,0,0,0,0,3
+DNA 007,Nanopore,455.1TCC,455,False,True,3,0,0,0,1,0,0,0
+DNA 007,Nanopore,458–463del,458,False,True,3,0,0,0,1,0,0,0
+DNA 007,Nanopore,459.1C,459,False,True,3,0,0,0,3,0,0,3
+DNA 007,Nanopore,459.1C–459.2C,459,False,True,3,0,2,0,2,0,0,3
+DNA 007,Nanopore,459.1C–459.3C,459,False,True,3,0,0,0,1,0,0,0
+DNA 007,Nanopore,459.1C–459.8C,459,False,True,3,0,0,0,1,0,0,0
+DNA 007,Nanopore,460del,460,False,True,3,0,3,0,0,0,0,3
+DNA 007,Nanopore,460–461del,460,False,True,3,0,3,0,0,0,0,3
+DNA 007,Nanopore,460–462del,460,False,True,3,0,2,0,0,0,0,3
+DNA 007,Nanopore,523–524del,523,False,False,3,0,0,0,1,0,0,3
+DNA 007,Nanopore,544.1C,544,False,True,3,0,0,0,1,0,0,0
+DNA 007,Nanopore,544del,544,False,True,3,0,0,0,1,0,0,3
+DNA 007,Nanopore,563del,563,False,False,3,0,0,0,0,0,0,3
+DNA 007,Nanopore,16036del,16036,False,True,3,0,0,0,0,0,0,1
+DNA 007,Nanopore,16046del,16046,False,False,3,0,0,0,2,0,0,3
+DNA 007,Nanopore,16180–16193 A4C5TC3,16193,False,True,3,0,0,0,1,0,0,2
+DNA 007,Nanopore,16474.1G,16474,False,True,3,0,0,0,1,0,0,0
+DNA 007,Nanopore,16474del,16474,False,True,3,0,0,0,1,0,0,2
+NIST B,Nanopore,249del,249,True,False,3,3,3,3,3,2,3,3
+NIST B,Nanopore,290–291del,290,True,True,3,3,3,3,3,3,3,3
+NIST B,Nanopore,309.1C,315,True,True,3,0,0,3,3,3,3,3
+NIST B,Nanopore,309.1C 315.1C,315,True,True,3,3,0,0,0,0,0,0
+NIST B,Nanopore,315.1C,315,True,True,3,0,0,3,3,2,3,3
+NIST B,Nanopore,36del,36,False,False,3,0,0,0,0,0,0,3
+NIST B,Nanopore,70–71del,70,False,True,3,0,0,0,1,0,0,0
+NIST B,Nanopore,71del,71,False,True,3,0,0,0,1,0,0,3
+NIST B,Nanopore,73–74del,73,False,False,3,0,0,0,0,0,0,1
+NIST B,Nanopore,303–315 AC8TC5,315,False,True,3,0,0,0,1,0,0,0
+NIST B,Nanopore,309.1C–309.2C,315,False,True,3,0,0,0,2,0,0,3
+NIST B,Nanopore,309.1C–309.3C,315,False,True,3,0,0,0,1,0,0,0
+NIST B,Nanopore,314–315del,315,False,True,3,0,0,0,1,0,0,0
+NIST B,Nanopore,315.1C–315.2C,315,False,True,3,0,0,0,2,0,0,0
+NIST B,Nanopore,438del,438,False,True,3,0,0,0,0,0,0,1
+NIST B,Nanopore,459.1C,459,False,True,3,0,0,0,1,0,0,0
+NIST B,Nanopore,459del,459,False,True,3,0,0,0,1,0,0,3
+NIST B,Nanopore,463del,463,False,False,3,0,0,0,1,0,0,0
+NIST B,Nanopore,523–524del,523,False,False,3,0,0,0,1,0,0,0
+NIST B,Nanopore,524.1AC,524,False,False,3,0,0,0,1,0,0,0
+NIST B,Nanopore,544.1C,544,False,True,3,0,0,0,2,0,0,0
+NIST B,Nanopore,544del,544,False,True,3,0,0,0,2,0,0,0
+NIST B,Nanopore,563del,563,False,False,3,0,0,0,0,0,0,3
+NIST B,Nanopore,573del,573,False,True,3,0,0,0,1,0,0,0
+NIST B,Nanopore,16036del,16036,False,True,3,0,0,0,0,0,0,2
+NIST B,Nanopore,16180–16193 A4C5TC2,16193,False,True,3,0,0,0,1,0,0,0
+NIST B,Nanopore,16180–16193 A4C5TC3,16193,False,True,3,0,0,0,1,0,0,0
+NIST B,Nanopore,16180–16193 A4C5TC5,16193,False,True,3,0,0,0,1,0,0,0
+NIST B,Nanopore,16204.1AG,16204,False,False,3,0,0,0,1,0,0,0
+NIST B,Nanopore,16433del,16433,False,False,3,0,0,0,3,0,0,2
+NIST C,Nanopore,309.1C,315,True,True,3,0,0,3,3,3,3,3
+NIST C,Nanopore,309.1C 315.1C–315.3C,315,True,True,3,3,0,0,0,0,0,0
+NIST C,Nanopore,315.1C–315.3C,315,True,True,3,0,3,3,2,0,3,3
+NIST C,Nanopore,523–524del,523,True,False,3,3,3,3,3,3,3,3
+NIST C,Nanopore,36del,36,False,False,3,0,0,0,0,0,0,3
+NIST C,Nanopore,71.1G,71,False,True,3,0,0,0,1,0,0,0
+NIST C,Nanopore,71del,71,False,True,3,0,0,0,1,0,0,2
+NIST C,Nanopore,73–74del,73,False,False,3,0,0,0,1,0,0,3
+NIST C,Nanopore,135del,135,False,False,3,0,0,0,1,0,0,0
+NIST C,Nanopore,146del,146,False,False,3,0,0,0,3,0,0,3
+NIST C,Nanopore,303–315 AC8TC5,315,False,True,3,0,0,0,1,0,0,0
+NIST C,Nanopore,303–315 C16,315,False,True,3,0,0,0,1,0,0,0
+NIST C,Nanopore,303–315 C17,315,False,True,3,0,0,0,1,0,0,0
+NIST C,Nanopore,309.1C–309.2C,315,False,True,3,0,0,0,3,0,0,3
+NIST C,Nanopore,309.1C–309.3C,315,False,True,3,0,0,0,1,0,0,0
+NIST C,Nanopore,309.1C–309.4C,315,False,True,3,0,3,0,0,0,0,0
+NIST C,Nanopore,309.1C–309.5C,315,False,True,3,0,0,0,1,0,0,0
+NIST C,Nanopore,315.1C,315,False,True,3,0,0,0,2,0,0,3
+NIST C,Nanopore,315.1C–315.2C,315,False,True,3,0,0,0,3,0,0,3
+NIST C,Nanopore,315.1C–315.4C,315,False,True,3,0,0,0,1,0,0,1
+NIST C,Nanopore,360–361del,360,False,True,3,0,0,0,1,0,0,0
+NIST C,Nanopore,361.1A,361,False,True,3,0,0,0,1,0,0,0
+NIST C,Nanopore,361del,361,False,True,3,0,0,0,1,0,0,0
+NIST C,Nanopore,424del,424,False,False,3,0,0,0,1,0,0,0
+NIST C,Nanopore,459.1C,459,False,True,3,0,0,0,1,0,0,0
+NIST C,Nanopore,459del,459,False,True,3,0,0,0,1,0,0,3
+NIST C,Nanopore,514del,514,False,False,3,0,0,0,1,0,0,0
+NIST C,Nanopore,519–524del,519,False,False,3,0,0,0,1,0,0,0
+NIST C,Nanopore,521–524del,521,False,False,3,0,0,0,2,0,0,0
+NIST C,Nanopore,544.1C,544,False,True,3,0,0,0,2,0,0,0
+NIST C,Nanopore,544del,544,False,True,3,0,0,0,2,0,0,2
+NIST C,Nanopore,563del,563,False,False,3,0,0,0,0,0,0,3
+NIST C,Nanopore,16036del,16036,False,True,3,0,0,0,0,0,0,3
+NIST C,Nanopore,16180–16193 A2C10,16193,False,True,3,0,0,2,0,0,0,0
+NIST C,Nanopore,16180–16193 A2C4A2C5TC4,16193,False,True,3,0,3,0,0,0,0,0
+NIST C,Nanopore,16180–16193 A2C5TC4,16193,False,True,3,0,3,0,2,0,0,3
+NIST C,Nanopore,16180–16193 A3C10,16193,False,True,3,0,0,0,0,1,0,0
+NIST C,Nanopore,16180–16193 A3C14,16193,False,True,3,0,0,0,1,0,0,0
+NIST C,Nanopore,16180–16193 A3C15,16193,False,True,3,0,0,0,1,0,0,0
+NIST C,Nanopore,16180–16193 A3C5TC4,16193,False,True,3,0,0,0,3,0,0,3
+NIST C,Nanopore,16180–16193 A4C8TC4,16193,False,True,3,0,0,0,1,0,0,0
+NIST C,Nanopore,16180–16193 A4C9,16193,False,True,3,0,0,0,0,0,0,2
+NIST C,Nanopore,16180–16193 A4C9TC4,16193,False,True,3,0,0,0,1,0,0,0
+NIST C,Nanopore,16180–16193 AC11,16193,False,True,3,0,0,1,0,0,0,0
+NIST C,Nanopore,16359–16360del,16359,False,False,3,0,0,0,1,0,0,0
+NIST C,Nanopore,16382del,16382,False,False,3,0,0,0,1,0,0,0
+NIST C,Nanopore,16433del,16433,False,False,3,0,0,0,1,0,0,1
+NIST C,Nanopore,16473–16474del,16473,False,True,3,0,0,0,1,0,0,0
+NIST C,Nanopore,16474del,16474,False,True,3,0,0,0,1,0,0,1
+NIST C,Nanopore,16482del,16482,False,False,3,0,0,0,1,0,0,0
+NIST C,Nanopore,16538del,16538,False,False,3,0,0,0,1,0,0,0
+NIST C,Nanopore,16549del,16549,False,False,3,0,0,0,1,0,0,0

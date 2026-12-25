@@ -1,0 +1,127 @@
+caller,library,sample,platform,n_other,other
+MARK,MTC_SUP2026_barcode20,DNA 007,Nanopore,0,
+MARK,MTC_SUP2026_barcode21,DNA 007,Nanopore,0,
+MARK,minion2_sup2026_barcode01,NIST C,Nanopore,0,
+MARK,minion2_sup2026_barcode02,NIST C,Nanopore,0,
+MARK,minion2_sup2026_barcode03,NIST C,Nanopore,0,
+MARK,minion2_sup2026_barcode04,2800M,Nanopore,0,
+MARK,minion2_sup2026_barcode05,2800M,Nanopore,0,
+MARK,minion2_sup2026_barcode06,2800M,Nanopore,0,
+MARK,minion2_sup2026_barcode07,NIST B,Nanopore,0,
+MARK,minion2_sup2026_barcode08,NIST B,Nanopore,0,
+MARK,minion2_sup2026_barcode09,NIST B,Nanopore,0,
+MARK,1_2800M_S5,2800M,Illumina,0,
+MARK,8_NIST_C_S7,NIST C,Illumina,0,
+MARK,9_NIST_B_S4,NIST B,Illumina,0,
+MARK,DNA007-R1_S3,DNA 007,Illumina,0,
+MARK,DNA007-R2_S5,DNA 007,Illumina,0,
+MARK,DNA007-R3_S4,DNA 007,Illumina,0,
+MARK,MTC_SUP2026_barcode19,DNA 007,Nanopore,0,
+bcftools,MTC_SUP2026_barcode20,DNA 007,Nanopore,3,460del 460–461del 460–462del
+bcftools,MTC_SUP2026_barcode21,DNA 007,Nanopore,3,459.1C–459.2C 460del 460–461del
+bcftools,minion2_sup2026_barcode01,NIST C,Nanopore,3,16180–16193 A2C4A2C5TC4 16180–16193 A2C5TC4 309.1C–309.4C
+bcftools,minion2_sup2026_barcode02,NIST C,Nanopore,3,16180–16193 A2C4A2C5TC4 16180–16193 A2C5TC4 309.1C–309.4C
+bcftools,minion2_sup2026_barcode03,NIST C,Nanopore,3,16180–16193 A2C4A2C5TC4 16180–16193 A2C5TC4 309.1C–309.4C
+bcftools,minion2_sup2026_barcode04,2800M,Nanopore,0,
+bcftools,minion2_sup2026_barcode05,2800M,Nanopore,0,
+bcftools,minion2_sup2026_barcode06,2800M,Nanopore,0,
+bcftools,minion2_sup2026_barcode07,NIST B,Nanopore,0,
+bcftools,minion2_sup2026_barcode08,NIST B,Nanopore,0,
+bcftools,minion2_sup2026_barcode09,NIST B,Nanopore,0,
+bcftools,1_2800M_S5,2800M,Illumina,0,
+bcftools,8_NIST_C_S7,NIST C,Illumina,3,16180–16193 A2C4A2C5TC4 16180–16193 A2C5TC4 303–315 C8TC2TC5
+bcftools,9_NIST_B_S4,NIST B,Illumina,1,303–315 C8T2C5
+bcftools,DNA007-R1_S3,DNA 007,Illumina,0,
+bcftools,DNA007-R2_S5,DNA 007,Illumina,0,
+bcftools,DNA007-R3_S4,DNA 007,Illumina,0,
+bcftools,MTC_SUP2026_barcode19,DNA 007,Nanopore,4,459.1C–459.2C 460del 460–461del 460–462del
+HaplotypeCaller,MTC_SUP2026_barcode20,DNA 007,Nanopore,0,
+HaplotypeCaller,MTC_SUP2026_barcode21,DNA 007,Nanopore,0,
+HaplotypeCaller,minion2_sup2026_barcode01,NIST C,Nanopore,1,16180–16193 A2C10
+HaplotypeCaller,minion2_sup2026_barcode02,NIST C,Nanopore,1,16180–16193 A2C10
+HaplotypeCaller,minion2_sup2026_barcode03,NIST C,Nanopore,1,16180–16193 AC11
+HaplotypeCaller,minion2_sup2026_barcode04,2800M,Nanopore,0,
+HaplotypeCaller,minion2_sup2026_barcode05,2800M,Nanopore,0,
+HaplotypeCaller,minion2_sup2026_barcode06,2800M,Nanopore,0,
+HaplotypeCaller,minion2_sup2026_barcode07,NIST B,Nanopore,0,
+HaplotypeCaller,minion2_sup2026_barcode08,NIST B,Nanopore,0,
+HaplotypeCaller,minion2_sup2026_barcode09,NIST B,Nanopore,0,
+HaplotypeCaller,1_2800M_S5,2800M,Illumina,0,
+HaplotypeCaller,8_NIST_C_S7,NIST C,Illumina,1,16180–16193 AC11
+HaplotypeCaller,9_NIST_B_S4,NIST B,Illumina,0,
+HaplotypeCaller,DNA007-R1_S3,DNA 007,Illumina,0,
+HaplotypeCaller,DNA007-R2_S5,DNA 007,Illumina,0,
+HaplotypeCaller,DNA007-R3_S4,DNA 007,Illumina,1,463.1C
+HaplotypeCaller,MTC_SUP2026_barcode19,DNA 007,Nanopore,0,
+Mutect2,MTC_SUP2026_barcode20,DNA 007,Nanopore,12,16046del 16180–16193 A4C5TC3 16474.1G 16474del 315.1C–315.2C 315del 458–463del 459.1C 459.1C–459.2C 544.1C 544del 7.1A
+Mutect2,MTC_SUP2026_barcode21,DNA 007,Nanopore,6,139–140del 16046del 459.1C 459.1C–459.2C 459.1C–459.3C 523–524del
+Mutect2,minion2_sup2026_barcode01,NIST C,Nanopore,16,135del 146del 16180–16193 A2C5TC4 16180–16193 A3C15 16180–16193 A3C5TC4 16180–16193 A4C8TC4 16359–16360del 16538del 309.1C–309.2C 315.1C 315.1C–315.2C 521–524del 544.1C 544del 71.1G 71del
+Mutect2,minion2_sup2026_barcode02,NIST C,Nanopore,20,146del 16180–16193 A2C5TC4 16180–16193 A3C14 16180–16193 A3C5TC4 16180–16193 A4C9TC4 16482del 303–315 AC8TC5 303–315 C17 309.1C–309.2C 309.1C–309.3C 309.1C–309.5C 315.1C–315.2C 360–361del 361.1A 361del 519–524del 521–524del 544.1C 544del 73–74del
+Mutect2,minion2_sup2026_barcode03,NIST C,Nanopore,16,146del 16180–16193 A3C5TC4 16382del 16433del 16473–16474del 16474del 16549del 303–315 C16 309.1C–309.2C 315.1C 315.1C–315.2C 315.1C–315.4C 424del 459.1C 459del 514del
+Mutect2,minion2_sup2026_barcode04,2800M,Nanopore,19,16100.1ATA 16180–16193 A4C5TC3 16180–16193 A4C5TC5 16303del 16310del 16433del 16474del 309.1C 309del 314–315del 315del 360–361del 361.1A 361del 459.1C 459del 544del 573del 65del
+Mutect2,minion2_sup2026_barcode05,2800M,Nanopore,3,16433del 315del 544del
+Mutect2,minion2_sup2026_barcode06,2800M,Nanopore,20,16180–16193 A4C5TC2 16292del 16380del 16433del 16469.1C 16474del 16538del 315.1C–315.2C 315.1C–315.3C 315del 403del 408del 422–424del 424del 459del 463del 502.1C 523–524del 544.1C 544del
+Mutect2,minion2_sup2026_barcode07,NIST B,Nanopore,11,16204.1AG 16433del 309.1C–309.2C 314–315del 315.1C–315.2C 459.1C 459del 523–524del 524.1AC 70–71del 71del
+Mutect2,minion2_sup2026_barcode08,NIST B,Nanopore,4,16433del 463del 544.1C 544del
+Mutect2,minion2_sup2026_barcode09,NIST B,Nanopore,11,16180–16193 A4C5TC2 16180–16193 A4C5TC3 16180–16193 A4C5TC5 16433del 303–315 AC8TC5 309.1C–309.2C 309.1C–309.3C 315.1C–315.2C 544.1C 544del 573del
+Mutect2,1_2800M_S5,2800M,Illumina,0,
+Mutect2,8_NIST_C_S7,NIST C,Illumina,5,16180–16193 A2C5TC4 16180–16193 A3C5TC4 16180–16193 A3C9TC4 16180–16193 A4C10TC4 16180–16193 A4C9TC4
+Mutect2,9_NIST_B_S4,NIST B,Illumina,1,247del
+Mutect2,DNA007-R1_S3,DNA 007,Illumina,5,456–459del 457–459del 459.1C 460.1A–460.2A 463.1C
+Mutect2,DNA007-R2_S5,DNA 007,Illumina,3,303–315 C14 463.1C 568–573 C6TC6
+Mutect2,DNA007-R3_S4,DNA 007,Illumina,2,459.1A 463.1C
+Mutect2,MTC_SUP2026_barcode19,DNA 007,Nanopore,5,254.1C 455.1TCC 459.1C 459.1C–459.8C 73–74del
+DeepVariant,MTC_SUP2026_barcode20,DNA 007,Nanopore,0,
+DeepVariant,MTC_SUP2026_barcode21,DNA 007,Nanopore,0,
+DeepVariant,minion2_sup2026_barcode01,NIST C,Nanopore,0,
+DeepVariant,minion2_sup2026_barcode02,NIST C,Nanopore,0,
+DeepVariant,minion2_sup2026_barcode03,NIST C,Nanopore,1,16180–16193 A3C10
+DeepVariant,minion2_sup2026_barcode04,2800M,Nanopore,0,
+DeepVariant,minion2_sup2026_barcode05,2800M,Nanopore,0,
+DeepVariant,minion2_sup2026_barcode06,2800M,Nanopore,0,
+DeepVariant,minion2_sup2026_barcode07,NIST B,Nanopore,0,
+DeepVariant,minion2_sup2026_barcode08,NIST B,Nanopore,0,
+DeepVariant,minion2_sup2026_barcode09,NIST B,Nanopore,0,
+DeepVariant,1_2800M_S5,2800M,Illumina,0,
+DeepVariant,8_NIST_C_S7,NIST C,Illumina,0,
+DeepVariant,9_NIST_B_S4,NIST B,Illumina,0,
+DeepVariant,DNA007-R1_S3,DNA 007,Illumina,0,
+DeepVariant,DNA007-R2_S5,DNA 007,Illumina,0,
+DeepVariant,DNA007-R3_S4,DNA 007,Illumina,0,
+DeepVariant,MTC_SUP2026_barcode19,DNA 007,Nanopore,0,
+Clair3,MTC_SUP2026_barcode20,DNA 007,Nanopore,0,
+Clair3,MTC_SUP2026_barcode21,DNA 007,Nanopore,0,
+Clair3,minion2_sup2026_barcode01,NIST C,Nanopore,0,
+Clair3,minion2_sup2026_barcode02,NIST C,Nanopore,0,
+Clair3,minion2_sup2026_barcode03,NIST C,Nanopore,0,
+Clair3,minion2_sup2026_barcode04,2800M,Nanopore,0,
+Clair3,minion2_sup2026_barcode05,2800M,Nanopore,0,
+Clair3,minion2_sup2026_barcode06,2800M,Nanopore,0,
+Clair3,minion2_sup2026_barcode07,NIST B,Nanopore,0,
+Clair3,minion2_sup2026_barcode08,NIST B,Nanopore,0,
+Clair3,minion2_sup2026_barcode09,NIST B,Nanopore,0,
+Clair3,1_2800M_S5,2800M,Illumina,0,
+Clair3,8_NIST_C_S7,NIST C,Illumina,0,
+Clair3,9_NIST_B_S4,NIST B,Illumina,0,
+Clair3,DNA007-R1_S3,DNA 007,Illumina,0,
+Clair3,DNA007-R2_S5,DNA 007,Illumina,0,
+Clair3,DNA007-R3_S4,DNA 007,Illumina,0,
+Clair3,MTC_SUP2026_barcode19,DNA 007,Nanopore,0,
+LoFreq,MTC_SUP2026_barcode20,DNA 007,Nanopore,14,16046del 16180–16193 A4C5TC3 16474del 315del 36del 438del 459.1C 459.1C–459.2C 460del 460–461del 460–462del 523–524del 544del 563del
+LoFreq,MTC_SUP2026_barcode21,DNA 007,Nanopore,12,16046del 315del 36del 438del 459.1C 459.1C–459.2C 460del 460–461del 460–462del 523–524del 544del 563del
+LoFreq,minion2_sup2026_barcode01,NIST C,Nanopore,15,146del 16036del 16180–16193 A2C5TC4 16180–16193 A3C5TC4 16180–16193 A4C9 16474del 309.1C–309.2C 315.1C 315.1C–315.2C 36del 459del 544del 563del 71del 73–74del
+LoFreq,minion2_sup2026_barcode02,NIST C,Nanopore,14,146del 16036del 16180–16193 A2C5TC4 16180–16193 A3C5TC4 16180–16193 A4C9 16433del 309.1C–309.2C 315.1C 315.1C–315.2C 36del 459del 544del 563del 73–74del
+LoFreq,minion2_sup2026_barcode03,NIST C,Nanopore,13,146del 16036del 16180–16193 A2C5TC4 16180–16193 A3C5TC4 309.1C–309.2C 315.1C 315.1C–315.2C 315.1C–315.4C 36del 459del 563del 71del 73–74del
+LoFreq,minion2_sup2026_barcode04,2800M,Nanopore,9,139–140del 16036del 16433del 315del 361del 36del 438del 459del 563del
+LoFreq,minion2_sup2026_barcode05,2800M,Nanopore,7,16036del 16433del 315del 36del 438del 459del 563del
+LoFreq,minion2_sup2026_barcode06,2800M,Nanopore,7,16036del 16433del 315del 36del 438del 459del 563del
+LoFreq,minion2_sup2026_barcode07,NIST B,Nanopore,7,309.1C–309.2C 36del 438del 459del 563del 71del 73–74del
+LoFreq,minion2_sup2026_barcode08,NIST B,Nanopore,7,16036del 16433del 309.1C–309.2C 36del 459del 563del 71del
+LoFreq,minion2_sup2026_barcode09,NIST B,Nanopore,7,16036del 16433del 309.1C–309.2C 36del 459del 563del 71del
+LoFreq,1_2800M_S5,2800M,Illumina,0,
+LoFreq,8_NIST_C_S7,NIST C,Illumina,2,16180–16193 A2C5TC4 16180–16193 A3C5TC4
+LoFreq,9_NIST_B_S4,NIST B,Illumina,1,303–315 C8T2C5
+LoFreq,DNA007-R1_S3,DNA 007,Illumina,0,
+LoFreq,DNA007-R2_S5,DNA 007,Illumina,1,463.1C
+LoFreq,DNA007-R3_S4,DNA 007,Illumina,1,463.1C
+LoFreq,MTC_SUP2026_barcode19,DNA 007,Nanopore,16,16036del 16046del 16180–16193 A4C5TC3 16474del 315del 36del 438del 459.1C 459.1C–459.2C 460del 460–461del 460–462del 523–524del 544del 563del 73–74del

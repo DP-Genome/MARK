@@ -1,0 +1,145 @@
+settings,platform,library,rule,called,expected,false_outside,false_all,missed,false_list
+default,Illumina,1_2800M_S5,QUAL>=20 (main),4,4,0,0,,
+default,Illumina,1_2800M_S5,no QUAL limit,4,4,0,0,,
+default,Illumina,1_2800M_S5,"QUAL>60, DP>=10",4,4,0,0,,
+default,Illumina,8_NIST_C_S7,QUAL>=20 (main),8,8,0,3,,310C;16182C;16183C
+default,Illumina,8_NIST_C_S7,no QUAL limit,8,8,0,3,,310C;16182C;16183C
+default,Illumina,8_NIST_C_S7,"QUAL>60, DP>=10",8,8,0,3,,310C;16182C;16183C
+default,Illumina,9_NIST_B_S4,QUAL>=20 (main),8,8,0,1,,310C
+default,Illumina,9_NIST_B_S4,no QUAL limit,8,8,0,1,,310C
+default,Illumina,9_NIST_B_S4,"QUAL>60, DP>=10",8,8,0,1,,310C
+default,Illumina,DNA007-R1_S3,QUAL>=20 (main),11,12,0,0,460C,
+default,Illumina,DNA007-R1_S3,no QUAL limit,12,12,0,0,,
+default,Illumina,DNA007-R1_S3,"QUAL>60, DP>=10",11,12,0,0,460C,
+default,Illumina,DNA007-R2_S5,QUAL>=20 (main),12,12,0,0,,
+default,Illumina,DNA007-R2_S5,no QUAL limit,12,12,0,0,,
+default,Illumina,DNA007-R2_S5,"QUAL>60, DP>=10",12,12,0,0,,
+default,Illumina,DNA007-R3_S4,QUAL>=20 (main),11,12,0,0,460C,
+default,Illumina,DNA007-R3_S4,no QUAL limit,11,12,0,0,460C,
+default,Illumina,DNA007-R3_S4,"QUAL>60, DP>=10",11,12,0,0,460C,
+default,Nanopore,MTC_SUP2026_barcode16,QUAL>=20 (main),4,4,0,0,,
+default,Nanopore,MTC_SUP2026_barcode16,no QUAL limit,4,4,0,0,,
+default,Nanopore,MTC_SUP2026_barcode16,"QUAL>60, DP>=10",4,4,0,0,,
+default,Nanopore,MTC_SUP2026_barcode17,QUAL>=20 (main),4,4,0,0,,
+default,Nanopore,MTC_SUP2026_barcode17,no QUAL limit,4,4,0,0,,
+default,Nanopore,MTC_SUP2026_barcode17,"QUAL>60, DP>=10",4,4,0,0,,
+default,Nanopore,MTC_SUP2026_barcode18,QUAL>=20 (main),4,4,0,0,,
+default,Nanopore,MTC_SUP2026_barcode18,no QUAL limit,4,4,0,0,,
+default,Nanopore,MTC_SUP2026_barcode18,"QUAL>60, DP>=10",4,4,0,0,,
+default,Nanopore,MTC_SUP2026_barcode19,QUAL>=20 (main),12,12,0,0,,
+default,Nanopore,MTC_SUP2026_barcode19,no QUAL limit,12,12,0,0,,
+default,Nanopore,MTC_SUP2026_barcode19,"QUAL>60, DP>=10",12,12,0,0,,
+default,Nanopore,MTC_SUP2026_barcode20,QUAL>=20 (main),12,12,0,0,,
+default,Nanopore,MTC_SUP2026_barcode20,no QUAL limit,12,12,0,0,,
+default,Nanopore,MTC_SUP2026_barcode20,"QUAL>60, DP>=10",12,12,0,0,,
+default,Nanopore,MTC_SUP2026_barcode21,QUAL>=20 (main),12,12,0,0,,
+default,Nanopore,MTC_SUP2026_barcode21,no QUAL limit,12,12,0,0,,
+default,Nanopore,MTC_SUP2026_barcode21,"QUAL>60, DP>=10",12,12,0,0,,
+default,Nanopore,MTC_SUP2026_barcode22,QUAL>=20 (main),8,8,0,3,,310C;16182C;16183C
+default,Nanopore,MTC_SUP2026_barcode22,no QUAL limit,8,8,0,3,,310C;16182C;16183C
+default,Nanopore,MTC_SUP2026_barcode22,"QUAL>60, DP>=10",8,8,0,3,,310C;16182C;16183C
+default,Nanopore,MTC_SUP2026_barcode23,QUAL>=20 (main),8,8,0,2,,310C;16182C
+default,Nanopore,MTC_SUP2026_barcode23,no QUAL limit,8,8,0,2,,310C;16182C
+default,Nanopore,MTC_SUP2026_barcode23,"QUAL>60, DP>=10",8,8,0,2,,310C;16182C
+default,Nanopore,MTC_SUP2026_barcode24,QUAL>=20 (main),8,8,0,3,,310C;16182C;16183C
+default,Nanopore,MTC_SUP2026_barcode24,no QUAL limit,8,8,0,3,,310C;16182C;16183C
+default,Nanopore,MTC_SUP2026_barcode24,"QUAL>60, DP>=10",8,8,0,3,,310C;16182C;16183C
+default,Nanopore,minion2_sup2026_barcode01,QUAL>=20 (main),8,8,0,3,,310C;16182C;16183C
+default,Nanopore,minion2_sup2026_barcode01,no QUAL limit,8,8,0,3,,310C;16182C;16183C
+default,Nanopore,minion2_sup2026_barcode01,"QUAL>60, DP>=10",8,8,0,3,,310C;16182C;16183C
+default,Nanopore,minion2_sup2026_barcode02,QUAL>=20 (main),8,8,0,3,,310C;16182C;16183C
+default,Nanopore,minion2_sup2026_barcode02,no QUAL limit,8,8,0,3,,310C;16182C;16183C
+default,Nanopore,minion2_sup2026_barcode02,"QUAL>60, DP>=10",8,8,0,3,,310C;16182C;16183C
+default,Nanopore,minion2_sup2026_barcode03,QUAL>=20 (main),8,8,0,3,,310C;16182C;16183C
+default,Nanopore,minion2_sup2026_barcode03,no QUAL limit,8,8,0,3,,310C;16182C;16183C
+default,Nanopore,minion2_sup2026_barcode03,"QUAL>60, DP>=10",8,8,0,3,,310C;16182C;16183C
+default,Nanopore,minion2_sup2026_barcode04,QUAL>=20 (main),4,4,0,0,,
+default,Nanopore,minion2_sup2026_barcode04,no QUAL limit,4,4,0,0,,
+default,Nanopore,minion2_sup2026_barcode04,"QUAL>60, DP>=10",4,4,0,0,,
+default,Nanopore,minion2_sup2026_barcode05,QUAL>=20 (main),4,4,0,0,,
+default,Nanopore,minion2_sup2026_barcode05,no QUAL limit,4,4,0,0,,
+default,Nanopore,minion2_sup2026_barcode05,"QUAL>60, DP>=10",4,4,0,0,,
+default,Nanopore,minion2_sup2026_barcode06,QUAL>=20 (main),4,4,0,0,,
+default,Nanopore,minion2_sup2026_barcode06,no QUAL limit,4,4,0,0,,
+default,Nanopore,minion2_sup2026_barcode06,"QUAL>60, DP>=10",4,4,0,0,,
+default,Nanopore,minion2_sup2026_barcode07,QUAL>=20 (main),8,8,0,1,,310C
+default,Nanopore,minion2_sup2026_barcode07,no QUAL limit,8,8,0,1,,310C
+default,Nanopore,minion2_sup2026_barcode07,"QUAL>60, DP>=10",8,8,0,1,,310C
+default,Nanopore,minion2_sup2026_barcode08,QUAL>=20 (main),8,8,0,1,,310C
+default,Nanopore,minion2_sup2026_barcode08,no QUAL limit,8,8,0,1,,310C
+default,Nanopore,minion2_sup2026_barcode08,"QUAL>60, DP>=10",8,8,0,1,,310C
+default,Nanopore,minion2_sup2026_barcode09,QUAL>=20 (main),8,8,0,1,,310C
+default,Nanopore,minion2_sup2026_barcode09,no QUAL limit,8,8,0,1,,310C
+default,Nanopore,minion2_sup2026_barcode09,"QUAL>60, DP>=10",8,8,0,1,,310C
+default with -E -1,Illumina,1_2800M_S5,QUAL>=20 (main),4,4,0,0,,
+default with -E -1,Illumina,1_2800M_S5,no QUAL limit,4,4,0,0,,
+default with -E -1,Illumina,1_2800M_S5,"QUAL>60, DP>=10",4,4,0,0,,
+default with -E -1,Illumina,8_NIST_C_S7,QUAL>=20 (main),8,8,0,3,,310C;16182C;16183C
+default with -E -1,Illumina,8_NIST_C_S7,no QUAL limit,8,8,0,3,,310C;16182C;16183C
+default with -E -1,Illumina,8_NIST_C_S7,"QUAL>60, DP>=10",8,8,0,3,,310C;16182C;16183C
+default with -E -1,Illumina,9_NIST_B_S4,QUAL>=20 (main),8,8,0,1,,310C
+default with -E -1,Illumina,9_NIST_B_S4,no QUAL limit,8,8,0,1,,310C
+default with -E -1,Illumina,9_NIST_B_S4,"QUAL>60, DP>=10",8,8,0,1,,310C
+default with -E -1,Illumina,DNA007-R1_S3,QUAL>=20 (main),12,12,0,0,,
+default with -E -1,Illumina,DNA007-R1_S3,no QUAL limit,12,12,0,0,,
+default with -E -1,Illumina,DNA007-R1_S3,"QUAL>60, DP>=10",12,12,0,0,,
+default with -E -1,Illumina,DNA007-R2_S5,QUAL>=20 (main),12,12,0,0,,
+default with -E -1,Illumina,DNA007-R2_S5,no QUAL limit,12,12,0,0,,
+default with -E -1,Illumina,DNA007-R2_S5,"QUAL>60, DP>=10",12,12,0,0,,
+default with -E -1,Illumina,DNA007-R3_S4,QUAL>=20 (main),12,12,0,0,,
+default with -E -1,Illumina,DNA007-R3_S4,no QUAL limit,12,12,0,0,,
+default with -E -1,Illumina,DNA007-R3_S4,"QUAL>60, DP>=10",12,12,0,0,,
+default with -E -1,Nanopore,MTC_SUP2026_barcode16,QUAL>=20 (main),4,4,0,0,,
+default with -E -1,Nanopore,MTC_SUP2026_barcode16,no QUAL limit,4,4,0,0,,
+default with -E -1,Nanopore,MTC_SUP2026_barcode16,"QUAL>60, DP>=10",4,4,0,0,,
+default with -E -1,Nanopore,MTC_SUP2026_barcode17,QUAL>=20 (main),4,4,0,0,,
+default with -E -1,Nanopore,MTC_SUP2026_barcode17,no QUAL limit,4,4,0,0,,
+default with -E -1,Nanopore,MTC_SUP2026_barcode17,"QUAL>60, DP>=10",4,4,0,0,,
+default with -E -1,Nanopore,MTC_SUP2026_barcode18,QUAL>=20 (main),4,4,0,0,,
+default with -E -1,Nanopore,MTC_SUP2026_barcode18,no QUAL limit,4,4,0,0,,
+default with -E -1,Nanopore,MTC_SUP2026_barcode18,"QUAL>60, DP>=10",4,4,0,0,,
+default with -E -1,Nanopore,MTC_SUP2026_barcode19,QUAL>=20 (main),12,12,0,0,,
+default with -E -1,Nanopore,MTC_SUP2026_barcode19,no QUAL limit,12,12,0,0,,
+default with -E -1,Nanopore,MTC_SUP2026_barcode19,"QUAL>60, DP>=10",12,12,0,0,,
+default with -E -1,Nanopore,MTC_SUP2026_barcode20,QUAL>=20 (main),12,12,0,0,,
+default with -E -1,Nanopore,MTC_SUP2026_barcode20,no QUAL limit,12,12,0,0,,
+default with -E -1,Nanopore,MTC_SUP2026_barcode20,"QUAL>60, DP>=10",12,12,0,0,,
+default with -E -1,Nanopore,MTC_SUP2026_barcode21,QUAL>=20 (main),12,12,0,0,,
+default with -E -1,Nanopore,MTC_SUP2026_barcode21,no QUAL limit,12,12,0,0,,
+default with -E -1,Nanopore,MTC_SUP2026_barcode21,"QUAL>60, DP>=10",12,12,0,0,,
+default with -E -1,Nanopore,MTC_SUP2026_barcode22,QUAL>=20 (main),8,8,0,3,,310C;16182C;16183C
+default with -E -1,Nanopore,MTC_SUP2026_barcode22,no QUAL limit,8,8,0,3,,310C;16182C;16183C
+default with -E -1,Nanopore,MTC_SUP2026_barcode22,"QUAL>60, DP>=10",8,8,0,3,,310C;16182C;16183C
+default with -E -1,Nanopore,MTC_SUP2026_barcode23,QUAL>=20 (main),8,8,0,3,,310C;16182C;16183C
+default with -E -1,Nanopore,MTC_SUP2026_barcode23,no QUAL limit,8,8,0,3,,310C;16182C;16183C
+default with -E -1,Nanopore,MTC_SUP2026_barcode23,"QUAL>60, DP>=10",8,8,0,3,,310C;16182C;16183C
+default with -E -1,Nanopore,MTC_SUP2026_barcode24,QUAL>=20 (main),8,8,0,3,,310C;16182C;16183C
+default with -E -1,Nanopore,MTC_SUP2026_barcode24,no QUAL limit,8,8,0,3,,310C;16182C;16183C
+default with -E -1,Nanopore,MTC_SUP2026_barcode24,"QUAL>60, DP>=10",8,8,0,3,,310C;16182C;16183C
+default with -E -1,Nanopore,minion2_sup2026_barcode01,QUAL>=20 (main),8,8,0,3,,310C;16182C;16183C
+default with -E -1,Nanopore,minion2_sup2026_barcode01,no QUAL limit,8,8,0,3,,310C;16182C;16183C
+default with -E -1,Nanopore,minion2_sup2026_barcode01,"QUAL>60, DP>=10",8,8,0,3,,310C;16182C;16183C
+default with -E -1,Nanopore,minion2_sup2026_barcode02,QUAL>=20 (main),8,8,0,3,,310C;16182C;16183C
+default with -E -1,Nanopore,minion2_sup2026_barcode02,no QUAL limit,8,8,0,3,,310C;16182C;16183C
+default with -E -1,Nanopore,minion2_sup2026_barcode02,"QUAL>60, DP>=10",8,8,0,3,,310C;16182C;16183C
+default with -E -1,Nanopore,minion2_sup2026_barcode03,QUAL>=20 (main),8,8,0,3,,310C;16182C;16183C
+default with -E -1,Nanopore,minion2_sup2026_barcode03,no QUAL limit,8,8,0,3,,310C;16182C;16183C
+default with -E -1,Nanopore,minion2_sup2026_barcode03,"QUAL>60, DP>=10",8,8,0,3,,310C;16182C;16183C
+default with -E -1,Nanopore,minion2_sup2026_barcode04,QUAL>=20 (main),4,4,0,0,,
+default with -E -1,Nanopore,minion2_sup2026_barcode04,no QUAL limit,4,4,0,0,,
+default with -E -1,Nanopore,minion2_sup2026_barcode04,"QUAL>60, DP>=10",4,4,0,0,,
+default with -E -1,Nanopore,minion2_sup2026_barcode05,QUAL>=20 (main),4,4,0,0,,
+default with -E -1,Nanopore,minion2_sup2026_barcode05,no QUAL limit,4,4,0,0,,
+default with -E -1,Nanopore,minion2_sup2026_barcode05,"QUAL>60, DP>=10",4,4,0,0,,
+default with -E -1,Nanopore,minion2_sup2026_barcode06,QUAL>=20 (main),4,4,0,0,,
+default with -E -1,Nanopore,minion2_sup2026_barcode06,no QUAL limit,4,4,0,0,,
+default with -E -1,Nanopore,minion2_sup2026_barcode06,"QUAL>60, DP>=10",4,4,0,0,,
+default with -E -1,Nanopore,minion2_sup2026_barcode07,QUAL>=20 (main),8,8,0,1,,310C
+default with -E -1,Nanopore,minion2_sup2026_barcode07,no QUAL limit,8,8,0,1,,310C
+default with -E -1,Nanopore,minion2_sup2026_barcode07,"QUAL>60, DP>=10",8,8,0,1,,310C
+default with -E -1,Nanopore,minion2_sup2026_barcode08,QUAL>=20 (main),8,8,0,1,,310C
+default with -E -1,Nanopore,minion2_sup2026_barcode08,no QUAL limit,8,8,0,1,,310C
+default with -E -1,Nanopore,minion2_sup2026_barcode08,"QUAL>60, DP>=10",8,8,0,1,,310C
+default with -E -1,Nanopore,minion2_sup2026_barcode09,QUAL>=20 (main),8,8,0,1,,310C
+default with -E -1,Nanopore,minion2_sup2026_barcode09,no QUAL limit,8,8,0,1,,310C
+default with -E -1,Nanopore,minion2_sup2026_barcode09,"QUAL>60, DP>=10",8,8,0,1,,310C

@@ -1,0 +1,481 @@
+reads_at_position,control,run,library,variant,outcome,freebayes_depth,freebayes_alt_reads
+10,2800M,run 1,minion2_sup2026_barcode04,152C,called,10.0,10.0
+10,2800M,run 1,minion2_sup2026_barcode04,263G,called,10.0,10.0
+10,2800M,run 1,minion2_sup2026_barcode04,477C,called,10.0,10.0
+10,2800M,run 1,minion2_sup2026_barcode04,16519C,"seen, not called",8.0,8.0
+10,2800M,run 1,minion2_sup2026_barcode05,152C,"seen, not called",9.0,9.0
+10,2800M,run 1,minion2_sup2026_barcode05,263G,"seen, not called",9.0,9.0
+10,2800M,run 1,minion2_sup2026_barcode05,477C,called,10.0,9.0
+10,2800M,run 1,minion2_sup2026_barcode05,16519C,"seen, not called",9.0,9.0
+10,2800M,run 1,minion2_sup2026_barcode06,152C,called,10.0,10.0
+10,2800M,run 1,minion2_sup2026_barcode06,263G,"seen, not called",9.0,9.0
+10,2800M,run 1,minion2_sup2026_barcode06,477C,called,10.0,10.0
+10,2800M,run 1,minion2_sup2026_barcode06,16519C,called,10.0,10.0
+10,DNA 007,run 2,MTC_SUP2026_barcode19,73G,"seen, not called",9.0,9.0
+10,DNA 007,run 2,MTC_SUP2026_barcode19,199C,called,10.0,10.0
+10,DNA 007,run 2,MTC_SUP2026_barcode19,263G,"seen, not called",9.0,9.0
+10,DNA 007,run 2,MTC_SUP2026_barcode19,460C,"seen, not called",8.0,3.0
+10,DNA 007,run 2,MTC_SUP2026_barcode19,16129A,"seen, not called",9.0,9.0
+10,DNA 007,run 2,MTC_SUP2026_barcode19,16391A,"seen, not called",7.0,7.0
+10,DNA 007,run 2,MTC_SUP2026_barcode19,16519C,"seen, not called",9.0,9.0
+10,DNA 007,run 2,MTC_SUP2026_barcode20,73G,called,10.0,10.0
+10,DNA 007,run 2,MTC_SUP2026_barcode20,199C,called,10.0,10.0
+10,DNA 007,run 2,MTC_SUP2026_barcode20,263G,called,10.0,10.0
+10,DNA 007,run 2,MTC_SUP2026_barcode20,460C,"seen, not called",6.0,3.0
+10,DNA 007,run 2,MTC_SUP2026_barcode20,16129A,"seen, not called",9.0,9.0
+10,DNA 007,run 2,MTC_SUP2026_barcode20,16391A,"seen, not called",6.0,6.0
+10,DNA 007,run 2,MTC_SUP2026_barcode20,16519C,"seen, not called",8.0,8.0
+10,DNA 007,run 2,MTC_SUP2026_barcode21,73G,"seen, not called",8.0,8.0
+10,DNA 007,run 2,MTC_SUP2026_barcode21,199C,called,10.0,10.0
+10,DNA 007,run 2,MTC_SUP2026_barcode21,263G,"seen, not called",9.0,9.0
+10,DNA 007,run 2,MTC_SUP2026_barcode21,460C,"seen, not called",7.0,2.0
+10,DNA 007,run 2,MTC_SUP2026_barcode21,16129A,"seen, not called",9.0,7.0
+10,DNA 007,run 2,MTC_SUP2026_barcode21,16391A,"seen, not called",8.0,8.0
+10,DNA 007,run 2,MTC_SUP2026_barcode21,16519C,called,10.0,10.0
+10,NIST B,run 1,minion2_sup2026_barcode07,73G,called,10.0,10.0
+10,NIST B,run 1,minion2_sup2026_barcode07,263G,"seen, not called",9.0,9.0
+10,NIST B,run 1,minion2_sup2026_barcode07,489C,"seen, not called",9.0,9.0
+10,NIST B,run 1,minion2_sup2026_barcode07,16153A,called,10.0,10.0
+10,NIST B,run 1,minion2_sup2026_barcode07,16298C,"seen, not called",9.0,9.0
+10,NIST B,run 1,minion2_sup2026_barcode08,73G,called,10.0,10.0
+10,NIST B,run 1,minion2_sup2026_barcode08,263G,"seen, not called",9.0,9.0
+10,NIST B,run 1,minion2_sup2026_barcode08,489C,called,10.0,10.0
+10,NIST B,run 1,minion2_sup2026_barcode08,16153A,"seen, not called",8.0,8.0
+10,NIST B,run 1,minion2_sup2026_barcode08,16298C,called,10.0,10.0
+10,NIST B,run 1,minion2_sup2026_barcode09,73G,called,10.0,10.0
+10,NIST B,run 1,minion2_sup2026_barcode09,263G,called,10.0,10.0
+10,NIST B,run 1,minion2_sup2026_barcode09,489C,"seen, not called",9.0,9.0
+10,NIST B,run 1,minion2_sup2026_barcode09,16153A,"seen, not called",9.0,9.0
+10,NIST B,run 1,minion2_sup2026_barcode09,16298C,"seen, not called",8.0,8.0
+10,NIST C,run 1,minion2_sup2026_barcode01,73G,"seen, not called",9.0,9.0
+10,NIST C,run 1,minion2_sup2026_barcode01,263G,"seen, not called",9.0,9.0
+10,NIST C,run 1,minion2_sup2026_barcode01,16189C,"seen, not called",7.0,7.0
+10,NIST C,run 1,minion2_sup2026_barcode01,16247G,called,10.0,10.0
+10,NIST C,run 1,minion2_sup2026_barcode01,16519C,"seen, not called",7.0,7.0
+10,NIST C,run 1,minion2_sup2026_barcode02,73G,"seen, not called",9.0,9.0
+10,NIST C,run 1,minion2_sup2026_barcode02,263G,called,10.0,10.0
+10,NIST C,run 1,minion2_sup2026_barcode02,16189C,"seen, not called",9.0,9.0
+10,NIST C,run 1,minion2_sup2026_barcode02,16247G,called,10.0,10.0
+10,NIST C,run 1,minion2_sup2026_barcode02,16519C,called,10.0,10.0
+10,NIST C,run 1,minion2_sup2026_barcode03,73G,called,10.0,10.0
+10,NIST C,run 1,minion2_sup2026_barcode03,263G,called,10.0,10.0
+10,NIST C,run 1,minion2_sup2026_barcode03,16189C,called,12.0,10.0
+10,NIST C,run 1,minion2_sup2026_barcode03,16247G,called,10.0,10.0
+10,NIST C,run 1,minion2_sup2026_barcode03,16519C,called,10.0,10.0
+10,DNA 007,run 2,MTC_SUP2026_barcode19,152C,"seen, not called",8.0,8.0
+10,DNA 007,run 2,MTC_SUP2026_barcode19,16223T,called,10.0,10.0
+10,DNA 007,run 2,MTC_SUP2026_barcode20,152C,called,10.0,10.0
+10,DNA 007,run 2,MTC_SUP2026_barcode20,16223T,called,10.0,10.0
+10,DNA 007,run 2,MTC_SUP2026_barcode21,152C,called,10.0,10.0
+10,DNA 007,run 2,MTC_SUP2026_barcode21,16223T,called,10.0,10.0
+10,NIST B,run 1,minion2_sup2026_barcode07,16223T,called,10.0,10.0
+10,NIST B,run 1,minion2_sup2026_barcode08,16223T,called,10.0,10.0
+10,NIST B,run 1,minion2_sup2026_barcode09,16223T,"seen, not called",9.0,9.0
+10,NIST C,run 1,minion2_sup2026_barcode01,146C,called,10.0,10.0
+10,NIST C,run 1,minion2_sup2026_barcode01,16217C,"seen, not called",9.0,9.0
+10,NIST C,run 1,minion2_sup2026_barcode01,16261T,"seen, not called",8.0,8.0
+10,NIST C,run 1,minion2_sup2026_barcode02,146C,"seen, not called",9.0,9.0
+10,NIST C,run 1,minion2_sup2026_barcode02,16217C,"seen, not called",9.0,9.0
+10,NIST C,run 1,minion2_sup2026_barcode02,16261T,called,10.0,10.0
+10,NIST C,run 1,minion2_sup2026_barcode03,146C,"seen, not called",9.0,9.0
+10,NIST C,run 1,minion2_sup2026_barcode03,16217C,called,10.0,10.0
+10,NIST C,run 1,minion2_sup2026_barcode03,16261T,"seen, not called",9.0,9.0
+10,DNA 007,run 2,MTC_SUP2026_barcode19,204C,called,10.0,10.0
+10,DNA 007,run 2,MTC_SUP2026_barcode20,204C,called,10.0,10.0
+10,DNA 007,run 2,MTC_SUP2026_barcode21,204C,called,10.0,10.0
+10,NIST B,run 1,minion2_sup2026_barcode07,16325C,called,10.0,10.0
+10,NIST B,run 1,minion2_sup2026_barcode08,16325C,called,10.0,10.0
+10,NIST B,run 1,minion2_sup2026_barcode09,16325C,"seen, not called",9.0,9.0
+10,DNA 007,run 2,MTC_SUP2026_barcode19,207A,called,10.0,10.0
+10,DNA 007,run 2,MTC_SUP2026_barcode20,207A,"seen, not called",9.0,9.0
+10,DNA 007,run 2,MTC_SUP2026_barcode21,207A,called,10.0,10.0
+10,NIST B,run 1,minion2_sup2026_barcode07,16327T,called,10.0,10.0
+10,NIST B,run 1,minion2_sup2026_barcode08,16327T,called,10.0,10.0
+10,NIST B,run 1,minion2_sup2026_barcode09,16327T,"seen, not called",9.0,8.0
+10,DNA 007,run 2,MTC_SUP2026_barcode19,250C,called,10.0,10.0
+10,DNA 007,run 2,MTC_SUP2026_barcode20,250C,"seen, not called",8.0,8.0
+10,DNA 007,run 2,MTC_SUP2026_barcode21,250C,"seen, not called",9.0,9.0
+15,2800M,run 1,minion2_sup2026_barcode04,152C,called,15.0,15.0
+15,2800M,run 1,minion2_sup2026_barcode04,263G,called,15.0,15.0
+15,2800M,run 1,minion2_sup2026_barcode04,477C,called,14.0,14.0
+15,2800M,run 1,minion2_sup2026_barcode04,16519C,called,13.0,13.0
+15,2800M,run 1,minion2_sup2026_barcode05,152C,called,13.0,13.0
+15,2800M,run 1,minion2_sup2026_barcode05,263G,called,14.0,14.0
+15,2800M,run 1,minion2_sup2026_barcode05,477C,called,15.0,14.0
+15,2800M,run 1,minion2_sup2026_barcode05,16519C,called,14.0,14.0
+15,2800M,run 1,minion2_sup2026_barcode06,152C,called,15.0,15.0
+15,2800M,run 1,minion2_sup2026_barcode06,263G,called,14.0,14.0
+15,2800M,run 1,minion2_sup2026_barcode06,477C,called,14.0,14.0
+15,2800M,run 1,minion2_sup2026_barcode06,16519C,called,15.0,15.0
+15,DNA 007,run 2,MTC_SUP2026_barcode19,73G,called,14.0,14.0
+15,DNA 007,run 2,MTC_SUP2026_barcode19,199C,called,15.0,15.0
+15,DNA 007,run 2,MTC_SUP2026_barcode19,263G,called,14.0,14.0
+15,DNA 007,run 2,MTC_SUP2026_barcode19,460C,called,11.0,5.0
+15,DNA 007,run 2,MTC_SUP2026_barcode19,16129A,called,14.0,14.0
+15,DNA 007,run 2,MTC_SUP2026_barcode19,16391A,called,12.0,12.0
+15,DNA 007,run 2,MTC_SUP2026_barcode19,16519C,called,13.0,13.0
+15,DNA 007,run 2,MTC_SUP2026_barcode20,73G,called,17.0,15.0
+15,DNA 007,run 2,MTC_SUP2026_barcode20,199C,called,15.0,14.0
+15,DNA 007,run 2,MTC_SUP2026_barcode20,263G,called,15.0,15.0
+15,DNA 007,run 2,MTC_SUP2026_barcode20,460C,"seen, not called",8.0,3.0
+15,DNA 007,run 2,MTC_SUP2026_barcode20,16129A,called,13.0,13.0
+15,DNA 007,run 2,MTC_SUP2026_barcode20,16391A,"seen, not called",8.0,8.0
+15,DNA 007,run 2,MTC_SUP2026_barcode20,16519C,called,13.0,13.0
+15,DNA 007,run 2,MTC_SUP2026_barcode21,73G,called,13.0,13.0
+15,DNA 007,run 2,MTC_SUP2026_barcode21,199C,called,15.0,15.0
+15,DNA 007,run 2,MTC_SUP2026_barcode21,263G,called,14.0,14.0
+15,DNA 007,run 2,MTC_SUP2026_barcode21,460C,called,12.0,7.0
+15,DNA 007,run 2,MTC_SUP2026_barcode21,16129A,called,13.0,11.0
+15,DNA 007,run 2,MTC_SUP2026_barcode21,16391A,called,13.0,13.0
+15,DNA 007,run 2,MTC_SUP2026_barcode21,16519C,called,15.0,15.0
+15,NIST B,run 1,minion2_sup2026_barcode07,73G,called,15.0,15.0
+15,NIST B,run 1,minion2_sup2026_barcode07,263G,called,12.0,12.0
+15,NIST B,run 1,minion2_sup2026_barcode07,489C,called,14.0,14.0
+15,NIST B,run 1,minion2_sup2026_barcode07,16153A,called,15.0,15.0
+15,NIST B,run 1,minion2_sup2026_barcode07,16298C,called,14.0,14.0
+15,NIST B,run 1,minion2_sup2026_barcode08,73G,called,15.0,15.0
+15,NIST B,run 1,minion2_sup2026_barcode08,263G,called,14.0,14.0
+15,NIST B,run 1,minion2_sup2026_barcode08,489C,called,15.0,15.0
+15,NIST B,run 1,minion2_sup2026_barcode08,16153A,called,13.0,13.0
+15,NIST B,run 1,minion2_sup2026_barcode08,16298C,called,14.0,14.0
+15,NIST B,run 1,minion2_sup2026_barcode09,73G,called,14.0,14.0
+15,NIST B,run 1,minion2_sup2026_barcode09,263G,called,15.0,15.0
+15,NIST B,run 1,minion2_sup2026_barcode09,489C,called,14.0,14.0
+15,NIST B,run 1,minion2_sup2026_barcode09,16153A,called,13.0,13.0
+15,NIST B,run 1,minion2_sup2026_barcode09,16298C,called,13.0,13.0
+15,NIST C,run 1,minion2_sup2026_barcode01,73G,called,13.0,13.0
+15,NIST C,run 1,minion2_sup2026_barcode01,263G,called,13.0,13.0
+15,NIST C,run 1,minion2_sup2026_barcode01,16189C,called,10.0,10.0
+15,NIST C,run 1,minion2_sup2026_barcode01,16247G,called,15.0,15.0
+15,NIST C,run 1,minion2_sup2026_barcode01,16519C,called,11.0,11.0
+15,NIST C,run 1,minion2_sup2026_barcode02,73G,called,14.0,14.0
+15,NIST C,run 1,minion2_sup2026_barcode02,263G,called,15.0,15.0
+15,NIST C,run 1,minion2_sup2026_barcode02,16189C,called,14.0,14.0
+15,NIST C,run 1,minion2_sup2026_barcode02,16247G,called,15.0,15.0
+15,NIST C,run 1,minion2_sup2026_barcode02,16519C,called,15.0,15.0
+15,NIST C,run 1,minion2_sup2026_barcode03,73G,called,15.0,15.0
+15,NIST C,run 1,minion2_sup2026_barcode03,263G,called,14.0,14.0
+15,NIST C,run 1,minion2_sup2026_barcode03,16189C,called,17.0,15.0
+15,NIST C,run 1,minion2_sup2026_barcode03,16247G,called,15.0,15.0
+15,NIST C,run 1,minion2_sup2026_barcode03,16519C,called,15.0,15.0
+15,DNA 007,run 2,MTC_SUP2026_barcode19,152C,called,13.0,13.0
+15,DNA 007,run 2,MTC_SUP2026_barcode19,16223T,called,14.0,14.0
+15,DNA 007,run 2,MTC_SUP2026_barcode20,152C,called,14.0,14.0
+15,DNA 007,run 2,MTC_SUP2026_barcode20,16223T,called,14.0,14.0
+15,DNA 007,run 2,MTC_SUP2026_barcode21,152C,called,15.0,15.0
+15,DNA 007,run 2,MTC_SUP2026_barcode21,16223T,called,15.0,15.0
+15,NIST B,run 1,minion2_sup2026_barcode07,16223T,called,15.0,15.0
+15,NIST B,run 1,minion2_sup2026_barcode08,16223T,called,15.0,15.0
+15,NIST B,run 1,minion2_sup2026_barcode09,16223T,called,14.0,14.0
+15,NIST C,run 1,minion2_sup2026_barcode01,146C,called,14.0,14.0
+15,NIST C,run 1,minion2_sup2026_barcode01,16217C,called,14.0,14.0
+15,NIST C,run 1,minion2_sup2026_barcode01,16261T,called,13.0,13.0
+15,NIST C,run 1,minion2_sup2026_barcode02,146C,called,13.0,13.0
+15,NIST C,run 1,minion2_sup2026_barcode02,16217C,called,13.0,13.0
+15,NIST C,run 1,minion2_sup2026_barcode02,16261T,called,15.0,15.0
+15,NIST C,run 1,minion2_sup2026_barcode03,146C,called,13.0,13.0
+15,NIST C,run 1,minion2_sup2026_barcode03,16217C,called,15.0,15.0
+15,NIST C,run 1,minion2_sup2026_barcode03,16261T,called,14.0,14.0
+15,DNA 007,run 2,MTC_SUP2026_barcode19,204C,called,15.0,15.0
+15,DNA 007,run 2,MTC_SUP2026_barcode20,204C,called,15.0,15.0
+15,DNA 007,run 2,MTC_SUP2026_barcode21,204C,called,15.0,15.0
+15,NIST B,run 1,minion2_sup2026_barcode07,16325C,called,15.0,15.0
+15,NIST B,run 1,minion2_sup2026_barcode08,16325C,called,15.0,15.0
+15,NIST B,run 1,minion2_sup2026_barcode09,16325C,called,14.0,14.0
+15,DNA 007,run 2,MTC_SUP2026_barcode19,207A,called,15.0,15.0
+15,DNA 007,run 2,MTC_SUP2026_barcode20,207A,called,14.0,14.0
+15,DNA 007,run 2,MTC_SUP2026_barcode21,207A,called,15.0,15.0
+15,NIST B,run 1,minion2_sup2026_barcode07,16327T,called,15.0,15.0
+15,NIST B,run 1,minion2_sup2026_barcode08,16327T,called,15.0,15.0
+15,NIST B,run 1,minion2_sup2026_barcode09,16327T,called,14.0,13.0
+15,DNA 007,run 2,MTC_SUP2026_barcode19,250C,called,14.0,14.0
+15,DNA 007,run 2,MTC_SUP2026_barcode20,250C,called,12.0,12.0
+15,DNA 007,run 2,MTC_SUP2026_barcode21,250C,called,12.0,12.0
+20,2800M,run 1,minion2_sup2026_barcode04,152C,called,20.0,20.0
+20,2800M,run 1,minion2_sup2026_barcode04,263G,called,19.0,19.0
+20,2800M,run 1,minion2_sup2026_barcode04,477C,called,19.0,18.0
+20,2800M,run 1,minion2_sup2026_barcode04,16519C,called,17.0,17.0
+20,2800M,run 1,minion2_sup2026_barcode05,152C,called,17.0,17.0
+20,2800M,run 1,minion2_sup2026_barcode05,263G,called,19.0,19.0
+20,2800M,run 1,minion2_sup2026_barcode05,477C,called,20.0,19.0
+20,2800M,run 1,minion2_sup2026_barcode05,16519C,called,19.0,19.0
+20,2800M,run 1,minion2_sup2026_barcode06,152C,called,19.0,19.0
+20,2800M,run 1,minion2_sup2026_barcode06,263G,called,18.0,18.0
+20,2800M,run 1,minion2_sup2026_barcode06,477C,called,18.0,18.0
+20,2800M,run 1,minion2_sup2026_barcode06,16519C,called,20.0,20.0
+20,DNA 007,run 2,MTC_SUP2026_barcode19,73G,called,19.0,19.0
+20,DNA 007,run 2,MTC_SUP2026_barcode19,199C,called,20.0,20.0
+20,DNA 007,run 2,MTC_SUP2026_barcode19,263G,called,18.0,18.0
+20,DNA 007,run 2,MTC_SUP2026_barcode19,460C,called,14.0,5.0
+20,DNA 007,run 2,MTC_SUP2026_barcode19,16129A,called,19.0,19.0
+20,DNA 007,run 2,MTC_SUP2026_barcode19,16391A,called,15.0,15.0
+20,DNA 007,run 2,MTC_SUP2026_barcode19,16519C,called,18.0,18.0
+20,DNA 007,run 2,MTC_SUP2026_barcode20,73G,called,22.0,20.0
+20,DNA 007,run 2,MTC_SUP2026_barcode20,199C,called,20.0,19.0
+20,DNA 007,run 2,MTC_SUP2026_barcode20,263G,called,19.0,19.0
+20,DNA 007,run 2,MTC_SUP2026_barcode20,460C,called,13.0,5.0
+20,DNA 007,run 2,MTC_SUP2026_barcode20,16129A,called,18.0,18.0
+20,DNA 007,run 2,MTC_SUP2026_barcode20,16391A,called,11.0,11.0
+20,DNA 007,run 2,MTC_SUP2026_barcode20,16519C,called,17.0,17.0
+20,DNA 007,run 2,MTC_SUP2026_barcode21,73G,called,18.0,18.0
+20,DNA 007,run 2,MTC_SUP2026_barcode21,199C,called,20.0,20.0
+20,DNA 007,run 2,MTC_SUP2026_barcode21,263G,called,18.0,18.0
+20,DNA 007,run 2,MTC_SUP2026_barcode21,460C,called,14.0,7.0
+20,DNA 007,run 2,MTC_SUP2026_barcode21,16129A,called,17.0,15.0
+20,DNA 007,run 2,MTC_SUP2026_barcode21,16391A,called,15.0,15.0
+20,DNA 007,run 2,MTC_SUP2026_barcode21,16519C,called,20.0,20.0
+20,NIST B,run 1,minion2_sup2026_barcode07,73G,called,20.0,20.0
+20,NIST B,run 1,minion2_sup2026_barcode07,263G,called,17.0,17.0
+20,NIST B,run 1,minion2_sup2026_barcode07,489C,called,19.0,19.0
+20,NIST B,run 1,minion2_sup2026_barcode07,16153A,called,19.0,19.0
+20,NIST B,run 1,minion2_sup2026_barcode07,16298C,called,18.0,18.0
+20,NIST B,run 1,minion2_sup2026_barcode08,73G,called,20.0,20.0
+20,NIST B,run 1,minion2_sup2026_barcode08,263G,called,19.0,19.0
+20,NIST B,run 1,minion2_sup2026_barcode08,489C,called,20.0,20.0
+20,NIST B,run 1,minion2_sup2026_barcode08,16153A,called,18.0,18.0
+20,NIST B,run 1,minion2_sup2026_barcode08,16298C,called,19.0,19.0
+20,NIST B,run 1,minion2_sup2026_barcode09,73G,called,19.0,19.0
+20,NIST B,run 1,minion2_sup2026_barcode09,263G,called,19.0,19.0
+20,NIST B,run 1,minion2_sup2026_barcode09,489C,called,19.0,19.0
+20,NIST B,run 1,minion2_sup2026_barcode09,16153A,called,18.0,18.0
+20,NIST B,run 1,minion2_sup2026_barcode09,16298C,called,17.0,17.0
+20,NIST C,run 1,minion2_sup2026_barcode01,73G,called,18.0,18.0
+20,NIST C,run 1,minion2_sup2026_barcode01,263G,called,18.0,18.0
+20,NIST C,run 1,minion2_sup2026_barcode01,16189C,called,15.0,15.0
+20,NIST C,run 1,minion2_sup2026_barcode01,16247G,called,20.0,20.0
+20,NIST C,run 1,minion2_sup2026_barcode01,16519C,called,16.0,16.0
+20,NIST C,run 1,minion2_sup2026_barcode02,73G,called,19.0,19.0
+20,NIST C,run 1,minion2_sup2026_barcode02,263G,called,20.0,20.0
+20,NIST C,run 1,minion2_sup2026_barcode02,16189C,called,19.0,19.0
+20,NIST C,run 1,minion2_sup2026_barcode02,16247G,called,19.0,19.0
+20,NIST C,run 1,minion2_sup2026_barcode02,16519C,called,19.0,19.0
+20,NIST C,run 1,minion2_sup2026_barcode03,73G,called,20.0,20.0
+20,NIST C,run 1,minion2_sup2026_barcode03,263G,called,19.0,19.0
+20,NIST C,run 1,minion2_sup2026_barcode03,16189C,called,22.0,20.0
+20,NIST C,run 1,minion2_sup2026_barcode03,16247G,called,20.0,20.0
+20,NIST C,run 1,minion2_sup2026_barcode03,16519C,called,19.0,19.0
+20,DNA 007,run 2,MTC_SUP2026_barcode19,152C,called,18.0,18.0
+20,DNA 007,run 2,MTC_SUP2026_barcode19,16223T,called,19.0,19.0
+20,DNA 007,run 2,MTC_SUP2026_barcode20,152C,called,19.0,19.0
+20,DNA 007,run 2,MTC_SUP2026_barcode20,16223T,called,18.0,18.0
+20,DNA 007,run 2,MTC_SUP2026_barcode21,152C,called,20.0,20.0
+20,DNA 007,run 2,MTC_SUP2026_barcode21,16223T,called,20.0,20.0
+20,NIST B,run 1,minion2_sup2026_barcode07,16223T,called,20.0,20.0
+20,NIST B,run 1,minion2_sup2026_barcode08,16223T,called,19.0,19.0
+20,NIST B,run 1,minion2_sup2026_barcode09,16223T,called,18.0,18.0
+20,NIST C,run 1,minion2_sup2026_barcode01,146C,called,18.0,18.0
+20,NIST C,run 1,minion2_sup2026_barcode01,16217C,called,19.0,19.0
+20,NIST C,run 1,minion2_sup2026_barcode01,16261T,called,18.0,18.0
+20,NIST C,run 1,minion2_sup2026_barcode02,146C,called,18.0,18.0
+20,NIST C,run 1,minion2_sup2026_barcode02,16217C,called,18.0,18.0
+20,NIST C,run 1,minion2_sup2026_barcode02,16261T,called,19.0,19.0
+20,NIST C,run 1,minion2_sup2026_barcode03,146C,called,16.0,16.0
+20,NIST C,run 1,minion2_sup2026_barcode03,16217C,called,20.0,20.0
+20,NIST C,run 1,minion2_sup2026_barcode03,16261T,called,19.0,18.0
+20,DNA 007,run 2,MTC_SUP2026_barcode19,204C,called,20.0,20.0
+20,DNA 007,run 2,MTC_SUP2026_barcode20,204C,called,20.0,20.0
+20,DNA 007,run 2,MTC_SUP2026_barcode21,204C,called,20.0,20.0
+20,NIST B,run 1,minion2_sup2026_barcode07,16325C,called,20.0,20.0
+20,NIST B,run 1,minion2_sup2026_barcode08,16325C,called,20.0,20.0
+20,NIST B,run 1,minion2_sup2026_barcode09,16325C,called,19.0,19.0
+20,DNA 007,run 2,MTC_SUP2026_barcode19,207A,called,20.0,20.0
+20,DNA 007,run 2,MTC_SUP2026_barcode20,207A,called,19.0,19.0
+20,DNA 007,run 2,MTC_SUP2026_barcode21,207A,called,20.0,20.0
+20,NIST B,run 1,minion2_sup2026_barcode07,16327T,called,20.0,20.0
+20,NIST B,run 1,minion2_sup2026_barcode08,16327T,called,20.0,20.0
+20,NIST B,run 1,minion2_sup2026_barcode09,16327T,called,19.0,18.0
+20,DNA 007,run 2,MTC_SUP2026_barcode19,250C,called,19.0,19.0
+20,DNA 007,run 2,MTC_SUP2026_barcode20,250C,called,17.0,17.0
+20,DNA 007,run 2,MTC_SUP2026_barcode21,250C,called,16.0,16.0
+25,2800M,run 1,minion2_sup2026_barcode04,152C,called,24.0,24.0
+25,2800M,run 1,minion2_sup2026_barcode04,263G,called,24.0,24.0
+25,2800M,run 1,minion2_sup2026_barcode04,477C,called,24.0,23.0
+25,2800M,run 1,minion2_sup2026_barcode04,16519C,called,21.0,21.0
+25,2800M,run 1,minion2_sup2026_barcode05,152C,called,22.0,22.0
+25,2800M,run 1,minion2_sup2026_barcode05,263G,called,24.0,24.0
+25,2800M,run 1,minion2_sup2026_barcode05,477C,called,25.0,24.0
+25,2800M,run 1,minion2_sup2026_barcode05,16519C,called,24.0,24.0
+25,2800M,run 1,minion2_sup2026_barcode06,152C,called,24.0,24.0
+25,2800M,run 1,minion2_sup2026_barcode06,263G,called,23.0,23.0
+25,2800M,run 1,minion2_sup2026_barcode06,477C,called,23.0,23.0
+25,2800M,run 1,minion2_sup2026_barcode06,16519C,called,25.0,25.0
+25,DNA 007,run 2,MTC_SUP2026_barcode19,73G,called,24.0,24.0
+25,DNA 007,run 2,MTC_SUP2026_barcode19,199C,called,24.0,24.0
+25,DNA 007,run 2,MTC_SUP2026_barcode19,263G,called,23.0,23.0
+25,DNA 007,run 2,MTC_SUP2026_barcode19,460C,called,17.0,6.0
+25,DNA 007,run 2,MTC_SUP2026_barcode19,16129A,called,24.0,24.0
+25,DNA 007,run 2,MTC_SUP2026_barcode19,16391A,called,15.0,15.0
+25,DNA 007,run 2,MTC_SUP2026_barcode19,16519C,called,23.0,23.0
+25,DNA 007,run 2,MTC_SUP2026_barcode20,73G,called,27.0,25.0
+25,DNA 007,run 2,MTC_SUP2026_barcode20,199C,called,25.0,24.0
+25,DNA 007,run 2,MTC_SUP2026_barcode20,263G,called,24.0,24.0
+25,DNA 007,run 2,MTC_SUP2026_barcode20,460C,called,16.0,8.0
+25,DNA 007,run 2,MTC_SUP2026_barcode20,16129A,called,22.0,22.0
+25,DNA 007,run 2,MTC_SUP2026_barcode20,16391A,called,15.0,15.0
+25,DNA 007,run 2,MTC_SUP2026_barcode20,16519C,called,21.0,21.0
+25,DNA 007,run 2,MTC_SUP2026_barcode21,73G,called,23.0,23.0
+25,DNA 007,run 2,MTC_SUP2026_barcode21,199C,called,24.0,24.0
+25,DNA 007,run 2,MTC_SUP2026_barcode21,263G,called,23.0,23.0
+25,DNA 007,run 2,MTC_SUP2026_barcode21,460C,called,18.0,8.0
+25,DNA 007,run 2,MTC_SUP2026_barcode21,16129A,called,21.0,19.0
+25,DNA 007,run 2,MTC_SUP2026_barcode21,16391A,called,19.0,19.0
+25,DNA 007,run 2,MTC_SUP2026_barcode21,16519C,called,24.0,24.0
+25,NIST B,run 1,minion2_sup2026_barcode07,73G,called,24.0,24.0
+25,NIST B,run 1,minion2_sup2026_barcode07,263G,called,22.0,22.0
+25,NIST B,run 1,minion2_sup2026_barcode07,489C,called,24.0,24.0
+25,NIST B,run 1,minion2_sup2026_barcode07,16153A,called,24.0,24.0
+25,NIST B,run 1,minion2_sup2026_barcode07,16298C,called,22.0,22.0
+25,NIST B,run 1,minion2_sup2026_barcode08,73G,called,25.0,25.0
+25,NIST B,run 1,minion2_sup2026_barcode08,263G,called,24.0,24.0
+25,NIST B,run 1,minion2_sup2026_barcode08,489C,called,24.0,24.0
+25,NIST B,run 1,minion2_sup2026_barcode08,16153A,called,22.0,22.0
+25,NIST B,run 1,minion2_sup2026_barcode08,16298C,called,24.0,24.0
+25,NIST B,run 1,minion2_sup2026_barcode09,73G,called,23.0,23.0
+25,NIST B,run 1,minion2_sup2026_barcode09,263G,called,24.0,24.0
+25,NIST B,run 1,minion2_sup2026_barcode09,489C,called,24.0,24.0
+25,NIST B,run 1,minion2_sup2026_barcode09,16153A,called,23.0,23.0
+25,NIST B,run 1,minion2_sup2026_barcode09,16298C,called,21.0,21.0
+25,NIST C,run 1,minion2_sup2026_barcode01,73G,called,23.0,23.0
+25,NIST C,run 1,minion2_sup2026_barcode01,263G,called,23.0,23.0
+25,NIST C,run 1,minion2_sup2026_barcode01,16189C,called,20.0,20.0
+25,NIST C,run 1,minion2_sup2026_barcode01,16247G,called,25.0,25.0
+25,NIST C,run 1,minion2_sup2026_barcode01,16519C,called,19.0,19.0
+25,NIST C,run 1,minion2_sup2026_barcode02,73G,called,24.0,24.0
+25,NIST C,run 1,minion2_sup2026_barcode02,263G,called,25.0,25.0
+25,NIST C,run 1,minion2_sup2026_barcode02,16189C,called,25.0,23.0
+25,NIST C,run 1,minion2_sup2026_barcode02,16247G,called,24.0,24.0
+25,NIST C,run 1,minion2_sup2026_barcode02,16519C,called,24.0,24.0
+25,NIST C,run 1,minion2_sup2026_barcode03,73G,called,25.0,25.0
+25,NIST C,run 1,minion2_sup2026_barcode03,263G,called,24.0,24.0
+25,NIST C,run 1,minion2_sup2026_barcode03,16189C,called,26.0,23.0
+25,NIST C,run 1,minion2_sup2026_barcode03,16247G,called,25.0,25.0
+25,NIST C,run 1,minion2_sup2026_barcode03,16519C,called,23.0,23.0
+25,DNA 007,run 2,MTC_SUP2026_barcode19,152C,called,23.0,23.0
+25,DNA 007,run 2,MTC_SUP2026_barcode19,16223T,called,24.0,24.0
+25,DNA 007,run 2,MTC_SUP2026_barcode20,152C,called,23.0,23.0
+25,DNA 007,run 2,MTC_SUP2026_barcode20,16223T,called,23.0,23.0
+25,DNA 007,run 2,MTC_SUP2026_barcode21,152C,called,25.0,25.0
+25,DNA 007,run 2,MTC_SUP2026_barcode21,16223T,called,25.0,25.0
+25,NIST B,run 1,minion2_sup2026_barcode07,16223T,called,25.0,25.0
+25,NIST B,run 1,minion2_sup2026_barcode08,16223T,called,24.0,24.0
+25,NIST B,run 1,minion2_sup2026_barcode09,16223T,called,23.0,23.0
+25,NIST C,run 1,minion2_sup2026_barcode01,146C,called,23.0,23.0
+25,NIST C,run 1,minion2_sup2026_barcode01,16217C,called,24.0,24.0
+25,NIST C,run 1,minion2_sup2026_barcode01,16261T,called,23.0,23.0
+25,NIST C,run 1,minion2_sup2026_barcode02,146C,called,23.0,23.0
+25,NIST C,run 1,minion2_sup2026_barcode02,16217C,called,22.0,22.0
+25,NIST C,run 1,minion2_sup2026_barcode02,16261T,called,23.0,23.0
+25,NIST C,run 1,minion2_sup2026_barcode03,146C,called,21.0,21.0
+25,NIST C,run 1,minion2_sup2026_barcode03,16217C,called,25.0,25.0
+25,NIST C,run 1,minion2_sup2026_barcode03,16261T,called,22.0,21.0
+25,DNA 007,run 2,MTC_SUP2026_barcode19,204C,called,25.0,25.0
+25,DNA 007,run 2,MTC_SUP2026_barcode20,204C,called,25.0,25.0
+25,DNA 007,run 2,MTC_SUP2026_barcode21,204C,called,25.0,25.0
+25,NIST B,run 1,minion2_sup2026_barcode07,16325C,called,24.0,24.0
+25,NIST B,run 1,minion2_sup2026_barcode08,16325C,called,25.0,25.0
+25,NIST B,run 1,minion2_sup2026_barcode09,16325C,called,24.0,24.0
+25,DNA 007,run 2,MTC_SUP2026_barcode19,207A,called,25.0,25.0
+25,DNA 007,run 2,MTC_SUP2026_barcode20,207A,called,24.0,24.0
+25,DNA 007,run 2,MTC_SUP2026_barcode21,207A,called,24.0,24.0
+25,NIST B,run 1,minion2_sup2026_barcode07,16327T,called,24.0,24.0
+25,NIST B,run 1,minion2_sup2026_barcode08,16327T,called,25.0,25.0
+25,NIST B,run 1,minion2_sup2026_barcode09,16327T,called,24.0,23.0
+25,DNA 007,run 2,MTC_SUP2026_barcode19,250C,called,24.0,24.0
+25,DNA 007,run 2,MTC_SUP2026_barcode20,250C,called,22.0,22.0
+25,DNA 007,run 2,MTC_SUP2026_barcode21,250C,called,21.0,21.0
+30,2800M,run 1,minion2_sup2026_barcode04,152C,called,29.0,29.0
+30,2800M,run 1,minion2_sup2026_barcode04,263G,called,29.0,29.0
+30,2800M,run 1,minion2_sup2026_barcode04,477C,called,29.0,28.0
+30,2800M,run 1,minion2_sup2026_barcode04,16519C,called,26.0,26.0
+30,2800M,run 1,minion2_sup2026_barcode05,152C,called,27.0,27.0
+30,2800M,run 1,minion2_sup2026_barcode05,263G,called,29.0,29.0
+30,2800M,run 1,minion2_sup2026_barcode05,477C,called,30.0,29.0
+30,2800M,run 1,minion2_sup2026_barcode05,16519C,called,29.0,29.0
+30,2800M,run 1,minion2_sup2026_barcode06,152C,called,29.0,29.0
+30,2800M,run 1,minion2_sup2026_barcode06,263G,called,26.0,26.0
+30,2800M,run 1,minion2_sup2026_barcode06,477C,called,28.0,28.0
+30,2800M,run 1,minion2_sup2026_barcode06,16519C,called,29.0,29.0
+30,DNA 007,run 2,MTC_SUP2026_barcode19,73G,called,29.0,29.0
+30,DNA 007,run 2,MTC_SUP2026_barcode19,199C,called,29.0,29.0
+30,DNA 007,run 2,MTC_SUP2026_barcode19,263G,called,28.0,28.0
+30,DNA 007,run 2,MTC_SUP2026_barcode19,460C,called,21.0,9.0
+30,DNA 007,run 2,MTC_SUP2026_barcode19,16129A,called,28.0,28.0
+30,DNA 007,run 2,MTC_SUP2026_barcode19,16391A,called,19.0,19.0
+30,DNA 007,run 2,MTC_SUP2026_barcode19,16519C,called,28.0,28.0
+30,DNA 007,run 2,MTC_SUP2026_barcode20,73G,called,32.0,30.0
+30,DNA 007,run 2,MTC_SUP2026_barcode20,199C,called,30.0,29.0
+30,DNA 007,run 2,MTC_SUP2026_barcode20,263G,called,29.0,29.0
+30,DNA 007,run 2,MTC_SUP2026_barcode20,460C,called,22.0,10.0
+30,DNA 007,run 2,MTC_SUP2026_barcode20,16129A,called,27.0,27.0
+30,DNA 007,run 2,MTC_SUP2026_barcode20,16391A,called,20.0,20.0
+30,DNA 007,run 2,MTC_SUP2026_barcode20,16519C,called,26.0,26.0
+30,DNA 007,run 2,MTC_SUP2026_barcode21,73G,called,27.0,27.0
+30,DNA 007,run 2,MTC_SUP2026_barcode21,199C,called,29.0,29.0
+30,DNA 007,run 2,MTC_SUP2026_barcode21,263G,called,28.0,28.0
+30,DNA 007,run 2,MTC_SUP2026_barcode21,460C,called,25.0,8.0
+30,DNA 007,run 2,MTC_SUP2026_barcode21,16129A,called,25.0,23.0
+30,DNA 007,run 2,MTC_SUP2026_barcode21,16391A,called,22.0,22.0
+30,DNA 007,run 2,MTC_SUP2026_barcode21,16519C,called,28.0,28.0
+30,NIST B,run 1,minion2_sup2026_barcode07,73G,called,28.0,28.0
+30,NIST B,run 1,minion2_sup2026_barcode07,263G,called,27.0,27.0
+30,NIST B,run 1,minion2_sup2026_barcode07,489C,called,29.0,29.0
+30,NIST B,run 1,minion2_sup2026_barcode07,16153A,called,28.0,28.0
+30,NIST B,run 1,minion2_sup2026_barcode07,16298C,called,27.0,27.0
+30,NIST B,run 1,minion2_sup2026_barcode08,73G,called,30.0,30.0
+30,NIST B,run 1,minion2_sup2026_barcode08,263G,called,29.0,29.0
+30,NIST B,run 1,minion2_sup2026_barcode08,489C,called,29.0,29.0
+30,NIST B,run 1,minion2_sup2026_barcode08,16153A,called,26.0,25.0
+30,NIST B,run 1,minion2_sup2026_barcode08,16298C,called,28.0,28.0
+30,NIST B,run 1,minion2_sup2026_barcode09,73G,called,28.0,28.0
+30,NIST B,run 1,minion2_sup2026_barcode09,263G,called,29.0,29.0
+30,NIST B,run 1,minion2_sup2026_barcode09,489C,called,29.0,29.0
+30,NIST B,run 1,minion2_sup2026_barcode09,16153A,called,28.0,28.0
+30,NIST B,run 1,minion2_sup2026_barcode09,16298C,called,26.0,26.0
+30,NIST C,run 1,minion2_sup2026_barcode01,73G,called,28.0,28.0
+30,NIST C,run 1,minion2_sup2026_barcode01,263G,called,28.0,28.0
+30,NIST C,run 1,minion2_sup2026_barcode01,16189C,called,27.0,25.0
+30,NIST C,run 1,minion2_sup2026_barcode01,16247G,called,30.0,30.0
+30,NIST C,run 1,minion2_sup2026_barcode01,16519C,called,23.0,23.0
+30,NIST C,run 1,minion2_sup2026_barcode02,73G,called,22.0,20.0
+30,NIST C,run 1,minion2_sup2026_barcode02,263G,called,30.0,30.0
+30,NIST C,run 1,minion2_sup2026_barcode02,16189C,called,30.0,28.0
+30,NIST C,run 1,minion2_sup2026_barcode02,16247G,called,29.0,29.0
+30,NIST C,run 1,minion2_sup2026_barcode02,16519C,called,29.0,29.0
+30,NIST C,run 1,minion2_sup2026_barcode03,73G,called,29.0,29.0
+30,NIST C,run 1,minion2_sup2026_barcode03,263G,called,29.0,29.0
+30,NIST C,run 1,minion2_sup2026_barcode03,16189C,called,31.0,28.0
+30,NIST C,run 1,minion2_sup2026_barcode03,16247G,called,30.0,30.0
+30,NIST C,run 1,minion2_sup2026_barcode03,16519C,called,28.0,28.0
+30,DNA 007,run 2,MTC_SUP2026_barcode19,152C,called,28.0,28.0
+30,DNA 007,run 2,MTC_SUP2026_barcode19,16223T,called,29.0,29.0
+30,DNA 007,run 2,MTC_SUP2026_barcode20,152C,called,27.0,27.0
+30,DNA 007,run 2,MTC_SUP2026_barcode20,16223T,called,28.0,28.0
+30,DNA 007,run 2,MTC_SUP2026_barcode21,152C,called,29.0,29.0
+30,DNA 007,run 2,MTC_SUP2026_barcode21,16223T,called,30.0,30.0
+30,NIST B,run 1,minion2_sup2026_barcode07,16223T,called,30.0,30.0
+30,NIST B,run 1,minion2_sup2026_barcode08,16223T,called,29.0,29.0
+30,NIST B,run 1,minion2_sup2026_barcode09,16223T,called,28.0,28.0
+30,NIST C,run 1,minion2_sup2026_barcode01,146C,called,27.0,27.0
+30,NIST C,run 1,minion2_sup2026_barcode01,16217C,called,29.0,29.0
+30,NIST C,run 1,minion2_sup2026_barcode01,16261T,called,28.0,28.0
+30,NIST C,run 1,minion2_sup2026_barcode02,146C,called,28.0,28.0
+30,NIST C,run 1,minion2_sup2026_barcode02,16217C,called,27.0,27.0
+30,NIST C,run 1,minion2_sup2026_barcode02,16261T,called,28.0,28.0
+30,NIST C,run 1,minion2_sup2026_barcode03,146C,called,26.0,26.0
+30,NIST C,run 1,minion2_sup2026_barcode03,16217C,called,30.0,30.0
+30,NIST C,run 1,minion2_sup2026_barcode03,16261T,called,26.0,25.0
+30,DNA 007,run 2,MTC_SUP2026_barcode19,204C,called,30.0,30.0
+30,DNA 007,run 2,MTC_SUP2026_barcode20,204C,called,30.0,30.0
+30,DNA 007,run 2,MTC_SUP2026_barcode21,204C,called,30.0,30.0
+30,NIST B,run 1,minion2_sup2026_barcode07,16325C,called,28.0,28.0
+30,NIST B,run 1,minion2_sup2026_barcode08,16325C,called,30.0,30.0
+30,NIST B,run 1,minion2_sup2026_barcode09,16325C,called,29.0,29.0
+30,DNA 007,run 2,MTC_SUP2026_barcode19,207A,called,29.0,29.0
+30,DNA 007,run 2,MTC_SUP2026_barcode20,207A,called,29.0,29.0
+30,DNA 007,run 2,MTC_SUP2026_barcode21,207A,called,28.0,28.0
+30,NIST B,run 1,minion2_sup2026_barcode07,16327T,called,28.0,28.0
+30,NIST B,run 1,minion2_sup2026_barcode08,16327T,called,30.0,30.0
+30,NIST B,run 1,minion2_sup2026_barcode09,16327T,called,29.0,28.0
+30,DNA 007,run 2,MTC_SUP2026_barcode19,250C,called,29.0,29.0
+30,DNA 007,run 2,MTC_SUP2026_barcode20,250C,called,27.0,27.0
+30,DNA 007,run 2,MTC_SUP2026_barcode21,250C,called,26.0,26.0

@@ -1,0 +1,6 @@
+reads_at_position,expected,called,called_pct,false_calls
+10,96,49,51.0,0
+15,96,94,97.9,0
+20,96,96,100.0,0
+25,96,96,100.0,0
+30,96,96,100.0,0
