@@ -1,7 +1,7 @@
 # MARK: Mitochondrial Amplicon Resolving Kit
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="mark_logo_dark.png">
+  <source media="(prefers-color-scheme: dark)" srcset="images/mark_logo_dark.png">
   <img alt="MARK: Mitochondrial Amplicon Resolving Kit" src="mark_logo.png" width="560">
 </picture>
 
@@ -17,7 +17,7 @@ MARK adapts Illumina-based chemistry workflows for both **Illumina** and **Oxfor
 
 MARK includes an automated Python GUI dashboard:
 
-![MARK Launch Dashboard](Screenshot_MARK_Dashboard.png)
+![MARK Launch Dashboard](images/Screenshot_MARK_Dashboard.png)
 
 ```bash
 MARKLaunch.py
@@ -424,6 +424,13 @@ Exact folder names may vary depending on the run timestamp and selected pipeline
 The baseline and trimmed tracks should be reviewed together when assessing variant behavior, especially in difficult regions such as homopolymers, amplicon overlaps, and primer-proximal positions.
 
 An ONT test input fastq has been provided to test the pipeline with 'Test_M.fastq'.
+
+---
+
+## More Guides
+
+- [Linux installation guide](docs/Linux_Installation_Guide.md)
+- [Further guidance](docs/Further_Guidance.md)
 
 ---
 
