@@ -46,7 +46,7 @@ The insertion and deletion comparison is in [`insertions_and_deletions/`](insert
 
 ## Using the scripts
 
-1. The raw reads are on Zenodo (https://doi.org/10.5281/zenodo.20151239).
+1. The raw reads are on Zenodo (https://doi.org/10.5281/zenodo.25631811).
 2. Replace the paths that start with `/path/to/` with your own. `/path/to/MARK_run` is a folder of MARK results. `/path/to/caller_comparison` is a working folder with `bams/`, `calls/`, `scripts/`, `input_tables/`, and `ref/` holding the reference and `panel_region.bed`. `read_error.py` also expects `linearized_mtdna.fasta` and `linearized_regions.bed` in a folder named `pipeline/` inside `/path/to/MARK_run`. `amp10_funnel.py` reads a table with one row per raw read pair, which is not included here.
 3. Create the folders `tables/` and `figures/` here, where the scripts write their results.
 4. The callers were freebayes 1.3.10, bcftools 1.24, GATK 4.6.2, DeepVariant 1.9.0, Clair3 1.1.2 and 2.0.4, Mutserve 2.0.3 and LoFreq 2.1.5. DeepVariant and Clair3 run in Docker.
