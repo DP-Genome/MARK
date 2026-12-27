@@ -115,7 +115,7 @@ Typical use:
 6. Click **RUN PIPELINE & POST-PROCESSING (AUTO)** if you want the full workflow in one pass.
 
 **Important Note for CLI Pipeline Users:**
-If you ran the `MARK.sh` or `MARK-I.sh` pipelines directly from the terminal without using the dashboard, you will only have raw uncorrected outputs. To obtain the final results, you must open `MARKLaunch.py`, go to **Step 2: Post-Processing**, and manually run Steps 1 through 4 in order:
+If you ran the `MARK.sh` or `MARK-I.sh` pipelines directly from the terminal without using the dashboard, you will only have raw uncorrected outputs. To obtain the final results, run `MARKLaunch.py --postprocess RUN_FOLDER`, which does all four steps. Or open `MARKLaunch.py`, go to **Step 2: Post-Processing**, and run Steps 1 through 4 in order:
 1. **Run Step 1** (Organize Raw Output) on your raw output folder.
 2. **Run Step 2** (Linear VCF Correction) on the newly created `vcfs/` folder.
 3. **Run Step 3** (BAM Header Cleaning) on the newly created `sorted_bams/` folder.
